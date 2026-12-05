@@ -1,0 +1,19 @@
+filename = 'MultiBuilderTool-1.21.1-1.1.31.jar'
+name = 'Multi Builder Tool'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.31'
+
+[download]
+hash = '051f9f79badcfff4f5daef5e9304f6b35ecb1cd003b8b2e2fce7e6fdfa5df334d4d8651827d11d0162d7087e04618752c819c5752c39c62ab0b1ae91090783ff'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/JIZTaYgu/versions/5vF7os8a/MultiBuilderTool-1.21.1-1.1.31.jar'
+
+[update.modrinth]
+mod-id = 'JIZTaYgu'
+version = '5vF7os8a'

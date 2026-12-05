@@ -138,70 +138,70 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"irons_spellbooks:pyromancer": true
-			"minecraft:iron_golem": true
-			"minecraft:ender_dragon": true
-			"minecraft:parrot": true
-			"minecraft:tropical_fish": false
-			"minecraft:cow": true
-			"minecraft:skeleton": true
-			"minecraft:turtle": true
-			"minecraft:frog": true
-			"minecraft:cave_spider": true
-			"minecraft:salmon": false
-			"benssharks:greatwhiteshark": true
-			"benssharks:tiger_shark": true
-			"ars_elemental:siren_entity": true
-			"minecraft:goat": true
-			"minecraft:enderman": true
-			"benssharks:remora": true
-			"minecraft:bat": true
-			"the_knocker:knocker": true
-			"minecraft:rabbit": true
-			"irons_spellbooks:cursed_armor_stand": true
-			"minecraft:cat": true
+			"minecraft:pufferfish": false
+			"benssharks:megalodon": true
 			"benssharks:blacktip_reef_shark": true
-			"minecraft:creeper": true
-			"minecraft:ocelot": true
-			"benssharks:bonnethead_shark": true
+			"minecraft:slime": true
+			"minecraft:axolotl": true
+			"mekanismadditions:baby_enderman": true
+			"minecraft:wolf": true
+			"minecraft:camel": true
+			"mekanismadditions:baby_skeleton": true
+			"minecraft:skeleton": true
+			"minecraft:donkey": true
+			"minecraft:armadillo": true
+			"benssharks:pilot_fish": true
+			"ars_nouveau:drygmy": true
+			"ars_nouveau:starbuncle": true
+			"minecraft:cod": false
+			"benssharks:tiger_shark": true
+			"minecraft:cave_spider": true
+			"minecraft:ender_dragon": true
+			"minecraft:zombie_villager": true
+			"benssharks:whale_shark": true
+			"irons_spellbooks:necromancer": true
 			"minecraft:chicken": true
-			"ars_nouveau:wilden_stalker": true
+			"minecraft:cat": true
+			"minecraft:parrot": true
+			"minecraft:spider": true
+			"benssharks:bonnethead_shark": true
+			"benssharks:nurse_shark": true
 			"ars_nouveau:whirlisprig": true
 			"minecraft:villager": true
-			"minecraft:slime": true
-			"ars_nouveau:starbuncle": true
-			"mekanismadditions:baby_skeleton": true
-			"minecraft:phantom": true
-			"minecraft:horse": true
+			"minecraft:ocelot": true
 			"minecraft:squid": true
-			"minecraft:wolf": true
-			"benssharks:pilot_fish": true
-			"minecraft:pig": true
-			"minecraft:witch": true
-			"minecraft:zombie": true
-			"minecraft:axolotl": true
-			"benssharks:megalodon": true
-			"minecraft:cod": false
-			"mekanismadditions:baby_enderman": true
-			"ars_elemental:flashjack_entity": true
+			"benssharks:greatwhiteshark": true
+			"minecraft:frog": true
+			"minecraft:phantom": true
+			"minecraft:goat": true
+			"minecraft:rabbit": true
+			"the_knocker:knocker": true
 			"ars_nouveau:wilden_hunter": true
-			"minecraft:camel": true
-			"minecraft:glow_squid": true
-			"minecraft:armadillo": true
-			"mekanismadditions:baby_creeper": true
-			"minecraft:zombie_villager": true
-			"benssharks:nurse_shark": true
-			"benssharks:lemon_shark": true
-			"minecraft:donkey": true
-			"benssharks:bull_shark": true
-			"benssharks:whale_shark": true
-			"minecraft:sheep": true
-			"minecraft:pufferfish": false
+			"irons_spellbooks:cursed_armor_stand": true
+			"minecraft:turtle": true
 			"minecraft:drowned": true
+			"minecraft:enderman": true
 			"benssharks:krill": true
-			"irons_spellbooks:necromancer": true
-			"minecraft:spider": true
-			"ars_nouveau:drygmy": true
+			"minecraft:salmon": false
+			"mekanismadditions:baby_creeper": true
+			"minecraft:glow_squid": true
+			"benssharks:bull_shark": true
+			"irons_spellbooks:pyromancer": true
+			"ars_elemental:flashjack_entity": true
+			"minecraft:cow": true
+			"ars_nouveau:wilden_stalker": true
+			"minecraft:pig": true
+			"minecraft:creeper": true
+			"benssharks:remora": true
+			"minecraft:iron_golem": true
+			"minecraft:tropical_fish": false
+			"minecraft:horse": true
+			"minecraft:bat": true
+			"ars_elemental:siren_entity": true
+			"minecraft:sheep": true
+			"minecraft:witch": true
+			"benssharks:lemon_shark": true
+			"minecraft:zombie": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

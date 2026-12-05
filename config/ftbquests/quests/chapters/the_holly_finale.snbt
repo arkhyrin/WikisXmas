@@ -86,6 +86,17 @@
 			x: -3.0d
 			y: -5.5d
 		}
+		{
+			click_action: "none:quest_enhance:decorative_anchor:3a90d01b-e8ff-4af0-8639-d6146fa59809"
+			height: 0.4d
+			id: "163499AD52E5EEE0"
+			image: "quest_enhance:textures/icons/decorative_anchor.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 0.4d
+			x: 0.001020408163263653d
+			y: 5.348639455782305d
+		}
 	]
 	order_index: 1
 	quest_enhance_decorative_lines: [
@@ -221,11 +232,30 @@
 				"q:39480bec54fa8761"
 			]
 		}
+		{
+			nodes: [
+				"q:2f464a6a7439a6b9"
+				"a:3a90d01b-e8ff-4af0-8639-d6146fa59809"
+			]
+		}
+		{
+			nodes: [
+				"a:3a90d01b-e8ff-4af0-8639-d6146fa59809"
+				"q:10582f03a4a9b3e0"
+			]
+		}
+		{
+			nodes: [
+				"q:6af618f2ccb1b5f"
+				"q:5f158cd952c76281"
+			]
+		}
 	]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["06AF618F2CCB1B5F"]
 			icon_scale: 2.0d
 			id: "5F158CD952C76281"
 			quest_enhance_disable_scroll_paging: false
@@ -238,9 +268,27 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
+			dependencies: [
+				"6E6728374ED8662A"
+				"5503D0C012F28CF5"
+				"3B1DA759208C512D"
+				"67C79A645B225AE7"
+				"49AF666DDFF259BB"
+				"4D04ACB4C7EC2E97"
+				"5F3B60BE7EEAC3E0"
+				"352C93C921511705"
+				"7A107A852DA0D267"
+				"3B8C0E9F6EA53804"
+				"1DC4C5DD85ACD0CE"
+				"4851B8263AC3B0A8"
+				"335914D32D41CA36"
+				"693D0E7C1F354BCA"
+				"39480BEC54FA8761"
+			]
+			hide_dependent_lines: true
 			id: "06AF618F2CCB1B5F"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.5d
@@ -254,6 +302,7 @@
 			y: -2.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "5F3B60BE7EEAC3E0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -276,6 +325,7 @@
 			y: -5.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "4D04ACB4C7EC2E97"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -297,6 +347,7 @@
 			y: -5.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "49AF666DDFF259BB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -317,6 +368,7 @@
 			y: -5.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "67C79A645B225AE7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -337,6 +389,7 @@
 			y: -5.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "6E6728374ED8662A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -348,6 +401,7 @@
 			y: -5.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "5503D0C012F28CF5"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -359,6 +413,7 @@
 			y: -6.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "1DC4C5DD85ACD0CE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -370,6 +425,7 @@
 			y: -6.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "7A107A852DA0D267"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -381,6 +437,7 @@
 			y: -6.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "3B8C0E9F6EA53804"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -392,6 +449,7 @@
 			y: -6.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "693D0E7C1F354BCA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -403,6 +461,7 @@
 			y: -6.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "352C93C921511705"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -414,6 +473,7 @@
 			y: -6.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "4851B8263AC3B0A8"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -425,6 +485,7 @@
 			y: -6.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "39480BEC54FA8761"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -436,6 +497,7 @@
 			y: -7.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "3B1DA759208C512D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -447,6 +509,7 @@
 			y: -7.5d
 		}
 		{
+			hide_dependent_lines: true
 			id: "335914D32D41CA36"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -460,13 +523,25 @@
 		{
 			id: "10582F03A4A9B3E0"
 			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
 			tasks: [{
 				id: "5F27FF0A76B531D4"
 				item: { count: 1, id: "kubejs:wiki_dust" }
 				type: "item"
 			}]
 			x: 0.0d
-			y: 2.5d
+			y: 4.0d
+		}
+		{
+			id: "2F464A6A7439A6B9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4A8062F123FF66F2"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
 		}
 	]
 }
