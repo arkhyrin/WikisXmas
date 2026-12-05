@@ -138,70 +138,70 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:iron_golem": true
-			"minecraft:chicken": true
-			"benssharks:greatwhiteshark": true
-			"ars_nouveau:wilden_stalker": true
-			"minecraft:tropical_fish": false
-			"ars_nouveau:whirlisprig": true
-			"benssharks:blacktip_reef_shark": true
 			"irons_spellbooks:pyromancer": true
+			"minecraft:iron_golem": true
+			"minecraft:ender_dragon": true
+			"minecraft:parrot": true
+			"minecraft:tropical_fish": false
+			"minecraft:cow": true
+			"minecraft:skeleton": true
+			"minecraft:turtle": true
+			"minecraft:frog": true
+			"minecraft:cave_spider": true
+			"minecraft:salmon": false
+			"benssharks:greatwhiteshark": true
+			"benssharks:tiger_shark": true
 			"ars_elemental:siren_entity": true
-			"benssharks:lemon_shark": true
+			"minecraft:goat": true
+			"minecraft:enderman": true
+			"benssharks:remora": true
+			"minecraft:bat": true
 			"the_knocker:knocker": true
 			"minecraft:rabbit": true
-			"minecraft:witch": true
-			"minecraft:wolf": true
-			"irons_spellbooks:necromancer": true
-			"minecraft:goat": true
-			"ars_nouveau:starbuncle": true
-			"benssharks:whale_shark": true
-			"minecraft:bat": true
-			"ars_nouveau:wilden_hunter": true
-			"minecraft:drowned": true
-			"minecraft:horse": true
-			"minecraft:slime": true
-			"benssharks:pilot_fish": true
-			"minecraft:salmon": false
-			"minecraft:sheep": true
-			"benssharks:bull_shark": true
-			"benssharks:tiger_shark": true
-			"benssharks:megalodon": true
-			"minecraft:turtle": true
-			"minecraft:cow": true
-			"minecraft:zombie": true
-			"minecraft:cave_spider": true
-			"minecraft:frog": true
-			"minecraft:ocelot": true
-			"minecraft:spider": true
-			"benssharks:krill": true
-			"mekanismadditions:baby_creeper": true
-			"minecraft:ender_dragon": true
-			"minecraft:creeper": true
-			"minecraft:glow_squid": true
-			"minecraft:cod": false
-			"minecraft:cat": true
-			"benssharks:nurse_shark": true
-			"benssharks:remora": true
-			"minecraft:camel": true
-			"minecraft:phantom": true
-			"mekanismadditions:baby_skeleton": true
 			"irons_spellbooks:cursed_armor_stand": true
-			"minecraft:skeleton": true
+			"minecraft:cat": true
+			"benssharks:blacktip_reef_shark": true
+			"minecraft:creeper": true
+			"minecraft:ocelot": true
+			"benssharks:bonnethead_shark": true
+			"minecraft:chicken": true
+			"ars_nouveau:wilden_stalker": true
+			"ars_nouveau:whirlisprig": true
+			"minecraft:villager": true
+			"minecraft:slime": true
+			"ars_nouveau:starbuncle": true
+			"mekanismadditions:baby_skeleton": true
+			"minecraft:phantom": true
+			"minecraft:horse": true
 			"minecraft:squid": true
+			"minecraft:wolf": true
+			"benssharks:pilot_fish": true
+			"minecraft:pig": true
+			"minecraft:witch": true
+			"minecraft:zombie": true
 			"minecraft:axolotl": true
+			"benssharks:megalodon": true
+			"minecraft:cod": false
 			"mekanismadditions:baby_enderman": true
 			"ars_elemental:flashjack_entity": true
-			"minecraft:enderman": true
-			"minecraft:pig": true
-			"minecraft:donkey": true
-			"minecraft:villager": true
-			"benssharks:bonnethead_shark": true
-			"minecraft:pufferfish": false
-			"minecraft:zombie_villager": true
-			"ars_nouveau:drygmy": true
+			"ars_nouveau:wilden_hunter": true
+			"minecraft:camel": true
+			"minecraft:glow_squid": true
 			"minecraft:armadillo": true
-			"minecraft:parrot": true
+			"mekanismadditions:baby_creeper": true
+			"minecraft:zombie_villager": true
+			"benssharks:nurse_shark": true
+			"benssharks:lemon_shark": true
+			"minecraft:donkey": true
+			"benssharks:bull_shark": true
+			"benssharks:whale_shark": true
+			"minecraft:sheep": true
+			"minecraft:pufferfish": false
+			"minecraft:drowned": true
+			"benssharks:krill": true
+			"irons_spellbooks:necromancer": true
+			"minecraft:spider": true
+			"ars_nouveau:drygmy": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
