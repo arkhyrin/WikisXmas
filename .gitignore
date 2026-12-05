@@ -10,11 +10,8 @@
 !/pack.toml
 !/index.toml
 !/.github
-<<<<<<< HEAD
-=======
 !/packwiz-installer-bootstrap.jar
 !/update-pack.cmd
->>>>>>> 179bd51 (Update modpack)
 
 kubejs/probe/
 kubejs/exported/

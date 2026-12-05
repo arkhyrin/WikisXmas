@@ -138,70 +138,70 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"benssharks:blacktip_reef_shark": true
-			"benssharks:whale_shark": true
-			"ars_elemental:siren_entity": true
-			"minecraft:cow": true
-			"minecraft:witch": true
 			"minecraft:iron_golem": true
-			"benssharks:krill": true
-			"minecraft:cave_spider": true
-			"minecraft:squid": true
-			"minecraft:armadillo": true
-			"ars_nouveau:wilden_stalker": true
-			"minecraft:wolf": true
-			"minecraft:turtle": true
-			"minecraft:donkey": true
-			"minecraft:villager": true
-			"benssharks:bull_shark": true
-			"minecraft:ender_dragon": true
-			"benssharks:pilot_fish": true
-			"benssharks:lemon_shark": true
-			"minecraft:creeper": true
-			"benssharks:bonnethead_shark": true
-			"minecraft:salmon": false
-			"minecraft:spider": true
-			"minecraft:skeleton": true
-			"irons_spellbooks:necromancer": true
-			"minecraft:phantom": true
-			"benssharks:nurse_shark": true
-			"minecraft:frog": true
-			"minecraft:glow_squid": true
-			"minecraft:enderman": true
-			"minecraft:zombie_villager": true
-			"ars_nouveau:starbuncle": true
-			"minecraft:axolotl": true
-			"minecraft:parrot": true
-			"benssharks:remora": true
-			"the_knocker:knocker": true
-			"mekanismadditions:baby_enderman": true
-			"minecraft:camel": true
-			"minecraft:goat": true
-			"irons_spellbooks:pyromancer": true
+			"minecraft:chicken": true
 			"benssharks:greatwhiteshark": true
-			"minecraft:bat": true
-			"minecraft:horse": true
-			"minecraft:cod": false
-			"minecraft:zombie": true
-			"benssharks:tiger_shark": true
-			"minecraft:cat": true
-			"minecraft:pufferfish": false
+			"ars_nouveau:wilden_stalker": true
 			"minecraft:tropical_fish": false
 			"ars_nouveau:whirlisprig": true
-			"ars_nouveau:wilden_hunter": true
-			"minecraft:ocelot": true
-			"mekanismadditions:baby_creeper": true
-			"irons_spellbooks:cursed_armor_stand": true
-			"minecraft:pig": true
-			"ars_nouveau:drygmy": true
-			"minecraft:sheep": true
-			"mekanismadditions:baby_skeleton": true
-			"ars_elemental:flashjack_entity": true
-			"benssharks:megalodon": true
+			"benssharks:blacktip_reef_shark": true
+			"irons_spellbooks:pyromancer": true
+			"ars_elemental:siren_entity": true
+			"benssharks:lemon_shark": true
+			"the_knocker:knocker": true
 			"minecraft:rabbit": true
-			"minecraft:chicken": true
+			"minecraft:witch": true
+			"minecraft:wolf": true
+			"irons_spellbooks:necromancer": true
+			"minecraft:goat": true
+			"ars_nouveau:starbuncle": true
+			"benssharks:whale_shark": true
+			"minecraft:bat": true
+			"ars_nouveau:wilden_hunter": true
 			"minecraft:drowned": true
+			"minecraft:horse": true
 			"minecraft:slime": true
+			"benssharks:pilot_fish": true
+			"minecraft:salmon": false
+			"minecraft:sheep": true
+			"benssharks:bull_shark": true
+			"benssharks:tiger_shark": true
+			"benssharks:megalodon": true
+			"minecraft:turtle": true
+			"minecraft:cow": true
+			"minecraft:zombie": true
+			"minecraft:cave_spider": true
+			"minecraft:frog": true
+			"minecraft:ocelot": true
+			"minecraft:spider": true
+			"benssharks:krill": true
+			"mekanismadditions:baby_creeper": true
+			"minecraft:ender_dragon": true
+			"minecraft:creeper": true
+			"minecraft:glow_squid": true
+			"minecraft:cod": false
+			"minecraft:cat": true
+			"benssharks:nurse_shark": true
+			"benssharks:remora": true
+			"minecraft:camel": true
+			"minecraft:phantom": true
+			"mekanismadditions:baby_skeleton": true
+			"irons_spellbooks:cursed_armor_stand": true
+			"minecraft:skeleton": true
+			"minecraft:squid": true
+			"minecraft:axolotl": true
+			"mekanismadditions:baby_enderman": true
+			"ars_elemental:flashjack_entity": true
+			"minecraft:enderman": true
+			"minecraft:pig": true
+			"minecraft:donkey": true
+			"minecraft:villager": true
+			"benssharks:bonnethead_shark": true
+			"minecraft:pufferfish": false
+			"minecraft:zombie_villager": true
+			"ars_nouveau:drygmy": true
+			"minecraft:armadillo": true
+			"minecraft:parrot": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
