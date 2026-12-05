@@ -1,0 +1,17 @@
+{
+  "name": "Allthemodium",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagradditions:6",
+  "ingredient": {
+    "item": "allthemodium:allthemodium_block"
+  },
+  "color": "ffdc00",
+  "crux": "allthemodium:allthemodium_block",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": false
+  },
+  "base_secondary_chance": 0,
+  "respects_effective_farmland": false
+}

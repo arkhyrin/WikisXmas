@@ -1,0 +1,17 @@
+{
+  "name": "Unobtainium",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagradditions:6",
+  "ingredient": {
+    "item": "allthemodium:unobtainium_block"
+  },
+  "color": "a000ff",
+  "crux": "allthemodium:unobtainium_block",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": false
+  },
+  "base_secondary_chance": 0,
+  "respects_effective_farmland": false
+}

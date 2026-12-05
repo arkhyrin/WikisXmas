@@ -1,0 +1,22 @@
+{
+	autofocus_id: "1C6AFAD7D4710788"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_end"
+	group: "1FB94E04DCBC11A2"
+	icon: {
+		id: "minecraft:dragon_egg"
+	}
+	id: "59A238AC20A04C4D"
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [{
+		id: "56EA707624C04855"
+		quest_enhance_disable_scroll_paging: false
+		x: 0.5d
+		y: 0.5d
+	}]
+}

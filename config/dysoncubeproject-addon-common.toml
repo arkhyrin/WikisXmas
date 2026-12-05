@@ -1,0 +1,49 @@
+[oreProcessing]
+	#Enable the integrated grinding, washing and thermal processing chain.
+	enabled = true
+	#Total FE charged per input ore. The three UI stages are visual only.
+	# Default: 12000
+	# Range: 0 ~ 9223372036854775807
+	Cost = 12000
+
+[planetaryResources]
+	#Add or replace an ore on one planet: planet_id|namespace:item_id|weight. Example: iron_planet|allthemodium:allthemodium_ore|20. An override bypasses automatic color and tag detection.
+	oreOverrides = []
+	#Disable an item on one planet: planet_id|namespace:item_id. Example: carbon|minecraft:diamond_ore. Disabled entries take precedence over overrides.
+	disabledOres = []
+	#Add or replace a fluid on one planet: planet_id|namespace:fluid_id|weight. Explicit entries bypass automatic chemical-name detection.
+	fluidOverrides = []
+	#Add every source fluid in a tag to one planet: planet_id|namespace:tag|weight. Example: ocean_planet|c:fluids|5. Flowing variants are ignored.
+	fluidTags = []
+	#Disable a fluid on one planet: planet_id|namespace:fluid_id. Disabled entries take precedence over overrides.
+	disabledFluids = []
+	#Custom planet: id|display_name|category|base_template|min_mass_milli_earth|max_mass_milli_earth|abundance_basis_points|namespace:texture_path. Example: custom_red|Custom Red|ROCKY|iron_planet|500|2000|50|dysoncubeproject:textures/gui/planets/custom_red.png
+	customPlanets = []
+	#Custom star: id|display_name|radius_rsun|mass_msun|temperature_k|base_power_fe|special|weight|minimum_wrapped|namespace:texture_path. minimum_wrapped accepts Flux absolute-integer/scientific notation beyond long. Example: custom_star|Custom Star|1|1|5778|3.828e26|false|100|0|dysoncubeproject:textures/gui/stars/custom_star.png
+	customStars = []
+
+[botaniaMana]
+	#Extract planetary mana when a compatible Botania ManaPool API is present.
+	enabled = true
+	#Planet IDs yielding mana alongside successfully mined resources. Empty disables generation; custom planet IDs are allowed. This is an addon resource rule, not Botania worldgen.
+	planetIds = ["symbiotic"]
+	#Mana generated per actually produced mining resource unit on eligible planets. The buffer uses BigNumber and has no int or long capacity limit.
+	# Default: 1
+	# Range: > 0
+	manaPerResourceUnit = 1
+	#Total mana offered to six adjacent real mana pools every five server ticks. This finite Botania API transfer budget is not a buffer capacity.
+	# Default: 1000000
+	# Range: > 0
+	maxManaOutputPerCycle = 1000000
+
+[lightningGeneration]
+	#AE2 Lightning Technology lightning units generated per mined resource unit on GAS_GIANT planets. Zero disables lightning generation. This is separate from FE/Flux energy.
+	# Default: 1
+	# Range: 0 ~ 9223372036854775807
+	gasGiantLightningPerResourceUnit = 1
+
+[integration]
+	#Enable AE2 network integration when an AE2 network is present.
+	aeNetworkEnabled = true
+	#Enable sampled server performance logs tagged [VMP] when VMP is installed.
+	vmpPerformanceLogging = false

@@ -1,0 +1,109 @@
+{
+  "configVersion": 1,
+  "enabled": true,
+  "updateInterval": 5,
+  "autoReconnect": true,
+  "reconnectDelay": 15,
+  "showInMainMenu": true,
+  "afkDetection": true,
+  "afkTimeout": 300,
+  "hideServerIp": true,
+  "hideCoordinates": true,
+  "launcherWarningDismissed": true,
+  "imageUploadsAllowed": true,
+  "discordAccountId": "",
+  "discordAccountName": "",
+  "activeProfileIndex": 0,
+  "profiles": [
+    {
+      "name": "Main Menu",
+      "contextType": "MAIN_MENU",
+      "contextFilter": "",
+      "serverMatchMode": "EXACT",
+      "priority": 10,
+      "activityName": "Wiki\u0027s Xmas - 1.0.0",
+      "details": "In the Main Menu",
+      "state": "...",
+      "timestampMode": "ELAPSED",
+      "showPartySize": false,
+      "largeImageKey": "https://i.imgur.com/mujm49H.jpeg",
+      "largeImageText": "Wiki\u0027s Xmas - 1.0.0 - Minecraft {version}",
+      "smallImageKey": "",
+      "smallImageText": "",
+      "button1Label": "",
+      "button1Url": "",
+      "button2Label": "",
+      "button2Url": "",
+      "screenOverrides": {
+        "main_menu": {
+          "details": "On the Title Screen",
+          "state": "On the Title Screen"
+        },
+        "select_server": {
+          "details": "Selecting a Server",
+          "state": "Browsing multiplayer servers"
+        },
+        "select_world": {
+          "details": "Selecting a World",
+          "state": "Browsing singleplayer worlds"
+        },
+        "create_world": {
+          "details": "Creating a New World",
+          "state": "Configuring world settings"
+        },
+        "options": {
+          "details": "In the Options Menu",
+          "state": "Adjusting settings"
+        },
+        "realms": {
+          "details": "Browsing Realms",
+          "state": "Looking for a Realm to join"
+        },
+        "language": {
+          "details": "Changing Language",
+          "state": "In language settings"
+        }
+      }
+    },
+    {
+      "name": "Wiki\u0027s Xmas - 1.0.0 - Minecraft {version}",
+      "contextType": "SINGLEPLAYER",
+      "contextFilter": "",
+      "serverMatchMode": "EXACT",
+      "priority": 20,
+      "activityName": "Wiki\u0027s Xmas - 1.0.0",
+      "details": "Playing Singleplayer",
+      "state": "{dimension}, {biome}",
+      "timestampMode": "ELAPSED",
+      "showPartySize": false,
+      "largeImageKey": "https://i.imgur.com/mujm49H.jpeg",
+      "largeImageText": "{world}",
+      "smallImageKey": "",
+      "smallImageText": "",
+      "button1Label": "",
+      "button1Url": "",
+      "button2Label": "",
+      "button2Url": ""
+    },
+    {
+      "name": "Wiki\u0027s Xmas - 1.0.0 - Minecraft {version}",
+      "contextType": "MULTIPLAYER",
+      "contextFilter": "",
+      "serverMatchMode": "EXACT",
+      "priority": 20,
+      "activityName": "Wiki\u0027s Xmas - 1.0.0",
+      "details": "Playing Multiplayer",
+      "state": "{server}",
+      "timestampMode": "ELAPSED",
+      "showPartySize": false,
+      "largeImageKey": "https://i.imgur.com/mujm49H.jpeg",
+      "largeImageText": "{server}",
+      "smallImageKey": "",
+      "smallImageText": "",
+      "button1Label": "",
+      "button1Url": "",
+      "button2Label": "",
+      "button2Url": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+#Modpack details, used by the {packname} and {packversion} title variables.
+[pack]
+	#Name of the modpack.
+	name = "Wiki's Xmas"
+	#Version of the modpack.
+	version = "1.0.0"
+
+#Window title for each game state.
+#Variables: {packname}, {packversion}, {mcversion}, {neoforge}, {modcount}, {username},
+#{world} (singleplayer world name), {server} (server name from the server list),
+#{address} (server address, see show_server_address), {modversion:<modid>}.
+#Unknown variables are shown as written.
+[title]
+	#Title in the menus. Leave empty to keep the vanilla title.
+	default = "{packname} {packversion} - Minecraft {mcversion}"
+	#Title in a singleplayer world, including one opened to LAN. Empty uses the default title.
+	singleplayer = ""
+	#Title on a server or in a LAN world of another player. Empty uses the default title.
+	multiplayer = ""
+	#Fill {address} with the server address. When off, {address} is empty, which is safer for streaming.
+	show_server_address = false
+
+#Window icon. Not supported on macOS and Wayland, where the setting is ignored.
+[icon]
+	#Square PNG with transparency, relative to the config folder. 256x256 or 512x512 is recommended.
+	#Sizes 16, 24, 32, 48, 64, 128 and 256 are generated from it.
+	#A file next to it named like icon-16.png is used for that size instead of a generated one.
+	#Leave empty to keep the vanilla icon.
+	file = "customtitleicon/icon.png"
+
+#Title bar look on Windows. Ignored on other systems.
+[titlebar]
+	#system follows the Windows setting for apps (light or dark), light and dark force one.
+	#Needs Windows 10 version 1809 or newer.
+	theme = "system"
+	#Title bar background as #RRGGBB. Empty uses the system color. Windows 11 only.
+	caption_color = ""
+	#Title text as #RRGGBB. Empty uses the system color. Windows 11 only.
+	text_color = ""
+	#Window border as #RRGGBB. Empty uses the system color. Windows 11 only.
+	border_color = ""
+
+#Game window. Size settings take effect at the next start and are skipped in fullscreen.
+[window]
+	#Flash the taskbar button when the game has finished loading and the window is in the background.
+	flash_when_loaded = true
+	#Flash the taskbar button when a server disconnects or kicks you and the window is in the background.
+	flash_on_disconnect = false
+	#Window width when no saved size is used. 0 keeps the default width.
+	# Default: 0
+	# Range: 0 ~ 16384
+	initial_width = 0
+	#Window height when no saved size is used. 0 keeps the default height.
+	# Default: 0
+	# Range: 0 ~ 16384
+	initial_height = 0
+	#Start with a maximized window when no saved size is used.
+	start_maximized = false
+	#Remember the window size, position and maximized state between starts.
+	#Saved in customtitleicon/window-state.json in the game folder, next to the config and mods folders.
+	remember_size = false

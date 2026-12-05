@@ -1,0 +1,31 @@
+{
+	id: "70740837388ED746"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "01BC25FF2F68B006", item: { count: 1, id: "sophisticatedbackpacks:advanced_pump_upgrade" } }
+		{ id: "77792B51873C3B1E", item: { count: 1, id: "sophisticatedbackpacks:advanced_mob_catcher_upgrade" } }
+		{ id: "45E64BAFD2C3F8D0", item: { count: 1, id: "sophisticatedbackpacks:advanced_alchemy_upgrade" } }
+		{ id: "2B6AE3FFD9055849", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" } }
+		{ id: "2BA7DBB3E116D14D", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" } }
+		{ id: "1749D38257BA6BF4", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" } }
+		{ id: "285AE49368CB7A05", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" } }
+		{ id: "396BF5A479DC8B16", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" } }
+		{ id: "4A7C06B58AED9C27", item: { count: 1, id: "sophisticatedbackpacks:auto_smelting_upgrade" } }
+		{ id: "5B8D17C69BFEAD38", item: { count: 1, id: "sophisticatedbackpacks:advanced_void_upgrade" } }
+		{ id: "6C9E28D7AC0FBE49", item: { count: 1, id: "sophisticatedbackpacks:advanced_filter_upgrade" } }
+		{ id: "7DAF39E8BD10CF5A", item: { count: 1, id: "sophisticatedbackpacks:auto_blasting_upgrade" } }
+		{ id: "0C2A7869BF51362A", item: { count: 1, id: "sophisticatedbackpacks:advanced_pickup_upgrade" } }
+		{ id: "1160150E102E8497", item: { count: 1, id: "sophisticatedbackpacks:advanced_compacting_upgrade" } }
+		{ id: "30BA929E0FCF77AA", item: { count: 1, id: "sophisticatedbackpacks:advanced_feeding_upgrade" } }
+		{ id: "30211E853819F779", item: { count: 1, id: "sophisticatedbackpacks:advanced_refill_upgrade" } }
+		{ id: "08A9B05F6A26FF16", item: { count: 1, id: "sophisticatedbackpacks:advanced_magnet_upgrade" } }
+		{ id: "03EE1DC85432303B", item: { count: 1, id: "sophisticatedbackpacks:advanced_restock_upgrade" } }
+		{ id: "4C250591682F2530", item: { count: 1, id: "sophisticatedbackpacks:advanced_deposit_upgrade" } }
+		{ id: "766F1C883541E50D", item: { count: 1, id: "sophisticatedbackpacks:auto_smoking_upgrade" } }
+		{ id: "0638C27146A958E3", item: { count: 1, id: "sophisticatedbackpacks:anvil_upgrade" } }
+		{ id: "1749D38257BA69F4", item: { count: 1, id: "sophisticatedbackpacks:smithing_upgrade" } }
+		{ id: "285AE49368CB7A15", item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" } }
+		{ id: "396BF5A479DC8B26", item: { count: 1, id: "sophisticatedbackpacks:stonecutter_upgrade" } }
+	]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Entro",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:4",
+  "ingredient": {
+    "item": "extendedae:entro_dust"
+  },
+  "color": "03B798",
+  "recipes": {
+    "crafting": false,
+    "infusion": true,
+    "reprocessor": false
+  },
+  "respects_effective_farmland": true
+}

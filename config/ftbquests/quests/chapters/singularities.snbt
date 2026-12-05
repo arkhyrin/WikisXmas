@@ -1,0 +1,823 @@
+{
+	autofocus_id: "6D5B8277EF91E410"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "singularities"
+	group: "590A85D91FAFD2AD"
+	icon: {
+		id: "avaritia:infinity_catalyst"
+	}
+	id: "7D252FC8AFA6FC2A"
+	images: [
+		{
+			click_action: "none:quest_enhance:decorative_anchor:8ac897f1-afe4-4f7d-b814-0ef2fc2a17c6"
+			height: 0.4d
+			id: "4AB8E2E05EA801E7"
+			image: "quest_enhance:textures/icons/decorative_anchor.png"
+			quest_enhance_exclude_from_box_selection: 1b
+			rotation: 165.0d
+			width: 0.4d
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:26:ldlib2:jetbrains_mono_boldCrafting Tables"
+			height: 0.9375d
+			id: "253E79762C5C2CEF"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 6.625d
+			x: -6.5d
+			y: -4.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:26:ldlib2:jetbrains_mono_boldSingularities"
+			height: 1.0625d
+			id: "60E4F87F19900F1A"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 5.5d
+			x: -0.3843537414965752d
+			y: 5.051870748299322d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:26:ldlib2:jetbrains_mono_boldInfinity Ingot"
+			height: 0.75d
+			id: "04A61DEFBD6BC3F7"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 6.8125d
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			click_action: "none:quest_enhance:decorative_anchor:9d5567b8-659d-4ef7-b0db-c30c19683765"
+			height: 0.4d
+			id: "1279A708FB27A1C6"
+			image: "quest_enhance:textures/icons/decorative_anchor.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 0.4d
+			x: -4.0d
+			y: 2.0d
+		}
+	]
+	order_index: 0
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"a:8ac897f1-afe4-4f7d-b814-0ef2fc2a17c6"
+				"q:5b39ce9dc95cae54"
+				"q:7a6b589d14f2eeac"
+			]
+		}
+		{
+			nodes: [
+				"a:8ac897f1-afe4-4f7d-b814-0ef2fc2a17c6"
+				"q:e5bcdcb2579f574"
+			]
+		}
+		{
+			nodes: [
+				"q:e5bcdcb2579f574"
+				"q:3c180cea4f8c581b"
+				"q:1d1d5beb7f972d4c"
+				"q:19262a9bdd8d232b"
+			]
+		}
+		{
+			nodes: [
+				"q:79e80aa1ed119438"
+				"q:7eaa106788df71c1"
+				"q:18f4c288abe3061d"
+				"q:297bced423f103ad"
+			]
+		}
+		{
+			nodes: [
+				"q:5b39ce9dc95cae54"
+				"q:574ed4abf715b31e"
+				"q:71df8d5ea99c306e"
+				"q:726bb4dcd1e9de4c"
+				"q:5bdec9cf44f15ed3"
+			]
+		}
+		{
+			nodes: [
+				"q:20fa46780056c324"
+				"q:4ef6645ec0105bb7"
+				"q:6a13f188c6af37ed"
+				"q:35a3550e5486294a"
+			]
+		}
+		{
+			nodes: [
+				"q:7a6b589d14f2eeac"
+				"q:3546e92aeb7ef0a6"
+				"q:12fade8c5032dc55"
+				"q:3d6e3d6823485c98"
+			]
+		}
+		{
+			nodes: [
+				"q:19262a9bdd8d232b"
+				"q:25fb08058ac727b8"
+			]
+		}
+		{
+			nodes: [
+				"q:297bced423f103ad"
+				"q:25fb08058ac727b8"
+			]
+		}
+		{
+			nodes: [
+				"q:5bdec9cf44f15ed3"
+				"q:25fb08058ac727b8"
+			]
+		}
+		{
+			nodes: [
+				"q:35a3550e5486294a"
+				"q:25fb08058ac727b8"
+			]
+		}
+		{
+			nodes: [
+				"q:3d6e3d6823485c98"
+				"q:25fb08058ac727b8"
+			]
+		}
+		{
+			nodes: [
+				"a:8ac897f1-afe4-4f7d-b814-0ef2fc2a17c6"
+				"q:79e80aa1ed119438"
+			]
+		}
+		{
+			nodes: [
+				"a:8ac897f1-afe4-4f7d-b814-0ef2fc2a17c6"
+				"q:20fa46780056c324"
+			]
+		}
+		{
+			nodes: [
+				"a:9d5567b8-659d-4ef7-b0db-c30c19683765"
+				"a:8ac897f1-afe4-4f7d-b814-0ef2fc2a17c6"
+			]
+		}
+		{
+			nodes: [
+				"q:224d95f514a319f4"
+				"a:9d5567b8-659d-4ef7-b0db-c30c19683765"
+			]
+		}
+	]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "3C180CEA4F8C581B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4D66CEABEABA937A"
+				item: { components: { "avaritia:singularity_id": "avaritia:iron" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "1D1D5BEB7F972D4C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7DA965844E86EB06"
+				item: { components: { "avaritia:singularity_id": "avaritia:steel" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "19262A9BDD8D232B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4F9B95B6652DBA11"
+				item: { components: { "avaritia:singularity_id": "avaritia:lead" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "79E80AA1ED119438"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "61CADD6917DB5365"
+				item: { components: { "avaritia:singularity_id": "avaritia:amethyst_shard" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "7EAA106788DF71C1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "66297E0A24743106"
+				item: { components: { "avaritia:singularity_id": "avaritia:copper" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "18F4C288ABE3061D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7E3C31F894BCC488"
+				item: { components: { "avaritia:singularity_id": "avaritia:blue_ice" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "297BCED423F103AD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "05ABEF4B5758C2F2"
+				item: { components: { "avaritia:singularity_id": "avaritia:tin" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "726BB4DCD1E9DE4C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2C44EE6F8DE82B11"
+				item: { components: { "avaritia:singularity_id": "avaritia:uranium" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "71DF8D5EA99C306E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "58336C57452D4C14"
+				item: { components: { "avaritia:singularity_id": "avaritia:netherite" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "574ED4ABF715B31E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2136DDE081ED4065"
+				item: { components: { "avaritia:singularity_id": "avaritia:redstone" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "20FA46780056C324"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "025C73DC7454523E"
+				item: { components: { "avaritia:singularity_id": "avaritia:refined_obsidian" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "4EF6645EC0105BB7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3258593DCB71907B"
+				item: { components: { "avaritia:singularity_id": "avaritia:bronze" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "6A13F188C6AF37ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4F4F325EDE8E95AB"
+				item: { components: { "avaritia:singularity_id": "avaritia:gold" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "35A3550E5486294A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "60E1347578FF5251"
+				item: { components: { "avaritia:singularity_id": "avaritia:osmium" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "3D6E3D6823485C98"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "28653967CBD8221B"
+				item: { components: { "avaritia:singularity_id": "avaritia:obsidian" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "12FADE8C5032DC55"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3717918BDDE281D0"
+				item: { components: { "avaritia:singularity_id": "avaritia:diamond" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "3546E92AEB7EF0A6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "318645A3F78C4A9D"
+				item: { components: { "avaritia:singularity_id": "avaritia:lapis_lazuli" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "5B39CE9DC95CAE54"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "522E35E63B0DA4FA"
+				item: { components: { "avaritia:singularity_id": "avaritia:coal" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "7A6B589D14F2EEAC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2D41E8F400E9ABFB"
+				item: { components: { "avaritia:singularity_id": "avaritia:glowstone" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "5BDEC9CF44F15ED3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B6AE3A2A56D9C63"
+				item: { components: { "avaritia:singularity_id": "avaritia:emerald" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dep_line_visibility: {
+				0E5BCDCB2579F574: 0b
+				12FADE8C5032DC55: 0b
+				18F4C288ABE3061D: 0b
+				19262A9BDD8D232B: 0b
+				1D1D5BEB7F972D4C: 0b
+				20FA46780056C324: 0b
+				297BCED423F103AD: 0b
+				3546E92AEB7EF0A6: 0b
+				35A3550E5486294A: 0b
+				3C180CEA4F8C581B: 0b
+				3D6E3D6823485C98: 0b
+				4EF6645EC0105BB7: 0b
+				574ED4ABF715B31E: 0b
+				5B39CE9DC95CAE54: 0b
+				5BDEC9CF44F15ED3: 0b
+				6A13F188C6AF37ED: 0b
+				71DF8D5EA99C306E: 0b
+				726BB4DCD1E9DE4C: 0b
+				79E80AA1ED119438: 0b
+				7A6B589D14F2EEAC: 0b
+				7EAA106788DF71C1: 0b
+			}
+			dependencies: [
+				"79E80AA1ED119438"
+				"35A3550E5486294A"
+				"18F4C288ABE3061D"
+				"3C180CEA4F8C581B"
+				"7A6B589D14F2EEAC"
+				"5B39CE9DC95CAE54"
+				"1D1D5BEB7F972D4C"
+				"574ED4ABF715B31E"
+				"4EF6645EC0105BB7"
+				"20FA46780056C324"
+				"12FADE8C5032DC55"
+				"726BB4DCD1E9DE4C"
+				"297BCED423F103AD"
+				"7EAA106788DF71C1"
+				"71DF8D5EA99C306E"
+				"5BDEC9CF44F15ED3"
+				"3546E92AEB7EF0A6"
+				"3D6E3D6823485C98"
+				"6A13F188C6AF37ED"
+				"19262A9BDD8D232B"
+				"0E5BCDCB2579F574"
+			]
+			hide_dependency_lines: true
+			id: "25FB08058AC727B8"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			tasks: [{
+				id: "2544BE6CA8F29CB6"
+				item: { count: 1, id: "avaritia:eternal_singularity" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["25FB08058AC727B8"]
+			id: "0479C26E025DBB39"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			tasks: [{
+				id: "5842E94EB5F50B63"
+				item: { count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			id: "17E2CD31A0C287C7"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			tasks: [{
+				id: "75916C92FA1F394E"
+				item: { count: 1, id: "avaritia:compressed_crafting_table" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["17E2CD31A0C287C7"]
+			id: "4728337FFE8893E3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "327D6768C66ED6E8"
+				item: { count: 1, id: "avaritia:double_compressed_crafting_table" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4728337FFE8893E3"]
+			id: "0BC7B9FC9D67C0F9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "342C09259F4CF4B1"
+				item: { count: 1, id: "avaritia:sculk_crafting_table" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0BC7B9FC9D67C0F9"]
+			id: "0986DC66C9B3B11C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "005DE8AED37CF160"
+				item: { count: 1, id: "avaritia:nether_crafting_table" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0986DC66C9B3B11C"]
+			id: "38B9A6DB836CCD05"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "144B8EB492570AAF"
+				item: { count: 1, id: "avaritia:end_crafting_table" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"38B9A6DB836CCD05"
+				"3D9E56FA295C79A4"
+			]
+			id: "049EBB9FF795BE5D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5C5B16ADFE40D982"
+				item: { count: 1, id: "avaritia:extreme_crafting_table" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0BC7B9FC9D67C0F9"]
+			id: "3029682395839FDB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 15
+				id: "1CE407C75C5A8195"
+				item: {
+					count: 1
+					id: "avaritia:diamond_lattice"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "61F08F1A7231268F"
+				item: { count: 1, id: "avaritia:diamond_lattice" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3029682395839FDB"]
+			id: "3D9E56FA295C79A4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 9
+				id: "29CD1F4C059F4E4D"
+				item: {
+					count: 1
+					id: "avaritia:crystal_matrix_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "79071D0EB7F13653"
+				item: { count: 1, id: "avaritia:crystal_matrix_ingot" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["049EBB9FF795BE5D"]
+			id: "11568B1581589CB3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "616B7EAD71561E9D"
+				item: { count: 1, id: "avaritia:neutron_collector" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["11568B1581589CB3"]
+			id: "3618B701E21C92E0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1832979A6597E4DB"
+				item: { count: 1, id: "avaritia:neutron_pile" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3618B701E21C92E0"]
+			id: "799A2ECD70113D85"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01D5164435CA8C7C"
+				item: { count: 1, id: "avaritia:neutron_nugget" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dep_line_visibility: {
+				799A2ECD70113D85: 1b
+			}
+			dependencies: ["799A2ECD70113D85"]
+			id: "2E429B3E377BFAF9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E8CFE5AB453A5F2"
+				item: { count: 1, id: "avaritia:neutron_ingot" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3D9E56FA295C79A4"
+				"38B9A6DB836CCD05"
+			]
+			id: "5FA04E0F879973ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "332BEFAF068ED832"
+				item: { count: 1, id: "avaritia:crystal_pickaxe" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["049EBB9FF795BE5D"]
+			id: "30E703AE91981B0A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "37CB7246804B1478"
+				item: { count: 1, id: "avaritia:cosmic_meatballs" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"2E429B3E377BFAF9"
+				"7E2B88B2EAECC873"
+				"323AE4E8814B294B"
+				"30E703AE91981B0A"
+				"2825A50E8A9AB085"
+				"25FB08058AC727B8"
+				"5A374F3409B32319"
+			]
+			id: "06F2B576A6253E18"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			tasks: [{
+				id: "0BC7F68C07B81863"
+				item: { count: 1, id: "avaritia:infinity_catalyst" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5FA04E0F879973ED"]
+			id: "2825A50E8A9AB085"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3C7DC662D2F15783"
+				item: { count: 1, id: "minecraft:bedrock" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["049EBB9FF795BE5D"]
+			id: "323AE4E8814B294B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "57F57508EAB11DFC"
+				item: { count: 1, id: "avaritia:ultimate_stew" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3618B701E21C92E0"]
+			id: "5A374F3409B32319"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "246F410B214097E5"
+				item: { count: 1, id: "avaritia:record_fragment" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dep_line_visibility: {
+				2E429B3E377BFAF9: 0b
+			}
+			dependencies: ["2E429B3E377BFAF9"]
+			id: "7E2B88B2EAECC873"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1805796090AA7589"
+				item: { count: 1, id: "avaritia:endest_pearl" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: {
+				2E429B3E377BFAF9: 1b
+			}
+			dependencies: ["2E429B3E377BFAF9"]
+			id: "224D95F514A319F4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "056689F75E672443"
+				item: { count: 1, id: "avaritia:neutron_compressor" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["224D95F514A319F4"]
+			hide_dependency_lines: true
+			id: "0E5BCDCB2579F574"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3DDE053A1F1E9D7F"
+				item: { components: { "avaritia:singularity_id": "avaritia:quartz" }, count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06F2B576A6253E18"]
+			id: "6D5B8277EF91E410"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			tasks: [{
+				id: "45BAB2AB6B0BD097"
+				item: { count: 1, id: "avaritia:infinity_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+	]
+}

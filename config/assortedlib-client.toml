@@ -1,0 +1,3 @@
+[manual]
+	#Show a check mark beside the crosshair when what it is on has an instruction manual page.
+	showPageIndicator = true

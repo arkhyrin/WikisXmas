@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "images": [
+    {
+      "url": "https://i.imgur.com/mujm49H.jpeg",
+      "name": "mujm49H",
+      "lastUsed": 1796086311420
+    },
+    {
+      "url": "https://files.catbox.moe/vylbxl.png",
+      "name": "icon",
+      "file": "wikixmas.png",
+      "sha256": "b94688df4d919e7330f5af5625a8aef6500cd53291167944d8e949ec3934965f",
+      "lastUsed": 1796086290938
+    }
+  ],
+  "uploads": [
+    {
+      "url": "https://files.catbox.moe/vylbxl.png",
+      "name": "icon",
+      "file": "wikixmas.png",
+      "sha256": "b94688df4d919e7330f5af5625a8aef6500cd53291167944d8e949ec3934965f",
+      "lastUsed": 1796086290938
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[migration]
+	#Set this to true to keep a player's recipe book and advancement progress, and a world's structures and unopened chest loot, when a mod moves them to new ids, as one split into several mods does.
+	carryOverMovedIds = true
+
+[creative]
+	#Set this to true to hide items from the creative menu when nothing installed provides their material, like a tin chest without a mod that adds tin.
+	hideUncraftableItems = false

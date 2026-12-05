@@ -1,0 +1,17 @@
+{
+  "name": "Vibranium",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagradditions:6",
+  "ingredient": {
+    "item": "allthemodium:vibranium_block"
+  },
+  "color": "00ffc6",
+  "crux": "allthemodium:vibranium_block",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": false
+  },
+  "base_secondary_chance": 0,
+  "respects_effective_farmland": false
+}

@@ -1,0 +1,42 @@
+{
+	icon: {
+		id: "minecraft:chest"
+	}
+	id: "5E2DD81E81033BD6"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 4
+			id: "002BC952AA3D4EC6"
+			item: {
+				count: 1
+				id: "farmersdelight:rice"
+			}
+		}
+		{
+			count: 4
+			id: "4E823F2EA1542F89"
+			item: {
+				count: 1
+				id: "farmersdelight:onion"
+			}
+		}
+		{
+			count: 4
+			id: "2223D6AC8F66CE5B"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage_seeds"
+			}
+		}
+		{
+			count: 4
+			id: "6E7D1205A4DB5339"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato_seeds"
+			}
+		}
+	]
+}

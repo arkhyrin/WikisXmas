@@ -1,0 +1,9 @@
+[parts]
+	#Set this to false to turn off assorteddragonfruit. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assorteddragonfruit = true
+	#Set this to false to turn off assortedhealth. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedhealth = true
+	#Set this to false to turn off assortedkitchen. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedkitchen = true
+	#Set this to false to turn off assortedsodas. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedsodas = true

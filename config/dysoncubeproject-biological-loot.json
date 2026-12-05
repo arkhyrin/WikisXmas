@@ -1,0 +1,13 @@
+{
+  "format_version": 1,
+  "_说明": "按实体ID配置固定掉落候选。entities留空沿用数据包；修改后执行/reload。一个蛋只产出玩家选中的候选，不是随机抽取或全部产出。",
+  "entities": {},
+  "_example": {
+    "minecraft:zombie": {
+      "drops": [
+        { "id": "minecraft:rotten_flesh", "count": 4 },
+        { "id": "minecraft:iron_ingot", "count": 1 }
+      ]
+    }
+  }
+}

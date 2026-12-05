@@ -1,0 +1,23 @@
+{
+	id: "366D7C7FC6E5D538"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 4
+			id: "6904854A547BF897"
+			item: {
+				count: 1
+				id: "functionalstorage:max_storage_upgrade"
+			}
+		}
+		{
+			count: 4
+			id: "118380F49F777ADE"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:stack_upgrade_omega_tier"
+			}
+		}
+	]
+}

@@ -1,0 +1,5 @@
+[dragonFruit]
+	#The chance that breaking a cactus also drops dragon fruit. Set to 0 to turn the drop off.
+	# Default: 0.33
+	# Range: 0.0 ~ 1.0
+	dropChance = 0.33

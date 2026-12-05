@@ -1,0 +1,10 @@
+{
+  // default: true
+  "enableCannibalism": true,
+  // default: true
+  "playerDropFlesh": true,
+  // default: true
+  "knifeDropFlesh": true,
+  // default: true
+  "addVillagerTrades": true
+}
