@@ -1,0 +1,26 @@
+filename = 'dyson_expand-1.21.1-2.0.0.jar'
+name = 'Dyson_Expand'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'dyson_expand-1.21.1-2.0.0.jar'
+
+[download]
+hash = 'a11392a93d39337d5e4032679a7110cbeabbc1e9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9289168
+project-id = 1587838
+
+[[x-prismlauncher-dependencies]]
+addonId = '364466'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1345066'
+type = 'REQUIRED'

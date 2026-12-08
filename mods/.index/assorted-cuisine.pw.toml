@@ -1,0 +1,22 @@
+filename = 'assortedcuisine-neoforge-1.21.1-21.1.0.0.jar'
+name = 'Assorted Cuisine'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Assorted Cuisine 21.1.0.0 (NeoForge)'
+
+[download]
+hash = 'b23e3b4106e353e2710c3d5c56205b711bc9db7e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9812422
+project-id = 1700320
+
+[[x-prismlauncher-dependencies]]
+addonId = '851677'
+type = 'REQUIRED'

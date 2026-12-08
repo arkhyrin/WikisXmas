@@ -1,0 +1,19 @@
+filename = 'nexuslib-neoforge-1.21.1-1.2.2.jar'
+name = 'NexusLib'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'nexuslib-neoforge-1.21.1-1.2.2.jar'
+
+[download]
+hash = '75f85c9595defbf881facc087e06ca105a0f219e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9962091
+project-id = 1279113

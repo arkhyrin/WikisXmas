@@ -1,0 +1,1742 @@
+{
+	autofocus_id: "6F69857B132C7097"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mystical_agriculture"
+	group: "7FB09D6E15982927"
+	icon: {
+		id: "mysticalagradditions:insanium_essence"
+	}
+	id: "66D5B2041C876D16"
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:26:ldlib2:jetbrains_mono_boldElemental Seeds"
+			height: 1.0521431992337165d
+			id: "466928102214CD98"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 6.423611111111112d
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:26:ldlib2:jetbrains_mono_boldResource Seeds"
+			height: 1.3888888888888888d
+			id: "6969E1A07696211B"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 8.47953216374269d
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:26:ldlib2:jetbrains_mono_boldMob Seeds"
+			height: 0.7657327586206896d
+			id: "79B8C41AE0D1EA9F"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 4.675d
+			x: 6.5d
+			y: -4.5d
+		}
+	]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "412C8C0AA632EA0E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "780C6B57547B543A"
+				item: { count: 1, id: "mysticalagriculture:inferium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["412C8C0AA632EA0E"]
+			id: "1075E220CBCA85C5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "209AE0D1B9280B03"
+				item: { count: 1, id: "mysticalagriculture:inferium_seeds" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1BD0D0351000FC6E"]
+			id: "31B75A010B9383FE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "636A1BFFA8A52738"
+				item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5793290521733854"]
+			id: "3384FA074534CEA5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4F3CB5D3E253022E"
+				item: { count: 1, id: "mysticalagriculture:prosperity_seed_base" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3090B201C9E779BB"]
+			id: "655470CAAD309128"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "53CF8D16251EFBDF"
+				item: { count: 1, id: "mysticalagriculture:soulium_gemstone" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3090B201C9E779BB"]
+			id: "5233F0F4BB98B165"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B77977CA6D88643"
+				item: { count: 1, id: "mysticalagriculture:soulium_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1075E220CBCA85C5"]
+			id: "3090B201C9E779BB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7D2468C4478170A7"
+				item: { count: 1, id: "mysticalagriculture:soulium_dust" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5793290521733854"]
+			id: "00C974D2ACFD94CA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7432DE38A8DDF7B1"
+				item: { count: 1, id: "mysticalagriculture:prosperity_gemstone" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1075E220CBCA85C5"]
+			id: "5793290521733854"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3694556AC3F33CC3"
+				item: { count: 1, id: "mysticalagriculture:prosperity_shard" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3090B201C9E779BB"]
+			id: "4C4590151B673846"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "709B9B4983B2FBAB"
+				item: { count: 1, id: "mysticalagriculture:soulium_seed_base" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5793290521733854"]
+			id: "4EA0F71E9157B6C6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2402F4162B48F977"
+				item: { count: 1, id: "mysticalagriculture:prosperity_ingot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["412C8C0AA632EA0E"]
+			id: "4C6AB060EED1F49A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C2AD24152A0367A"
+				item: { count: 1, id: "mysticalagriculture:inferium_gemstone" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["412C8C0AA632EA0E"]
+			id: "1A9E83B4E9BC40D5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5DB0502E24CA0DE2"
+				item: { count: 1, id: "mysticalagriculture:inferium_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["31B75A010B9383FE"]
+			id: "6384ED096CFC220F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "03F4B8BA91E67FA9"
+				item: { count: 1, id: "mysticalagriculture:tertium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6384ED096CFC220F"]
+			id: "25F99C9C820916D4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1521CA2675DD5EC7"
+				item: { count: 1, id: "mysticalagriculture:imperium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["25F99C9C820916D4"]
+			id: "3BFB77F9F1168AB1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4878679AB269DA69"
+				item: { count: 1, id: "mysticalagriculture:supremium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7FEE175839401206"]
+			id: "3908CB2EEA41C3B6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6F65948A986E359C"
+				item: { count: 1, id: "mysticalagriculture:awakened_supremium_essence" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3BFB77F9F1168AB1"]
+			id: "323EE30F15DBA78F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "23182EDCE4E0DFBE"
+				item: { count: 1, id: "mysticalagradditions:insanium_essence" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"31B75A010B9383FE"
+				"1A9E83B4E9BC40D5"
+			]
+			id: "48F4B466F4B70AA7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01F3B6272955969F"
+				item: { count: 1, id: "mysticalagriculture:prudentium_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6384ED096CFC220F"]
+			id: "51DBF3183B1C8912"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "349C8E191B80E629"
+				item: { count: 1, id: "mysticalagriculture:tertium_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["25F99C9C820916D4"]
+			id: "5D202AE521AC096F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "628FD8ACFDE4E551"
+				item: { count: 1, id: "mysticalagriculture:imperium_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3BFB77F9F1168AB1"]
+			id: "342C018A6E95C004"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7DA3801B74AC1FE0"
+				item: { count: 1, id: "mysticalagriculture:supremium_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3908CB2EEA41C3B6"]
+			id: "17EF12AF8C77374F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7C252647139AA805"
+				item: { count: 1, id: "mysticalagriculture:awakened_supremium_ingot" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["323EE30F15DBA78F"]
+			id: "1DCDD927079C6A3B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "161936C4D553880C"
+				item: { count: 1, id: "mysticalagradditions:insanium_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"31B75A010B9383FE"
+				"4C6AB060EED1F49A"
+			]
+			id: "7763564C7A8B4FDC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7FC7B203E90F05A3"
+				item: { count: 1, id: "mysticalagriculture:prudentium_gemstone" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6384ED096CFC220F"]
+			id: "0CBB85881BC5D14F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "12D4DA520E67AC62"
+				item: { count: 1, id: "mysticalagriculture:tertium_gemstone" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["25F99C9C820916D4"]
+			id: "6D1C941FAC1532BF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "792C640988F63648"
+				item: { count: 1, id: "mysticalagriculture:imperium_gemstone" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3BFB77F9F1168AB1"]
+			id: "2CB33995C534DB68"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0F8F24F41D18C469"
+				item: { count: 1, id: "mysticalagriculture:supremium_gemstone" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3908CB2EEA41C3B6"]
+			id: "6B801F1A4413F49C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B08432532E9FDDF"
+				item: { count: 1, id: "mysticalagriculture:awakened_supremium_gemstone" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["323EE30F15DBA78F"]
+			id: "37C18BFEF46FAC21"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "389F0B6614255D75"
+				item: { count: 1, id: "mysticalagradditions:insanium_gemstone" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "72461E3F049FCE4C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "45A5D44C76295F63"
+				item: { count: 1, id: "mysticalagriculture:air_seeds" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "44B1E9C71DB617A9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3ACA4282C8FADA35"
+				item: { count: 1, id: "mysticalagriculture:earth_seeds" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "11F381DC27B81DDD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "00B0066404F7D6E6"
+				item: { count: 1, id: "mysticalagriculture:water_seeds" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "4D52D5B6A8102F35"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01F2A692EA0FAB0F"
+				item: { count: 1, id: "mysticalagriculture:fire_seeds" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "7DD1D0992CE76852"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "28AB9569824CCD45"
+				item: { count: 1, id: "mysticalagriculture:deepslate_seeds" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "16E014A9D23E5D6A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "56948ECE9983B503"
+				item: { count: 1, id: "mysticalagriculture:ice_seeds" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "0E61E335CBD55E05"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7DA5ED9BCF290160"
+				item: { count: 1, id: "mysticalagriculture:wood_seeds" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "69CF4812FA4488B1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4FC95AA637220FB5"
+				item: { count: 1, id: "mysticalagriculture:dirt_seeds" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:stone_seeds"
+			}
+			id: "6AECEF884C7FC146"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "47818C9588E6793A"
+				item: { count: 1, id: "mysticalagriculture:stone_seeds" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "3AAE64C3503110CC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "639CDCD33E6AA3B1"
+				item: { count: 1, id: "mysticalagriculture:nature_seeds" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "1C67E830E1219C50"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0A7269A0F6CED719"
+				item: { count: 1, id: "mysticalagriculture:sulfur_seeds" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "3100D73D18001644"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6E832482F65C9526"
+				item: { count: 1, id: "mysticalagriculture:dye_seeds" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "6447EA7BF70CBDAD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02F623F1CBA68F22"
+				item: { count: 1, id: "mysticalagriculture:nether_seeds" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "7E8F559ABF885B7A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4C4F72E87CCF7D0A"
+				item: { count: 1, id: "mysticalagriculture:coal_seeds" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "14DF4103F72A4E01"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2DEA234DD5CF50DB"
+				item: { count: 1, id: "mysticalagriculture:coral_seeds" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "285E84FED67FF269"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "600FF2F86E75FC10"
+				item: { count: 1, id: "mysticalagriculture:honey_seeds" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "05950D81BAE208FA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "30D8C87DF177FA8A"
+				item: { count: 1, id: "mysticalagriculture:amethyst_seeds" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "4C3EEC1C98755512"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "04C1F2F63A2F4D1F"
+				item: { count: 1, id: "mysticalagriculture:rubber_seeds" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "44A8FE55676C23D9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5F0FF81D99CE3452"
+				item: { count: 1, id: "mysticalagriculture:silicon_seeds" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "324769DD25C1C365"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1FBB80C5348F9A7F"
+				item: { count: 1, id: "mysticalagriculture:tin_seeds" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "190F5106FD6999E6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "410BA13562F49DF6"
+				item: { count: 1, id: "mysticalagriculture:bronze_seeds" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "6832C8CCF88B1EBC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "22DFDB2BD574E667"
+				item: { count: 1, id: "mysticalagriculture:sculk_seeds" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "2CF483C9BC9AF386"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "383AEF002B7BBCDD"
+				item: { count: 1, id: "mysticalagriculture:prismarine_seeds" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "2453B130A28AD4F2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "44A13FAF054D818E"
+				item: { count: 1, id: "mysticalagriculture:silver_seeds" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "729FDCD24E63DEC9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0249BA50A1339B54"
+				item: { count: 1, id: "mysticalagriculture:lead_seeds" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "46C9993E25E4A86D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1B8AE3F6707C81D7"
+				item: { count: 1, id: "mysticalagriculture:sky_stone_seeds" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "3C4112939CAEB321"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "79D7FE71990B593B"
+				item: { count: 1, id: "mysticalagriculture:certus_quartz_seeds" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "6B00EC9FA0CE1B39"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3EF6FA8946C6B712"
+				item: { count: 1, id: "mysticalagriculture:obsidian_seeds" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "5015C9A9C0238940"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6AB566C04F825F54"
+				item: { count: 1, id: "mysticalagriculture:redstone_seeds" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "11A011D3D0A32194"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6599B36823AB3155"
+				item: { count: 1, id: "mysticalagriculture:glowstone_seeds" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "364027C0A1768B50"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "486A4343C7075831"
+				item: { count: 1, id: "mysticalagriculture:nether_quartz_seeds" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "0E8A673912AF634A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1D73B923A68F63D2"
+				item: { count: 1, id: "mysticalagriculture:copper_seeds" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "0865E5C1E338BE50"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0ED2B8485D330D07"
+				item: { count: 1, id: "mysticalagriculture:iron_seeds" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "40C66301B94D44DE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6DFAF5177FA8FCA8"
+				item: { count: 1, id: "mysticalagriculture:osmium_seeds" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "689E3C0783CD83CF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1736F5E5742DD1CD"
+				item: { count: 1, id: "mysticalagriculture:fluorite_seeds" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "2B3BBE77F568BB3F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "560F886D9774B450"
+				item: { count: 1, id: "mysticalagriculture:refined_glowstone_seeds" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "40FFD7849C5A4284"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7A404BE1002EEC4F"
+				item: { count: 1, id: "mysticalagriculture:refined_obsidian_seeds" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "42E27CFDB6F5E7C8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "48888124794E2BC9"
+				item: { count: 1, id: "mysticalagriculture:fluix_seeds" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "3AFC8E0D4AB8AEFF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "66E082DD0304E64C"
+				item: { count: 1, id: "mysticalagriculture:energized_steel_seeds" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "1A0467FD91BD52F3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4674FFD744C52343"
+				item: { count: 1, id: "mysticalagriculture:blazing_crystal_seeds" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "205945FF9A03A35A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "013A1C12664BC10E"
+				item: { count: 1, id: "mysticalagriculture:soulium_seeds" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "7E64382FAAA32DE8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7EA99CAAD06CF029"
+				item: { count: 1, id: "mysticalagriculture:uranium_seeds" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "22885B3B4A9F199C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "26DF38CEC67B9340"
+				item: { count: 1, id: "mysticalagriculture:nickel_seeds" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "4DFE5AF171EB0942"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "68684B9FD802D7D3"
+				item: { count: 1, id: "mysticalagriculture:steel_seeds" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "47256B42B4668E20"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7305BC5E2C420489"
+				item: { count: 1, id: "mysticalagriculture:experience_seeds" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "0D67D2165FDBB073"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5BE61C591D8CAD55"
+				item: { count: 1, id: "mysticalagriculture:end_seeds" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "434AE267A8DA3244"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "55C49B1D19FBEEF6"
+				item: { count: 1, id: "mysticalagriculture:lapis_lazuli_seeds" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "2DECA58423E057B7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0A41DCBB01A54C4F"
+				item: { count: 1, id: "mysticalagriculture:gold_seeds" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "74B5A85A0ECC1145"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "446003B2707FF000"
+				item: { count: 1, id: "mysticalagriculture:entro_seeds" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "119949622709D07A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "78DD568EE970C9DC"
+				item: { count: 1, id: "mysticalagriculture:diamond_seeds" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "5E823898FD79C307"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "778EDA65DBBEACB3"
+				item: { count: 1, id: "mysticalagriculture:emerald_seeds" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "2509C2373C6BC04E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2F591C3E180C8BB0"
+				item: { count: 1, id: "mysticalagriculture:netherite_seeds" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "6B118AA98BCC4984"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0FB14913C553D951"
+				item: { count: 1, id: "mysticalagriculture:draconium_seeds" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "6CD549AB68F7E794"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "39A31368E7E17F39"
+				item: { count: 1, id: "mysticalagriculture:niotic_crystal_seeds" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "18769FE474C8238C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "35D540705E3AE144"
+				item: { count: 1, id: "mysticalagriculture:spirited_crystal_seeds" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "5FA0D4494C0BBE83"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "06737FF12F338146"
+				item: { count: 1, id: "mysticalagriculture:uraninite_seeds" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "7272412C02D423CB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5C8FA84BD2E07F9F"
+				item: { count: 1, id: "mysticalagriculture:allthemodium_seeds" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "53F7DAD4C5843A46"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "57DF6D7152CB4BD3"
+				item: { count: 1, id: "mysticalagriculture:vibranium_seeds" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "36B186C9A0595B3C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7A50DA31C8F2CE58"
+				item: { count: 1, id: "mysticalagriculture:unobtainium_seeds" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "15190BCCCD231B94"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3540086FF54707DB"
+				item: { count: 1, id: "mysticalagriculture:nether_star_seeds" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "50B81CA04FDA6250"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5FB58A38B9962F1F"
+				item: { count: 1, id: "mysticalagriculture:awakened_draconium_seeds" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "4F98924BAD0C0339"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5BAC88C9C3137F12"
+				item: { count: 1, id: "mysticalagriculture:dragon_egg_seeds" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "425BB7D8648944E3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2D2D96BC7A818AE1"
+				item: { count: 1, id: "mysticalagriculture:neutronium_seeds" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["12F843E950AE4ABD"]
+			hide_dependency_lines: true
+			id: "03DDF7F08CD1A08D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01151233003454BE"
+				item: { count: 1, id: "mysticalagriculture:nitro_crystal_seeds" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "606FBC409CEA1D21"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "42E6E3A454506720"
+				item: { count: 1, id: "mysticalagriculture:cow_seeds" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "595BCD1F58C07020"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5CB11E22FE26DD0B"
+				item: { count: 1, id: "mysticalagriculture:pig_seeds" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "7509DF2DF67878A4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3C306EFF42CDA3CA"
+				item: { count: 1, id: "mysticalagriculture:chicken_seeds" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "03DADB7CC60CBC67"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5CD3FE72AB27BFD9"
+				item: { count: 1, id: "mysticalagriculture:armadillo_seeds" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "72E26ADA1D6B0E91"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "03950D126923539C"
+				item: { count: 1, id: "mysticalagriculture:sheep_seeds" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "7629F2E49D4A20F8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "27493A94E470F06D"
+				item: { count: 1, id: "mysticalagriculture:squid_seeds" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "49C8B01274CB8984"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6E6BE8FB249276B0"
+				item: { count: 1, id: "mysticalagriculture:fish_seeds" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "2571236E8E40C878"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "76C5FD20EE55AC14"
+				item: { count: 1, id: "mysticalagriculture:slime_seeds" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "19D4898EDC2EBDDB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "126989E53B6D1118"
+				item: { count: 1, id: "mysticalagriculture:turtle_seeds" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "5388CCA48463CB7F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1A1E086B2BB53819"
+				item: { count: 1, id: "mysticalagriculture:zombie_seeds" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "6B53CD42B5C496F8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C2CBD34BD17B807"
+				item: { count: 1, id: "mysticalagriculture:skeleton_seeds" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "1B12E25A2F73A221"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "68F97A1AD32E2CAC"
+				item: { count: 1, id: "mysticalagriculture:creeper_seeds" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "1206C9A40C7E778F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0474040B97416FBD"
+				item: { count: 1, id: "mysticalagriculture:spider_seeds" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "0AA055ADECF1B757"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "63B09881F077D6A3"
+				item: { count: 1, id: "mysticalagriculture:phantom_seeds" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "444C56ABF6B1BD2D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "22E1CEC61AE60106"
+				item: { count: 1, id: "mysticalagriculture:rabbit_seeds" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "3105D469CD8ADAEF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0FD5D0E88062841D"
+				item: { count: 1, id: "mysticalagriculture:breeze_seeds" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "5AF3CB2CF3203EBE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "53BCA87D70357EB8"
+				item: { count: 1, id: "mysticalagriculture:blaze_seeds" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "7CD35AAE823134DC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "641D1B177FC1E20A"
+				item: { count: 1, id: "mysticalagriculture:ghast_seeds" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "2BD8C969071FB6EC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A3952861ED6FB38"
+				item: { count: 1, id: "mysticalagriculture:enderman_seeds" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12F843E950AE4ABD"
+				"3127FDF266F60BD6"
+			]
+			hide_dependency_lines: true
+			id: "04BC5F6FBE011611"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "497C4CD16B3589A2"
+				item: { count: 1, id: "mysticalagriculture:wither_skeleton_seeds" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["412C8C0AA632EA0E"]
+			id: "1BD0D0351000FC6E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1BD5503A83A299D3"
+				item: { count: 1, id: "mysticalagriculture:infusion_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3BFB77F9F1168AB1"]
+			id: "6F69857B132C7097"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			tasks: [{
+				id: "1C3690D6D722EA21"
+				item: { count: 1, id: "mysticalagriculture:master_infusion_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["1075E220CBCA85C5"]
+			id: "12F843E950AE4ABD"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			tasks: [
+				{
+					id: "50B8EC4656B054E9"
+					item: { count: 1, id: "mysticalagriculture:infusion_altar" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "57A693834C02E3AB"
+					item: { count: 1, id: "mysticalagriculture:infusion_pedestal" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["412C8C0AA632EA0E"]
+			id: "3C33E686E011193F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "59FD33D57F6CC1CD"
+				item: { count: 1, id: "mysticalagriculture:harvester" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C4590151B673846"]
+			id: "3127FDF266F60BD6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "213F7040E29A486B"
+				item: { count: 1, id: "mysticalagriculture:soul_extractor" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1A9E83B4E9BC40D5"]
+			id: "224E4AB91DBFBD26"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3328D651A0261850"
+				item: { count: 1, id: "mysticalagriculture:inferium_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48F4B466F4B70AA7"]
+			id: "7E1FCBC573348E12"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4D7E4B633AF00116"
+				item: { count: 1, id: "mysticalagriculture:prudentium_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["51DBF3183B1C8912"]
+			id: "074EBADA1199B893"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2791D8424A5B1354"
+				item: { count: 1, id: "mysticalagriculture:tertium_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5D202AE521AC096F"]
+			id: "0160DC07B916D7B6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6ACB0A9E899E5A01"
+				item: { count: 1, id: "mysticalagriculture:imperium_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["342C018A6E95C004"]
+			id: "00A4A0C9F210D638"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02CCD90669617883"
+				item: { count: 1, id: "mysticalagriculture:supremium_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["17EF12AF8C77374F"]
+			id: "1F604AEE03850EDB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1DF795E40CCBF2AB"
+				item: { count: 1, id: "mysticalagriculture:awakened_supremium_upgrade" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3BFB77F9F1168AB1"]
+			id: "7FEE175839401206"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "7779A89DEF7D1953"
+					item: { count: 1, id: "mysticalagriculture:awakening_altar" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7C14BE744C4ECC2D"
+					item: { count: 1, id: "mysticalagriculture:awakening_pedestal" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1388BD6E239B6F17"
+					item: { count: 1, id: "mysticalagriculture:essence_vessel" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -8.5d
+		}
+	]
+}

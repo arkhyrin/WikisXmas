@@ -1,6 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"brewery:beer_barley"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"kubejs:fisch_wiki"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:diamond_hoe","components":"{\"minecraft:attribute_modifiers\":{modifiers:[{amount:0.0d,id:\"minecraft:base_attack_damage\",operation:\"add_value\",slot:\"mainhand\",type:\"minecraft:generic.attack_damage\"},{amount:0.0d,id:\"minecraft:base_attack_speed\",operation:\"add_value\",slot:\"mainhand\",type:\"minecraft:generic.attack_speed\"},{amount:0.25d,id:\"botanypots:test_yield\",operation:\"add_value\",slot:\"mainhand\",type:\"botanypots:yield\"}]},\"minecraft:unbreakable\":{}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

@@ -1,0 +1,22 @@
+filename = 'FluxNetworks-Ultimate-Addon-1.21.1-1.0.29.jar'
+name = 'Flux Networks Ultimate Addon'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'FluxNetworks-Ultimate-Addon-1.21.1-1.0.29.jar'
+
+[download]
+hash = 'a5a90372754f1eeb595320da1937c7dbb365c7ed'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9713731
+project-id = 1655196
+
+[[x-prismlauncher-dependencies]]
+addonId = '248020'
+type = 'REQUIRED'

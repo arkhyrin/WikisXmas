@@ -13,10 +13,124 @@
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
-	quests: [{
-		id: "56EA707624C04855"
-		quest_enhance_disable_scroll_paging: false
-		x: 0.5d
-		y: 0.5d
-	}]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:end_portal_frame"
+			}
+			id: "7C6E870FA4E0738F"
+			quest_enhance_disable_scroll_paging: false
+			size: 3.0625d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: {
+					id: "minecraft:end_portal_frame"
+				}
+				id: "002454E5C71D4252"
+				type: "dimension"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7C6E870FA4E0738F"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "590BDBA2B659404C"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.3125d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: {
+					id: "minecraft:dragon_head"
+				}
+				id: "0F7AF444C8E246B9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["590BDBA2B659404C"]
+			id: "147B5AA7DFFAF63E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "32EB1F614D49F0A8"
+				item: { count: 1, id: "minecraft:dragon_egg" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["590BDBA2B659404C"]
+			id: "4EC4C778820645E7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				biome: "minecraft:end_midlands"
+				disable_toast: true
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "4B4444AECBCA565A"
+				type: "biome"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["590BDBA2B659404C"]
+			id: "5C10F76BD716A62B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				advancement: "minecraft:end/respawn_dragon"
+				criterion: ""
+				id: "355F7F0BF1CE1849"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4EC4C778820645E7"]
+			id: "0BC3EAB0D8E1C149"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: {
+					id: "minecraft:end_stone_bricks"
+				}
+				id: "3F01A2DFCF95E7D8"
+				structure: "minecraft:end_city"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4EC4C778820645E7"]
+			id: "60DA269F3BCC6707"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19A4353EF5A66A1F"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4EC4C778820645E7"]
+			id: "54C0612D9725B594"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3F1AF5528117DAB2"
+				item: { count: 1, id: "minecraft:shulker_shell" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.5d
+		}
+	]
 }

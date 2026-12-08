@@ -1,0 +1,30 @@
+filename = 'ftbxaerocompat-neoforge-1.4.0-1.21.1.jar'
+name = "FTB Chunks x Xaero's Compat"
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "[NeoForge] FTB Chunks x Xaero's Map Compat 1.4.0+1.21.1"
+
+[download]
+hash = '136744611c73fd8a9cbb3827fdb76b0f854a4393'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9387323
+project-id = 1357724
+
+[[x-prismlauncher-dependencies]]
+addonId = '317780'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '263420'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '314906'
+type = 'REQUIRED'

@@ -1,0 +1,22 @@
+filename = 'smooth_steps-neoforge-1.1.0.jar'
+name = "Countered's Smooth Steps"
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Smooth Steps v1.1.0'
+
+[download]
+hash = '5ab7e196b99ae7cd06e6f910ae0e88db9f8c659c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8057041
+project-id = 1510451
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'

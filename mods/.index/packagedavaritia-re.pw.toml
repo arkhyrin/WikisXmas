@@ -1,0 +1,38 @@
+filename = 'PackagedAvaritia-Re-1.21.1-3.0.1.6.jar'
+name = 'PackagedAvaritia:Re'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '1.21.1-3.0.1.6'
+
+[download]
+hash = 'df243a0db8e78fac9261c871a15fb392026ac00048969b94808a15af883e80a475a32fc9e8e7184f3e03bdd593d9754945c9cdf5ecfca9b9310ce3fbc54fcea4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/WaWr3nBc/versions/atsh2GVO/PackagedAvaritia-Re-1.21.1-3.0.1.6.jar'
+
+[update.modrinth]
+mod-id = 'WaWr3nBc'
+version = 'atsh2GVO'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QeB3NRC5'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'XxWD5pD3'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BBuKrLDW'
+type = 'INCOMPATIBLE'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ugIdhQx4'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'j5gjLUvf'
+type = 'INCOMPATIBLE'

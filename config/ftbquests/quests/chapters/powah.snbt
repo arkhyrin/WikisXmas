@@ -1,0 +1,1087 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "powah"
+	group: "35E5688715910889"
+	icon: {
+		id: "powah:crystal_nitro"
+	}
+	id: "6319DE436A4F99E6"
+	images: [
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultReactors"
+			height: 2.3125d
+			id: "28DE513F92E99564"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 4.75d
+			x: 11.5d
+			y: 5.5d
+		}
+		{
+			height: 11.125d
+			id: "7D4D35985CEA6D8C"
+			image: "ftbquests:textures/shapes/rsquare/outline.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.6875d
+			x: 10.0d
+			y: 5.5d
+		}
+	]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "441FA332FF7B28EC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "73C99A2ECB8CF044"
+				item: { count: 1, id: "powah:dielectric_paste" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["441FA332FF7B28EC"]
+			id: "41F15097E51A345D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "616716721D08ADDB"
+				item: { count: 1, id: "powah:energizing_orb" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "19BDF258FF085D56"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5101B91922FB5AB2"
+				item: { count: 1, id: "powah:capacitor_basic_tiny" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "7D85949D77DFD3AB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E2435315E3132A3"
+				item: { count: 1, id: "powah:capacitor_basic" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "1F49DDC94E574E77"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "048291B0AA82CADE"
+				item: { count: 1, id: "powah:crystal_blazing" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "53F5541155567144"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A6C869B0C2967A2"
+				item: { count: 1, id: "powah:crystal_niotic" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "1FE314CBB5152150"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6110853BBD06271B"
+				item: { count: 1, id: "powah:crystal_spirited" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "74A54E9F45F99237"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5C63BE0E303E1268"
+				item: { count: 1, id: "powah:crystal_nitro" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["41F15097E51A345D"]
+			id: "75C97392D1F34753"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7C4AED44F649A8AB"
+				item: { count: 1, id: "powah:steel_energized" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "6D253CB8EE6485B5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "04D69F7C40FC6C89"
+				item: { count: 1, id: "powah:energizing_rod_hardened" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "10D2F0C83495FFA5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "63A8FE3243ACCC72"
+				item: { count: 1, id: "powah:energizing_rod_blazing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "6E6F029369A6B773"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02EDE0B9CDCD0D0F"
+				item: { count: 1, id: "powah:energizing_rod_niotic" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "494F9B4DF9B3C2FC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2254ABBF4AC3F63C"
+				item: { count: 1, id: "powah:energizing_rod_spirited" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "612EF38068E2C405"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0FF017D6711F9049"
+				item: { count: 1, id: "powah:energizing_rod_nitro" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "76FA1A38FBA996EB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2E6F61A3571F068A"
+				item: { count: 1, id: "powah:energy_cable_hardened" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "3B36D5B0A3FC145E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B63B53E25780C5F"
+				item: { count: 1, id: "powah:energy_cable_niotic" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "301CE20FC10B7E3C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4D021AAFD2A33F6E"
+				item: { count: 1, id: "powah:energy_cable_blazing" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "20A702CABB65900A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "668562FD2B858062"
+				item: { count: 1, id: "powah:energy_cable_spirited" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "543D933DD0463737"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02A4F2DBF1737806"
+				item: { count: 1, id: "powah:energy_cable_nitro" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "6E4688C5D42BBE61"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0519F63F1BE3A1B4"
+				item: { count: 1, id: "powah:magmator_hardened" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "601B48B09191FEA0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70A3DBC79396D3AB"
+				item: { count: 1, id: "powah:magmator_blazing" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "7374F6DF29BFF51C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "79732FD87013D28E"
+				item: { count: 1, id: "powah:magmator_niotic" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "6ACB2A6F1150AAAE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "142E66EE918AB249"
+				item: { count: 1, id: "powah:magmator_spirited" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "7EC0C279CA013905"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "671C0CBDEC2E687B"
+				item: { count: 1, id: "powah:magmator_nitro" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "5F22B3C70CC74271"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				count: 36L
+				id: "222BE73827E3F4C3"
+				item: { count: 1, id: "powah:reactor_hardened" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "13591FC4ACEE232D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				consume_items: false
+				count: 36L
+				id: "5C715974F5F9BD25"
+				item: { count: 1, id: "powah:reactor_blazing" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "0F3EA0BBB09D9491"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				count: 36L
+				id: "0453D4A830686576"
+				item: { count: 1, id: "powah:reactor_niotic" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "630B8308D8F091D0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				count: 36L
+				id: "096A5C03DC474E9E"
+				item: { count: 1, id: "powah:reactor_spirited" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "0D395BA98E2370BB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				count: 36L
+				id: "5A3585F15455B258"
+				item: { count: 1, id: "powah:reactor_nitro" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "4F998442C14BC6F7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2E3B397420E3AA96"
+				item: { count: 1, id: "powah:battery_hardened" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "29035779CE42E875"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4C5CA497FF389071"
+				item: { count: 1, id: "powah:battery_blazing" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "36541F58571F4A39"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4B9846862903ADAC"
+				item: { count: 1, id: "powah:battery_niotic" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "7FD03C7010728949"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2EF06C839B223425"
+				item: { count: 1, id: "powah:battery_spirited" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "78C8951FE9CACE0A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "496E4AC9DD802FB5"
+				item: { count: 1, id: "powah:battery_nitro" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "43F924FA5C8BD013"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				count: 36L
+				id: "4707810D7100B0DC"
+				item: { count: 1, id: "powah:reactor_basic" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "5F5A9A037779B2FC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				count: 36L
+				id: "25DE530804078981"
+				item: { count: 1, id: "powah:reactor_starter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "1B047A0F1E83EB5B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2C696A3CA602F4D6"
+				item: { count: 1, id: "powah:energizing_rod_basic" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "713EC9E2F67A0A65"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A6B50B1711137C8"
+				item: { count: 1, id: "powah:energy_cable_basic" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "68D0625F2B6BCF3F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "47DE4616D2FCF319"
+				item: { count: 1, id: "powah:magmator_basic" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "30343AE02F5744EB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "18A1AF8688CE91B0"
+				item: { count: 1, id: "powah:energizing_rod_starter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "65A70BC34EF6D41C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3B75AD42AABBFE5F"
+				item: { count: 1, id: "powah:energy_cable_basic" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "282E48AB8D2404C2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "21AF42F8FDA50DE7"
+				item: { count: 1, id: "powah:magmator_starter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "109A0E7B89569DB2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "49BDD096701C51DD"
+				item: { count: 1, id: "powah:thermo_generator_nitro" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "0084F83BA8447F75"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "42394AC1C8378E49"
+				item: { count: 1, id: "powah:thermo_generator_spirited" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			id: "77185AC4A7FFEB09"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1310270716669BC4"
+				item: { count: 1, id: "powah:uraninite" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "54701663CA366216"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "54D56D1CCF88E7A5"
+				item: { count: 1, id: "powah:thermo_generator_niotic" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "6A214BF3CBA50C8F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4011753D7CF04B27"
+				item: { count: 1, id: "powah:thermo_generator_blazing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "0182ED782C913042"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "422224950A468BE2"
+				item: { count: 1, id: "powah:thermo_generator_hardened" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "1FF9D459460409DC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2C5A6FFA5F96BA53"
+				item: { count: 1, id: "powah:thermo_generator_basic" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "74799AD4E6D6842B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "10A73B83AE2D6DE4"
+				item: { count: 1, id: "powah:thermo_generator_starter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "240A6117F941A756"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "25916F317D925155"
+				item: { count: 1, id: "powah:battery_basic" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "399EECB7757C64B8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "52D2887FFB21F2DD"
+				item: { count: 1, id: "powah:battery_starter" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "1AF0BEBB1323C556"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "35734C308603134A"
+				item: { count: 1, id: "powah:solar_panel_nitro" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "2ECF1BDD0083A9B7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7DF6118B1808D5B3"
+				item: { count: 1, id: "powah:solar_panel_spirited" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "215F97AE4243D8DB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3840456101857257"
+				item: { count: 1, id: "powah:solar_panel_niotic" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "589816B94477C8ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "37F6AC14DA903684"
+				item: { count: 1, id: "powah:solar_panel_blazing" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "4E718D273C6534A8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7DDC5BC67A20C390"
+				item: { count: 1, id: "powah:solar_panel_hardened" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "6BE2BB0352433011"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4BD39084AF1BB3B7"
+				item: { count: 1, id: "powah:solar_panel_basic" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "614CFF30E2BAA13C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6357A5B9C8AE3A89"
+				item: { count: 1, id: "powah:solar_panel_starter" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "24BFFA377952CF50"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "205AC9853EAEA871"
+				item: { count: 1, id: "powah:energy_cell_nitro" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "336C846317546A8A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "05DA9C828EAEC46B"
+				item: { count: 1, id: "powah:energy_cell_spirited" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "58F9F1EDF24F8C34"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2A53D8441D643F07"
+				item: { count: 1, id: "powah:energy_cell_niotic" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "409125D4A98EA9F7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6C16815ADAE74730"
+				item: { count: 1, id: "powah:energy_cell_blazing" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "535042E71BE20DE8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4D89CE43C2CD87BB"
+				item: { count: 1, id: "powah:energy_cell_hardened" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "2998A8F611639E7A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4645EC5403B1E437"
+				item: { count: 1, id: "powah:energy_cell_basic" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "122FAF11D57B20BE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19FEC1FF97D30021"
+				item: { count: 1, id: "powah:energy_cell_starter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "7BF067A88ED5D169"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5A9A75FB2F1C5288"
+				item: { count: 1, id: "powah:player_transmitter_starter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "6529D187BA00A2B9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5EC51FC0F97F1DFA"
+				item: { count: 1, id: "powah:player_transmitter_basic" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "3DE5150248DA49D6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "59559C62C09DFD20"
+				item: { count: 1, id: "powah:player_transmitter_hardened" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "071947B85C512E27"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2A6D52928955F58C"
+				item: { count: 1, id: "powah:player_transmitter_blazing" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "00A43577B1EBA4F5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "29B44B489F371A21"
+				item: { count: 1, id: "powah:player_transmitter_niotic" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "471E94F324DB279B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "10F59AAC297E10D6"
+				item: { count: 1, id: "powah:player_transmitter_spirited" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "5617C04025DFF0A1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "20BDC18BAC57258D"
+				item: { count: 1, id: "powah:player_transmitter_nitro" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "30C479D07C2589ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7DBB1F8576079AC9"
+				item: { count: 1, id: "powah:ender_cell_nitro" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["74A54E9F45F99237"]
+			id: "044DBC88E5F65F3D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "78B03580CE1D5C98"
+				item: { count: 1, id: "powah:ender_gate_nitro" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "7548B580A7278306"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "11B1DEB0C07D49C2"
+				item: { count: 1, id: "powah:ender_gate_spirited" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "2B61ED89BE55C96F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7282A067BB07CDDE"
+				item: { count: 1, id: "powah:ender_gate_niotic" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "31705BEE5C7DB30C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4674644228D1778D"
+				item: { count: 1, id: "powah:ender_gate_blazing" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "663769FAEC6F8408"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72D23F2854CFE9D9"
+				item: { count: 1, id: "powah:ender_gate_hardened" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "10B8D53F30EEE563"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6659094093DE6FE4"
+				item: { count: 1, id: "powah:ender_gate_basic" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "3FBE34E6EDBDC734"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7083D42355A79A2B"
+				item: { count: 1, id: "powah:ender_gate_starter" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1FE314CBB5152150"]
+			id: "77B97DE9A44F354A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "356B762D9D09C125"
+				item: { count: 1, id: "powah:ender_cell_spirited" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["53F5541155567144"]
+			id: "63B59758DBD6B847"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "317363BCBC2481F7"
+				item: { count: 1, id: "powah:ender_cell_niotic" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1F49DDC94E574E77"]
+			id: "4CC8541ADE5AE417"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0735A6C52DFB0AA6"
+				item: { count: 1, id: "powah:ender_cell_blazing" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["75C97392D1F34753"]
+			id: "65902567EB21D97B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19F0DA3CC3F0B097"
+				item: { count: 1, id: "powah:ender_cell_hardened" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7D85949D77DFD3AB"]
+			id: "20769CB42D7FD803"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "155B03F9AB3DD743"
+				item: { count: 1, id: "powah:ender_cell_basic" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19BDF258FF085D56"]
+			id: "33644BA5E2AFC1F6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6E7E928E8DC33B4A"
+				item: { count: 1, id: "powah:ender_cell_starter" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.0d
+		}
+	]
+}

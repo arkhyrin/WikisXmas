@@ -4,7 +4,10 @@
 	colorselector: {
 		# Colors recently selected in the color selector
 		# Default: []
-		recents: [I; ]
+		recents: [I;
+			-2227457
+			-10611811
+		]
 	}
 	sidebar: {
 		buttons: {

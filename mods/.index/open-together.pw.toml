@@ -1,0 +1,22 @@
+filename = 'OpenTogether-v21.1.2-mc1.21.1-NeoForge.jar'
+name = 'Open Together'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[NEOFORGE] [1.21.1] v21.1.2'
+
+[download]
+hash = 'f56ea5e1d51b203f42d9ed4b13190a58f308736d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8852729
+project-id = 1572988
+
+[[x-prismlauncher-dependencies]]
+addonId = '495476'
+type = 'REQUIRED'

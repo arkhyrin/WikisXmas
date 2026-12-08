@@ -1,0 +1,30 @@
+filename = 'gag-neoforge-1.21.1-5.2.0.jar'
+name = 'Gadgets Against Grind'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21.1-5.2.0+neoforge'
+
+[download]
+hash = '0768f9034bf0d431b8576aefb2041557652197f4f56b6816463adedb72858cdbf746a4690e5036efe3b626de28929c5be8f1b2068247ca92458c1a9b0ba58476'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/IeYLjzpn/versions/ND07gW3N/gag-neoforge-1.21.1-5.2.0.jar'
+
+[update.modrinth]
+mod-id = 'IeYLjzpn'
+version = 'ND07gW3N'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'tCkE8p2N'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'

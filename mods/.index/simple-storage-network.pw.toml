@@ -1,0 +1,19 @@
+filename = 'storagenetwork-1.21.1-1.13.2.jar'
+name = 'Simple Storage Network'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'SimpleStorageNetwork 1.21.1-1.13.2'
+
+[download]
+hash = '8f2c6fb6bb0a2de7e8230f0736251252ae80942b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8711490
+project-id = 268495

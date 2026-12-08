@@ -1,0 +1,26 @@
+filename = 'SnowRealMagic-1.21.1-NeoForge-12.2.8.jar'
+name = 'Snow! Real Magic! ⛄ (Neo/Forge)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[NeoForge 1.21.1] 12.2.8'
+
+[download]
+hash = '665b4e8130f906f66fbd95c9bc715ab69fc92b76'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9849448
+project-id = 308663
+
+[[x-prismlauncher-dependencies]]
+addonId = '303657'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '348521'
+type = 'OPTIONAL'

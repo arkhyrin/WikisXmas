@@ -1,0 +1,19 @@
+filename = 'smoothgui-neoforge-2.1.0+mc1.21.jar'
+name = 'Smooth Gui'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.1.0'
+
+[download]
+hash = '057986be2462471a855c3216f06e53c5a282448c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9206443
+project-id = 956789

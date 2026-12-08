@@ -1,0 +1,277 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "functional_storage"
+	group: "70EEA486A6D687A4"
+	icon: {
+		id: "functionalstorage:max_storage_upgrade"
+	}
+	id: "638D292438C9FAE8"
+	images: [{
+		height: 11.0d
+		id: "6B71FB7E1C2097C8"
+		image: "functionalstorage:block/simple_compacting_drawer_front"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 11.0d
+		x: 4.5d
+		y: 3.5d
+	}]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "15176CF455B21CE6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5B4D6B6EA467C2B6"
+				item: { count: 1, id: "functionalstorage:fluid_1" }
+				type: "item"
+			}]
+			x: 1.598639455782319d
+			y: 1.445578231292508d
+		}
+		{
+			id: "2C97083BD6001E12"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3A03662234EA70FF"
+				item: { count: 1, id: "functionalstorage:fluid_2" }
+				type: "item"
+			}]
+			x: 3.098639455782319d
+			y: 1.445578231292508d
+		}
+		{
+			id: "1670BC83664CE438"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C21665D22296C80"
+				item: { count: 1, id: "functionalstorage:fluid_4" }
+				type: "item"
+			}]
+			x: 4.598639455782319d
+			y: 1.445578231292508d
+		}
+		{
+			id: "67A80EF67431E324"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "52741913FE66D33B"
+				item: { count: 1, id: "functionalstorage:copper_upgrade" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["67A80EF67431E324"]
+			id: "0A8C9FC1C159BCF2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "40647E19A32F5AA2"
+				item: { count: 1, id: "functionalstorage:gold_upgrade" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0A8C9FC1C159BCF2"]
+			id: "28612FDBB4527BD6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4332DA61A72C4A5D"
+				item: { count: 1, id: "functionalstorage:diamond_upgrade" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["28612FDBB4527BD6"]
+			id: "77B969D857ED3ABD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "11956849565E8F95"
+				item: { count: 1, id: "functionalstorage:netherite_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["77B969D857ED3ABD"]
+			id: "2073E85441D9AA96"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4A65C5C873C83AED"
+				item: { count: 1, id: "functionalstorage:max_storage_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"15176CF455B21CE6"
+				"2C97083BD6001E12"
+				"1670BC83664CE438"
+				"6FFD5ABA7AC975F5"
+				"3D81C217EF6E3C11"
+				"31C91675AF12D9E4"
+				"5062D2BF9443CEC5"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			id: "0D29E9D8BE2BCA34"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "75C0396376184A85"
+				item: { count: 1, id: "functionalstorage:storage_controller" }
+				type: "item"
+			}]
+			x: 3.098639455782319d
+			y: 2.445578231292508d
+		}
+		{
+			dependencies: ["0D29E9D8BE2BCA34"]
+			id: "6878318C9CDF1DB9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6550166C8BE9E982"
+				item: { count: 1, id: "functionalstorage:controller_extension" }
+				type: "item"
+			}]
+			x: 4.598639455782319d
+			y: 2.445578231292508d
+		}
+		{
+			id: "57FE2F37230E6253"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C89064CF7E52C4C"
+				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:pusher_upgrade" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			id: "66CF9498987AA4C0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "00930AAB63A90B66"
+				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:puller_upgrade" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			id: "31AAC3970D47FCAE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1DE0E159D811D559"
+				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:collector_upgrade" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			id: "62F4BE8C71C1A426"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "328E8CB2BD2F0FFD"
+				item: { components: { "functionalstorage:slot": 0 }, count: 1, id: "functionalstorage:redstone_upgrade" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "3BBE44979F88941F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3BCE433B05235E5C"
+				item: { count: 1, id: "functionalstorage:void_upgrade" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			id: "6FFD5ABA7AC975F5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2F19D8BD6B3A116D"
+				item: { count: 1, id: "functionalstorage:ender_drawer" }
+				type: "item"
+			}]
+			x: 1.598639455782319d
+			y: 2.445578231292508d
+		}
+		{
+			dependencies: ["0D29E9D8BE2BCA34"]
+			hide_dependency_lines: true
+			id: "2D8E63A51FEC4D23"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01432635E08F46D6"
+				item: { count: 1, id: "functionalstorage:configuration_tool" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0D29E9D8BE2BCA34"]
+			hide_dependency_lines: true
+			id: "315A420D1B79A840"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5111F1EA864D9576"
+				item: { count: 1, id: "functionalstorage:linking_tool" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			id: "31C91675AF12D9E4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4811B056B41DFB53"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(functionalstorage:drawer_1x1)not(item_tag(functionalstorage:fluid_drawer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.598639455782319d
+			y: 0.44557823129250806d
+		}
+		{
+			id: "3D81C217EF6E3C11"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "64D658549A002AFA"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(functionalstorage:drawer_1x2)not(item_tag(functionalstorage:fluid_drawer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.098639455782319d
+			y: 0.44557823129250806d
+		}
+		{
+			id: "5062D2BF9443CEC5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1194B44B1D62F8D6"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(functionalstorage:drawer_2x2)not(item_tag(functionalstorage:fluid_drawer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.598639455782319d
+			y: 0.44557823129250806d
+		}
+	]
+}

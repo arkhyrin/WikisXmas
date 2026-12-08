@@ -1,0 +1,19 @@
+filename = 'customtitleicon-1.0.2 (1).jar'
+name = 'Custom Title & Icon'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'customtitleicon 1.0.2'
+
+[download]
+hash = 'b23003762b9a02a94b81307d0b9a2b03389a1bc0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9308890
+project-id = 1762261

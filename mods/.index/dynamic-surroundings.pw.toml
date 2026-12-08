@@ -1,0 +1,22 @@
+filename = 'dynamicsurroundings-neoforge-1.21.1-0.4.9.jar'
+name = 'Dynamic Surroundings'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'dynamicsurroundings-neoforge-1.21.1-0.4.9.jar'
+
+[download]
+hash = '4749b3b71788d1fed79964a73a2244da39263189'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9428116
+project-id = 238891
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'

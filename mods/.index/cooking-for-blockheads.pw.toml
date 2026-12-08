@@ -1,0 +1,22 @@
+filename = 'cookingforblockheads-neoforge-1.21.1-21.1.25.jar'
+name = 'Cooking for Blockheads'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '21.1.25+neoforge-1.21.1'
+
+[download]
+hash = '46e666189f3120519a84a583f64ea9d3255e3d3a1a5cea71554dd9914e0fb870d7a98967b30e117f964e045201f203693e360eb9c18a8663dd71e2b1a4ff71b4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/vJnhuDde/versions/ZjiYlt4A/cookingforblockheads-neoforge-1.21.1-21.1.25.jar'
+
+[update.modrinth]
+mod-id = 'vJnhuDde'
+version = 'ZjiYlt4A'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MBAkmtvl'
+type = 'REQUIRED'

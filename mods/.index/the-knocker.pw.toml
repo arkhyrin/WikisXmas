@@ -1,0 +1,19 @@
+filename = 'the_knocker-1.5.2-neoforge-1.21.1.jar'
+name = 'The Knocker'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'the_knocker-1.5.2-neoforge-1.21.1.jar'
+
+[download]
+hash = '96ebf978760c7e6f7f7bf2152f6079925621c3fc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8252117
+project-id = 1001299

@@ -9,7 +9,7 @@ ServerEvents.generateData('after_mods', event => {
           { type: 'minecraft:item', name: 'minecraft:salmon', weight: 25 },
           { type: 'minecraft:item', name: 'minecraft:tropical_fish', weight: 2 },
           { type: 'minecraft:item', name: 'minecraft:pufferfish', weight: 13 },
-          { type: 'minecraft:item', name: 'kubejs:fisch', weight: 15 }
+          { type: 'minecraft:item', name: 'dimensionalaltar:fisch', weight: 15 }
         ]
       }
     ]

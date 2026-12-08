@@ -1,283 +1,59 @@
 {
-	autofocus_id: "5F158CD952C76281"
+	autofocus_id: "06AF618F2CCB1B5F"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "the_holly_finale"
 	group: "590A85D91FAFD2AD"
 	icon: {
-		id: "kubejs:fisch_wiki"
+		id: "dimensionalaltar:fisch_wiki"
 	}
 	id: "58CA3342712479DE"
-	images: [
-		{
-			click_action: "none:quest_enhance:decorative_anchor:2cbc7908-7ee7-4ffb-a9cc-3e547412006f"
-			height: 0.4d
-			id: "35CFD8F7ED2A9928"
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 0.4d
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			click_action: "none:quest_enhance:decorative_anchor:8a3ee951-5b5c-4ff1-9ef0-473af19a9382"
-			height: 0.4d
-			id: "56660AF30C87D2E7"
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 0.4d
-			x: -1.0d
-			y: -4.0d
-		}
-		{
-			click_action: "none:quest_enhance:decorative_anchor:e120b882-90a9-472d-9484-27f6facc6bf6"
-			height: 0.4d
-			id: "4396727A752DF516"
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 0.4d
-			x: 1.0d
-			y: -4.0d
-		}
-		{
-			click_action: "none:quest_enhance:decorative_anchor:bf63570c-9773-42c6-a17a-9197acfe329a"
-			height: 0.4d
-			id: "590D5833D640A4A7"
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 0.4d
-			x: 2.0d
-			y: -4.0d
-		}
-		{
-			click_action: "none:quest_enhance:decorative_anchor:0aba2d33-3e93-4a09-814d-cfc373c08680"
-			height: 0.4d
-			id: "61352595B188B55A"
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 0.4d
-			x: -2.0d
-			y: -4.0d
-		}
-		{
-			click_action: "none:quest_enhance:decorative_anchor:2639606b-ad2a-4f2c-a330-9f0d7558ae56"
-			height: 0.4d
-			id: "1623074B131B7E73"
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 0.4d
-			x: 3.0d
-			y: -5.5d
-		}
-		{
-			click_action: "none:quest_enhance:decorative_anchor:bbdf7532-c49d-489a-b529-ca78081f7e57"
-			height: 0.4d
-			id: "6140957A6A0F2340"
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 0.4d
-			x: -3.0d
-			y: -5.5d
-		}
-		{
-			click_action: "none:quest_enhance:decorative_anchor:3a90d01b-e8ff-4af0-8639-d6146fa59809"
-			height: 0.4d
-			id: "163499AD52E5EEE0"
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			quest_enhance_exclude_from_box_selection: 0b
-			rotation: 0.0d
-			width: 0.4d
-			x: 0.001020408163263653d
-			y: 5.348639455782305d
-		}
-	]
-	order_index: 1
-	quest_enhance_decorative_lines: [
-		{
-			nodes: [
-				"q:5f3b60be7eeac3e0"
-				"a:2cbc7908-7ee7-4ffb-a9cc-3e547412006f"
-			]
-		}
-		{
-			nodes: [
-				"a:2cbc7908-7ee7-4ffb-a9cc-3e547412006f"
-				"q:6af618f2ccb1b5f"
-			]
-		}
-		{
-			nodes: [
-				"q:4d04acb4c7ec2e97"
-				"a:e120b882-90a9-472d-9484-27f6facc6bf6"
-			]
-		}
-		{
-			nodes: [
-				"q:49af666ddff259bb"
-				"a:8a3ee951-5b5c-4ff1-9ef0-473af19a9382"
-			]
-		}
-		{
-			nodes: [
-				"a:8a3ee951-5b5c-4ff1-9ef0-473af19a9382"
-				"a:2cbc7908-7ee7-4ffb-a9cc-3e547412006f"
-			]
-		}
-		{
-			nodes: [
-				"a:e120b882-90a9-472d-9484-27f6facc6bf6"
-				"a:2cbc7908-7ee7-4ffb-a9cc-3e547412006f"
-			]
-		}
-		{
-			nodes: [
-				"q:67c79a645b225ae7"
-				"a:bf63570c-9773-42c6-a17a-9197acfe329a"
-			]
-		}
-		{
-			nodes: [
-				"a:bf63570c-9773-42c6-a17a-9197acfe329a"
-				"a:e120b882-90a9-472d-9484-27f6facc6bf6"
-			]
-		}
-		{
-			nodes: [
-				"q:6e6728374ed8662a"
-				"a:0aba2d33-3e93-4a09-814d-cfc373c08680"
-			]
-		}
-		{
-			nodes: [
-				"a:0aba2d33-3e93-4a09-814d-cfc373c08680"
-				"a:8a3ee951-5b5c-4ff1-9ef0-473af19a9382"
-			]
-		}
-		{
-			nodes: [
-				"q:67c79a645b225ae7"
-				"a:2639606b-ad2a-4f2c-a330-9f0d7558ae56"
-			]
-		}
-		{
-			nodes: [
-				"q:6e6728374ed8662a"
-				"a:bbdf7532-c49d-489a-b529-ca78081f7e57"
-			]
-		}
-		{
-			nodes: [
-				"a:2639606b-ad2a-4f2c-a330-9f0d7558ae56"
-				"q:5503d0c012f28cf5"
-			]
-		}
-		{
-			nodes: [
-				"a:bbdf7532-c49d-489a-b529-ca78081f7e57"
-				"q:4851b8263ac3b0a8"
-			]
-		}
-		{
-			nodes: [
-				"q:6e6728374ed8662a"
-				"q:352c93c921511705"
-			]
-		}
-		{
-			nodes: [
-				"q:49af666ddff259bb"
-				"q:693d0e7c1f354bca"
-			]
-		}
-		{
-			nodes: [
-				"q:5f3b60be7eeac3e0"
-				"q:3b8c0e9f6ea53804"
-			]
-		}
-		{
-			nodes: [
-				"q:4d04acb4c7ec2e97"
-				"q:7a107a852da0d267"
-			]
-		}
-		{
-			nodes: [
-				"q:67c79a645b225ae7"
-				"q:1dc4c5dd85acd0ce"
-			]
-		}
-		{
-			nodes: [
-				"q:693d0e7c1f354bca"
-				"q:335914d32d41ca36"
-			]
-		}
-		{
-			nodes: [
-				"q:3b8c0e9f6ea53804"
-				"q:3b1da759208c512d"
-			]
-		}
-		{
-			nodes: [
-				"q:7a107a852da0d267"
-				"q:39480bec54fa8761"
-			]
-		}
-		{
-			nodes: [
-				"q:2f464a6a7439a6b9"
-				"a:3a90d01b-e8ff-4af0-8639-d6146fa59809"
-			]
-		}
-		{
-			nodes: [
-				"a:3a90d01b-e8ff-4af0-8639-d6146fa59809"
-				"q:10582f03a4a9b3e0"
-			]
-		}
-		{
-			nodes: [
-				"q:6af618f2ccb1b5f"
-				"q:5f158cd952c76281"
-			]
-		}
-	]
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["06AF618F2CCB1B5F"]
-			icon_scale: 2.0d
+			icon_scale: 1.5d
 			id: "5F158CD952C76281"
 			quest_enhance_disable_scroll_paging: false
 			shape: "none"
-			size: 1.0d
+			size: 2.5d
 			tasks: [{
 				id: "60A9B8B44181EBC6"
-				item: { count: 1, id: "kubejs:fisch_wiki" }
+				item: { count: 1, id: "dimensionalaltar:fisch_wiki" }
 				only_from_crafting: true
 				type: "item"
 			}]
-			x: 0.0d
-			y: 1.0d
+			x: 7.65625d
+			y: -2.1875d
 		}
 		{
+			dep_line_visibility: {
+				1DC4C5DD85ACD0CE: 1b
+				335914D32D41CA36: 1b
+				352C93C921511705: 1b
+				39480BEC54FA8761: 1b
+				3B1DA759208C512D: 1b
+				3B8C0E9F6EA53804: 1b
+				4851B8263AC3B0A8: 1b
+				49AF666DDFF259BB: 1b
+				4D04ACB4C7EC2E97: 1b
+				5503D0C012F28CF5: 1b
+				5F3B60BE7EEAC3E0: 1b
+				67C79A645B225AE7: 1b
+				693D0E7C1F354BCA: 1b
+				6E6728374ED8662A: 1b
+				7A107A852DA0D267: 1b
+			}
 			dependencies: [
 				"6E6728374ED8662A"
 				"5503D0C012F28CF5"
 				"3B1DA759208C512D"
 				"67C79A645B225AE7"
 				"49AF666DDFF259BB"
-				"4D04ACB4C7EC2E97"
 				"5F3B60BE7EEAC3E0"
 				"352C93C921511705"
 				"7A107A852DA0D267"
@@ -287,22 +63,23 @@
 				"335914D32D41CA36"
 				"693D0E7C1F354BCA"
 				"39480BEC54FA8761"
+				"52EE266A6F008A9A"
+				"2A4F0A24214BA9A2"
 			]
-			hide_dependent_lines: true
 			id: "06AF618F2CCB1B5F"
 			quest_enhance_disable_scroll_paging: false
-			size: 1.5d
+			shape: "hexagon"
+			size: 2.5d
 			tasks: [{
 				id: "57E3C52E556B4BC5"
 				item: { count: 1, id: "ae2:creative_storage_cell" }
 				only_from_crafting: true
 				type: "item"
 			}]
-			x: 0.0d
-			y: -2.5d
+			x: 0.18367346938773466d
+			y: -2.059523809523782d
 		}
 		{
-			hide_dependent_lines: true
 			id: "5F3B60BE7EEAC3E0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -321,33 +98,10 @@
 				item: { count: 1, id: "avaritia:singularity" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -0.5d
 			y: -5.5d
 		}
 		{
-			hide_dependent_lines: true
-			id: "4D04ACB4C7EC2E97"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "3E15D151988E5B37"
-				item: {
-					count: 1
-					id: "mysticalagradditions:creative_essence"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 20L
-				id: "15DF4B416D6F7614"
-				item: { count: 1, id: "mysticalagradditions:creative_essence" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: -5.5d
-		}
-		{
-			hide_dependent_lines: true
 			id: "49AF666DDFF259BB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -364,11 +118,10 @@
 				item: { count: 1, id: "avaritia:infinity" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -5.5d
+			x: -1.5d
+			y: -5.0d
 		}
 		{
-			hide_dependent_lines: true
 			id: "67C79A645B225AE7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -386,22 +139,25 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -5.5d
+			y: -5.0d
 		}
 		{
-			hide_dependent_lines: true
+			dep_line_visibility: {
+				1DF6A40D1E88C55C: 1b
+			}
+			dependencies: ["1DF6A40D1E88C55C"]
 			id: "6E6728374ED8662A"
 			quest_enhance_disable_scroll_paging: false
+			size: 1.0d
 			tasks: [{
 				id: "27E1904AA3FD0657"
 				item: { count: 1, id: "ae2:creative_energy_cell" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -5.5d
+			x: -3.0d
+			y: -3.0d
 		}
 		{
-			hide_dependent_lines: true
 			id: "5503D0C012F28CF5"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -409,11 +165,11 @@
 				item: { count: 1, id: "mysticalagriculture:creative_soulium_dagger" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -6.5d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
-			hide_dependent_lines: true
+			dependencies: ["79E77DF5995A6A7E"]
 			id: "1DC4C5DD85ACD0CE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -421,11 +177,11 @@
 				item: { count: 1, id: "mekanism:creative_fluid_tank" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -6.5d
+			x: 1.0d
+			y: -5.5d
 		}
 		{
-			hide_dependent_lines: true
+			dependencies: ["60B789BBEE2BFA4F"]
 			id: "7A107A852DA0D267"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -434,34 +190,36 @@
 				type: "item"
 			}]
 			x: 1.0d
-			y: -6.5d
+			y: 1.0d
 		}
 		{
-			hide_dependent_lines: true
+			dependencies: ["5280B8CD8B498BF1"]
 			id: "3B8C0E9F6EA53804"
 			quest_enhance_disable_scroll_paging: false
+			size: 1.0d
 			tasks: [{
 				id: "25ED60F74837CC4C"
 				item: { components: { "mekanism:energy": { energy_containers: [L;9223372036854775807L] }, "mekanism:side_config": { config: { energy: { eject: 1b, side: { back: "output", bottom: "output", front: "output", left: "output", right: "output", top: "output" } }, items: { side: { back: "input", bottom: "input", front: "output", left: "input", right: "input", top: "input" } } } } }, count: 1, id: "mekanism:creative_energy_cube" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -6.5d
+			x: -2.5d
+			y: -4.0d
 		}
 		{
-			hide_dependent_lines: true
+			dependencies: ["57604A87F62C32DF"]
 			id: "693D0E7C1F354BCA"
 			quest_enhance_disable_scroll_paging: false
+			size: 1.0d
 			tasks: [{
 				id: "3902C3ACEAA8533A"
 				item: { count: 1, id: "mekanism:creative_chemical_tank" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -6.5d
+			x: 3.0d
+			y: -0.5d
 		}
 		{
-			hide_dependent_lines: true
+			dependencies: ["6B720A6129B75128"]
 			id: "352C93C921511705"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -469,11 +227,10 @@
 				item: { count: 1, id: "pipez:infinity_upgrade" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -6.5d
+			x: 3.5d
+			y: -1.5d
 		}
 		{
-			hide_dependent_lines: true
 			id: "4851B8263AC3B0A8"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -481,11 +238,10 @@
 				item: { count: 1, id: "sophisticatedbackpacks:infinity_upgrade" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -6.5d
+			x: 3.5d
+			y: -3.0d
 		}
 		{
-			hide_dependent_lines: true
 			id: "39480BEC54FA8761"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -493,11 +249,11 @@
 				item: { count: 1, id: "functionalstorage:creative_vending_upgrade" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: -7.5d
+			x: -1.5d
+			y: 0.5d
 		}
 		{
-			hide_dependent_lines: true
+			dependencies: ["6B9C190A49005A90"]
 			id: "3B1DA759208C512D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -505,11 +261,11 @@
 				item: { count: 1, id: "draconicevolution:creative_op_capacitor" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -7.5d
+			x: -3.0d
+			y: -1.5d
 		}
 		{
-			hide_dependent_lines: true
+			dependencies: ["3F543D01D661AAD4"]
 			id: "335914D32D41CA36"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -517,20 +273,24 @@
 				item: { components: { "draconicevolution:config_properties": [ [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_held_item", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_armor", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_hot_bar", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_main", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_curios", show_on_hud: 1b, value: 0b } ] ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1934393243, -1639234710, -1803609285, 1392356151 ] }, count: 1, id: "draconicevolution:creative_capacitor" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -7.5d
+			x: 3.0d
+			y: -4.0d
 		}
 		{
+			dependencies: [
+				"2F464A6A7439A6B9"
+				"307C9FC595E9D80A"
+			]
 			id: "10582F03A4A9B3E0"
 			quest_enhance_disable_scroll_paging: false
-			size: 1.5d
+			size: 1.0d
 			tasks: [{
 				id: "5F27FF0A76B531D4"
-				item: { count: 1, id: "kubejs:wiki_dust" }
+				item: { count: 1, id: "dimensionalaltar:wiki_dust" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 4.0d
+			x: -0.5d
+			y: 2.5d
 		}
 		{
 			id: "2F464A6A7439A6B9"
@@ -540,8 +300,517 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			id: "4E3F84F21DE50B7B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				fluid: {
+					amount: 100
+					id: "dimensionalaltar:fisch_liquid"
+				}
+				id: "2710CEE8B98E8D04"
+				type: "fluid"
+			}]
 			x: 0.0d
-			y: 6.5d
+			y: 5.5d
+		}
+		{
+			id: "1DF6A40D1E88C55C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 28L
+					id: "71F419C5648EF9C8"
+					item: { components: { "ae2:stored_energy": 1600000.0d }, count: 1, id: "ae2:dense_energy_cell" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "17046ECA8E460F4F"
+					item: { count: 1, id: "ae2:singularity" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "60B8891CCAB1BBBD"
+					item: { count: 1, id: "avaritia:infinity_ingot" }
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "6EF4FED533031900"
+					item: { count: 1, id: "ae2:calculation_processor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2C4E169701182607"
+					item: { count: 1, id: "ae2:vibration_chamber" }
+					type: "item"
+				}
+				{
+					id: "19F9B4E89344AED4"
+					item: { count: 1, id: "ae2:cell_component_256k" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["10582F03A4A9B3E0"]
+			id: "52EE266A6F008A9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5F3A58D237558B8E"
+				item: {
+					count: 1
+					id: "mysticalagradditions:creative_essence"
+				}
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				count: 20L
+				id: "60C6076474002A84"
+				item: { count: 1, id: "mysticalagradditions:creative_essence" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4E3F84F21DE50B7B"]
+			id: "307C9FC595E9D80A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5BF8A54D04FAAC06"
+				item: { count: 1, id: "mekanism:rotary_condensentrator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "5280B8CD8B498BF1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 20L
+					id: "64A930F5A34FC9A8"
+					item: { count: 1, id: "mekanism:induction_casing" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5C1B3565F72EFDCF"
+					item: { count: 1, id: "mekanism:induction_port" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "01F985B250BB8EDB"
+					item: { count: 1, id: "mekanism:ultimate_induction_cell" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "55055251AD00EBC3"
+					item: { count: 1, id: "mekanism:ultimate_induction_provider" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "154CE14945755E92"
+					item: { count: 1, id: "mekanism:ultimate_energy_cube" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "21D88A03D12E0F33"
+					item: { count: 1, id: "avaritia:infinity_catalyst" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2961E113FF240A40"
+					item: { count: 1, id: "avaritia:infinity_ingot" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			id: "57604A87F62C32DF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 22L
+					id: "54B85293F818E9C6"
+					item: { count: 1, id: "mekanism:dynamic_tank" }
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "2EBD3EB433E1F346"
+					item: { count: 1, id: "mekanism:ultimate_chemical_tank" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1ECD3E99685175F6"
+					item: { count: 1, id: "mekanism:structural_glass" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7BA317A7B770B2FA"
+					item: { count: 1, id: "mekanism:dynamic_valve" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4440155C1ABDC968"
+					item: { count: 1, id: "avaritia:infinity_catalyst" }
+					type: "item"
+				}
+				{
+					id: "655793750362D722"
+					item: { count: 1, id: "avaritia:infinity_ingot" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			id: "79E77DF5995A6A7E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 18L
+					id: "7E85014C91FEAD6C"
+					item: { count: 1, id: "mekanism:ultimate_fluid_tank" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "5636F0C8C9539886"
+					item: { count: 1, id: "mysticalagradditions:creative_essence" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "49D44E135C0C5E02"
+					item: { count: 1, id: "allthecompressed:glass_5x" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "566E39110B607B4A"
+					item: { count: 1, id: "mekanism_extras:infinite_fluid_tank" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "465C7FD8E7FB52CF"
+					item: { count: 1, id: "avaritia:infinity_catalyst" }
+					type: "item"
+				}
+				{
+					id: "1C6542D026B3E5D9"
+					item: { count: 1, id: "avaritia:infinity_ingot" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			id: "3F543D01D661AAD4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 28L
+					id: "26617891F7165F84"
+					item: { count: 1, id: "avaritia:infinity_ingot" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "09D9916004B1459D"
+					item: { count: 1, id: "draconicevolution:reactor_stabilizer" }
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "1D796885BE406D01"
+					item: { count: 1, id: "draconicevolution:chaotic_core" }
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "1610282737A0F94E"
+					item: { count: 1, id: "mysticalagradditions:creative_essence" }
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "3356FEEFB235F98C"
+					item: { components: { "draconicevolution:config_properties": [ [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_held_item", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_armor", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_hot_bar", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_main", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_curios", show_on_hud: 1b, value: 0b } ] ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1189239993, -1527429645, -1181269748, -1275447855 ] }, count: 1, id: "draconicevolution:chaotic_capacitor" }
+					type: "item"
+				}
+				{
+					id: "2C1F3F1FAB7B6BE7"
+					item: { count: 1, id: "draconicevolution:reactor_core" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			id: "2A4F0A24214BA9A2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1DC647AB6B2FE13D"
+				item: { count: 1, id: "sophisticatedstorage:infinity_upgrade" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			id: "6B9C190A49005A90"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 36L
+					id: "3E63EE9E7EC4AA48"
+					item: { count: 1, id: "avaritia:infinity" }
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "22EE381BC1B391FB"
+					item: { count: 1, id: "draconicevolution:reactor_stabilizer" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3A6B66B95FB2D932"
+					item: { count: 1, id: "avaritia:infinity_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "20C49942B4EB021F"
+					item: { components: { "draconicevolution:config_properties": [ [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_held_item", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_armor", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_hot_bar", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_main", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_curios", show_on_hud: 1b, value: 0b } ] ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -78998166, -888322981, -1135224621, -1412360246 ] }, count: 1, id: "draconicevolution:creative_capacitor" }
+					type: "item"
+				}
+				{
+					id: "7BCB6E38C00A8E44"
+					item: { count: 1, id: "draconicevolution:reactor_core" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			id: "60B789BBEE2BFA4F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 32L
+					id: "282CE390703659C1"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_frame" }
+					type: "item"
+				}
+				{
+					count: 23L
+					id: "0079BC14B82842F8"
+					item: { count: 1, id: "mekanism:ultimate_bin" }
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "19B22B300DD5DEF1"
+					item: { count: 1, id: "avaritia:infinity_ingot" }
+					type: "item"
+				}
+				{
+					id: "72E41303ED0A31B8"
+					item: { count: 1, id: "avaritia:infinity_catalyst" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0D94F81D2396FC1C"
+					item: { count: 1, id: "mekanism:ultimate_energy_cube" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "09175CCE1D4DE0FF"
+					item: { count: 1, id: "mekanism:ultimate_fluid_tank" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6F5B44B249352CD3"
+					item: { count: 1, id: "mekanism:ultimate_chemical_tank" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			id: "6B720A6129B75128"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 8L
+					id: "3A02230F02318C04"
+					item: { count: 1, id: "cataclysm:ignitium_ingot" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "7F6F5007A2C7A16E"
+					item: { count: 1, id: "mysticalagradditions:creative_essence" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "378A3745313891B7"
+					item: { count: 1, id: "draconicevolution:draconium_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3FE6F882F9C0D9C4"
+					item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "61317EDA6373A9EA"
+					item: { count: 1, id: "avaritia:singularity" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "189D091044142A09"
+					item: { count: 1, id: "irons_spellbooks:pyrium_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3BD39FB01EF2F321"
+					item: { count: 1, id: "mekanism:ultimate_control_circuit" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5B31608FEE2DA910"
+					item: { count: 1, id: "allthemodium:unobtainium_vibranium_alloy_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "22A61CAF7D7A83CB"
+					item: { count: 1, id: "allthemodium:unobtainium_allthemodium_alloy_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "58E1A74BD6E4877C"
+					item: { count: 1, id: "allthemodium:vibranium_allthemodium_alloy_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "44E51F4EBB58F5A3"
+					item: { count: 1, id: "pipez_optimizer:stellar_upgrade" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "01CA6D7F6908EBEC"
+					item: { count: 1, id: "pipez:universal_pipe" }
+					type: "item"
+				}
+				{
+					id: "3460EA1DDBEC663E"
+					item: { count: 1, id: "mekanism_extras:infinite_mechanical_pipe" }
+					type: "item"
+				}
+				{
+					id: "41C5853D326A50C6"
+					item: { count: 1, id: "pipez:wrench" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			id: "29D87DBFE18280FC"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			tasks: [{
+				id: "3BAADE15EFBD91EF"
+				item: { count: 1, id: "extendedcrafting:basic_table" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["29D87DBFE18280FC"]
+			id: "1E1A6728B5C4D6DB"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			tasks: [{
+				id: "31EA79D765AB5F81"
+				item: { count: 1, id: "extendedcrafting:advanced_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["1E1A6728B5C4D6DB"]
+			id: "0F6FFC80441AE0E3"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			tasks: [{
+				id: "4F45EE06CCC63B16"
+				item: { count: 1, id: "extendedcrafting:elite_table" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0F6FFC80441AE0E3"]
+			id: "1B8C9814CA1F438B"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			tasks: [{
+				id: "53B771A23D9B798C"
+				item: { count: 1, id: "extendedcrafting:ultimate_table" }
+				type: "item"
+			}]
+			x: 2.960544217687044d
+			y: -8.417346938775484d
 		}
 	]
 }

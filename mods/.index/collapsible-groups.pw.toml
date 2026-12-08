@@ -1,0 +1,26 @@
+filename = 'collapsible_groups-neoforge-1.21.1-2.0.0-beta6.jar'
+name = 'Collapsible Groups (JEI/EMI)'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'Collapsible Groups 2.0.0-beta6 [NeoForge 1.21.1]'
+
+[download]
+hash = 'b676f38f4cd785161ba3751a0632e38e322b23d5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9409182
+project-id = 1495382
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '580555'
+type = 'OPTIONAL'

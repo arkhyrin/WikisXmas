@@ -1,0 +1,26 @@
+filename = 'irons_spells_js-4.0.3.jar'
+name = "KubeJS Iron's Spells"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "KubeJS Iron's Spells 4.0.3"
+
+[download]
+hash = '0481395c5847e2920d1425e77833bef87df63139'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7234865
+project-id = 980834
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'REQUIRED'

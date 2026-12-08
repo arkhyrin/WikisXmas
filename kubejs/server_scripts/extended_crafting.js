@@ -42,7 +42,7 @@ ServerEvents.recipes(event => {
       B: { item: 'mysticalagriculture:supremium_essence' },
       C: { item: 'mysticalagradditions:insanium_essence' },
       D: { item: 'mysticalagriculture:awakened_supremium_essence' },
-      E: { item: 'kubejs:wiki_dust' }
+      E: { item: 'dimensionalaltar:wiki_dust' }
     },
     result: {
       id: 'mysticalagradditions:creative_essence',

@@ -1,7 +1,9 @@
 {
   "mod_priorities": [
     "minecraft",
-    "kubejs"
+    "kubejs",
+    "mekanism",
+    "alltheores"
   ],
   "priority_overrides": {},
   "stone_variants": [

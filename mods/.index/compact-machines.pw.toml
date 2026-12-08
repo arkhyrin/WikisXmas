@@ -1,0 +1,19 @@
+filename = 'compactmachines-neoforge-7.0.89.jar'
+name = 'Compact Machines'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'compactmachines-neoforge-7.0.89.jar'
+
+[download]
+hash = '9ceac65bc5c5b3dfbbca2380e83e7125dff54fa7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9805199
+project-id = 224218

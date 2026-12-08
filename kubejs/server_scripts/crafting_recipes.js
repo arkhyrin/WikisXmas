@@ -1,25 +1,25 @@
 ServerEvents.recipes(event => {
     event.shapeless(
-        'kubejs:fisch_wiki',
+        'dimensionalaltar:fisch_wiki',
         ['ae2:creative_storage_cell']
     )
 
-    event.shaped('kubejs:wiki_tnt', [
+    event.shaped('dimensionalaltar:wiki_tnt', [
         'ABA',
         'BCB',
         'ABA'
     ], {
-        A: 'kubejs:wiki_dust',
+        A: 'dimensionalaltar:wiki_dust',
         B: 'allthecompressed:sand_5x',
         C: 'mysticalagradditions:creative_essence'
     })
 
     event.shapeless(
         'ae2:creative_storage_cell',
-        ['kubejs:fisch_wiki']
+        ['dimensionalaltar:fisch_wiki']
     )
 
-    event.shaped('kubejs:omni_fish', [
+    event.shaped('dimensionalaltar:omni_fish', [
         'ABC',
         'FED',
         'GHI'
@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
         B: 'minecraft:cod',
         C: 'minecraft:pufferfish',
         F: 'minecraft:tropical_fish',
-        E: 'kubejs:fisch',
+        E: 'dimensionalaltar:fisch',
         D: 'cataclysm:lionfish',
         G: 'benssharks:raw_pilot_fish',
         H: 'benssharks:krill_item',
@@ -65,12 +65,22 @@ ServerEvents.recipes(event => {
     ], {
         A: 'mysticalagriculture:fish_essence'
     })
-    event.shaped('6x kubejs:fisch', [
+    event.shaped('6x dimensionalaltar:fisch', [
         'A  ',
         ' A ',
         '  A'
     ], {
         A: 'mysticalagriculture:fish_essence'
     })
-
+    event.remove({ output: 'allthemodium:teleport_pad' })
+    
+    event.shaped('allthemodium:teleport_pad', [
+    'ANA',
+    'NEN',
+    'ANA'
+  ], {
+    N: 'minecraft:diamond',
+    E: 'minecraft:ender_pearl',
+    A: 'minecraft:emerald'
+  })
 })

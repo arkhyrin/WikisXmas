@@ -1,0 +1,38 @@
+filename = 'CustomMachinery-neoforge-1.21.1-0.10.79.jar'
+name = 'Custom Machinery'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '1.21.1-0.10.79'
+
+[download]
+hash = 'c4f6df965bfde07494f80eaf0bf183fa8cb0e1edc66ad32be244a8e22992875ec9f7a5ab0215fbe6b23b1046004bcf1a42ce954ebcb318c5d93971af003eaee4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OrB5XFtI/versions/dJ5OUcf6/CustomMachinery-neoforge-1.21.1-0.10.79.jar'
+
+[update.modrinth]
+mod-id = 'OrB5XFtI'
+version = 'dJ5OUcf6'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nvQzSEkH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Eyw0UxEx'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Xg35A4rS'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'umyGl7zF'
+type = 'OPTIONAL'

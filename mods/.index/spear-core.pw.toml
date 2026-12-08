@@ -1,0 +1,19 @@
+filename = 'spearcore-1.21.1-neo-2.0.7.jar'
+name = 'Spear Core'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'spearcore-1.21.1-neo-2.0.7.jar'
+
+[download]
+hash = '93327a844a81732d61bc513437ff6bcfa64d6274'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8622527
+project-id = 1560727

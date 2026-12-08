@@ -32,7 +32,7 @@
 			y: -4.5d
 		}
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultPiglins & golden foods"
+			click_action: "none:quest_enhance:text_v3:1.0:26:ldlib2:jetbrains_mono_boldPiglins & golden foods"
 			height: 1.1875d
 			id: "2353AE5FABA932BE"
 			image: ""
@@ -62,6 +62,7 @@
 		{
 			id: "7A2BF8387908BEB9"
 			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
 				dimension: "minecraft:the_nether"

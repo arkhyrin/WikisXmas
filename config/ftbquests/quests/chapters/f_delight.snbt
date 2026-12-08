@@ -1,0 +1,1499 @@
+{
+	autofocus_id: "55A4AAB9F09C1A10"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "f_delight"
+	group: "7FB09D6E15982927"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "1D8A67AB181FA8DB"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5AE5CE2F2F67968E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "7A784387F5A11A60"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "62D84AE891D1F63E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3DC0482642F80798"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 0.3571428571428612d
+			y: -0.5119047619047592d
+		}
+		{
+			dependencies: ["5AE5CE2F2F67968E"]
+			id: "4890DE4DF203D9CD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "72F11048CADF6922"
+					item: {
+						count: 1
+						id: "minecraft:baked_potato"
+					}
+					type: "item"
+				}
+				{
+					id: "337A9C6EC9D177DB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4CBC65BFB7E0EAF7"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4890DE4DF203D9CD"]
+			id: "34494DAF5F5A152C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "18561EDB994D077F"
+				item: {
+					count: 1
+					id: "minecraft:egg"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "27C7DFDCF632AC0A"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"34494DAF5F5A152C"
+				"77AB7751394B59DA"
+				"4111FD9C84A87E7C"
+				"7A5A9F956D6368C2"
+				"3781DAC291D57C8A"
+			]
+			id: "5322A84A2213A730"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "74B01D17E0F26FD3"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			id: "77AB7751394B59DA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C2A3B6BB6D6494F"
+				item: { count: 1, id: "farmersdelight:iron_knife" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			id: "4111FD9C84A87E7C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "47D1DE9854AEB4F7"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			id: "7A5A9F956D6368C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "59E6BC03C64AC149"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+				}
+				{
+					id: "5B333E9A417AF723"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0A0FEF13D2F74DD7"
+				item: { count: 1, id: "farmersdelight:oak_cabinet" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			id: "3781DAC291D57C8A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "47559C175E4DAA45"
+				item: {
+					count: 1
+					id: "farmersdelight:cabbage"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "380D7596FF7676B2"
+				item: { count: 1, id: "farmersdelight:wooden_basket" }
+				type: "item"
+			}]
+			x: -5.706802721088458d
+			y: 1.085034013605437d
+		}
+		{
+			dependencies: [
+				"271A20C8F0898FF0"
+				"6C0678D63B0E3029"
+				"07E4A72A3FAAD5CE"
+				"037C892F404EA518"
+				"7332996A70B44A1C"
+				"462C3615FD887361"
+				"4C2BF5AB906EFA3C"
+				"1F50DE73E5CEBDA6"
+				"7E6D910DE0279ECB"
+			]
+			id: "0E42498B1A9A37AA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4800A7B65F628B7A"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -7.5d
+		}
+		{
+			id: "07E4A72A3FAAD5CE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D7847173E4FFA08"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4C2CEBD9DB835F76"
+				item: { count: 1, id: "farmersdelight:onion_soup" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -7.0d
+		}
+		{
+			id: "271A20C8F0898FF0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2B5D1F5E71ABD493"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7308FA5F3586B679"
+				item: { count: 1, id: "farmersdelight:noodle_soup" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			id: "6C0678D63B0E3029"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A1DAB69337B4287"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "0436DBEFFB6501C5"
+				item: { count: 1, id: "farmersdelight:pumpkin_soup" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -6.0d
+		}
+		{
+			id: "1F50DE73E5CEBDA6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "323D859D887C9153"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "40D2FD01FDA2AFF9"
+				item: { count: 1, id: "farmersdelight:vegetable_soup" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			id: "037C892F404EA518"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "694E12E4DD1D642F"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "5210117AE9EBE5F4"
+				item: { count: 1, id: "farmersdelight:chicken_soup" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -8.0d
+		}
+		{
+			id: "7332996A70B44A1C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "52FF86DD85F054C7"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "37512443C104A607"
+				item: { count: 1, id: "farmersdelight:baked_cod_stew" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -9.0d
+		}
+		{
+			id: "462C3615FD887361"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "502347F365F25554"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6A93FE1FF7C29FD8"
+				item: { count: 1, id: "farmersdelight:fish_stew" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -9.0d
+		}
+		{
+			id: "4C2BF5AB906EFA3C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "20DB531BE05DD0CD"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4B1A7A8C0A948C65"
+				item: { count: 1, id: "farmersdelight:beef_stew" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -8.0d
+		}
+		{
+			dep_line_visibility: {
+				5322A84A2213A730: 0b
+			}
+			id: "6D681414CFD76456"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "683C30230B17F9A1"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "09ED75872BFC5B20"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5DDBC3DEAF4E6234"
+				item: { count: 1, id: "farmersdelight:cabbage" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.5d
+		}
+		{
+			dep_line_visibility: {
+				5322A84A2213A730: 0b
+			}
+			id: "3E9452E972D708A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "3B09AF88DC07E355"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "0956EE51D182CAB6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0420DB2462419E94"
+				item: { count: 1, id: "farmersdelight:tomato" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dep_line_visibility: {
+				5322A84A2213A730: 0b
+			}
+			id: "6452033F15E71A20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "3860EBD5A1878D1D"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+				{
+					id: "01C34C24388C37A0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "61AF98A843F88EC1"
+				item: { count: 1, id: "farmersdelight:rice" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"6452033F15E71A20"
+				"3E9452E972D708A1"
+				"6D681414CFD76456"
+				"412E3169471D599F"
+				"7E7D6D042DD193AC"
+				"78272DC080AD10FA"
+				"5322A84A2213A730"
+			]
+			id: "7E6D910DE0279ECB"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			tasks: [{
+				id: "6B771B5C2675900A"
+				type: "checkmark"
+			}]
+			x: -4.984013605442222d
+			y: -3.4197278911564695d
+		}
+		{
+			id: "412E3169471D599F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "182CCBCC2C6BCD79"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					type: "item"
+				}
+				{
+					id: "319C5219A427085C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "299A2F6479D68FE5"
+				item: { count: 1, id: "farmersdelight:onion" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.5d
+		}
+		{
+			id: "7E7D6D042DD193AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "7DC8752985B767ED"
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
+					type: "item"
+				}
+				{
+					id: "45727B12CB274861"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "63F9A76C17E9C9E8"
+				item: { count: 1, id: "minecraft:potato" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			id: "78272DC080AD10FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "6B697FC150B83E04"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "69595A0B12649411"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0DB0F8B2D13D257A"
+				item: { count: 1, id: "minecraft:carrot" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"2A352483608C5561"
+				"1B9FD5230406C21B"
+				"73B0D9ABDE25BD75"
+				"3561DFA51B4067BA"
+				"33E6E04ECCBF3229"
+				"772085BF0C0AB941"
+				"5322A84A2213A730"
+			]
+			id: "225F0683D8E5D1A9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "2F006B93DC1CC7D6"
+				type: "checkmark"
+			}]
+			x: -9.75d
+			y: -3.4469387755102296d
+		}
+		{
+			id: "2A352483608C5561"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "44A7165322B7F2CA"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "1DF51230D312A95E"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(farmersdelight:tools/knives)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "16A160FC78154B14"
+					item: { count: 1, id: "farmersdelight:cutting_board" }
+					type: "item"
+				}
+			]
+			x: -9.061904761904827d
+			y: -5.0d
+		}
+		{
+			id: "73B0D9ABDE25BD75"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7BDBE244E983AEBB"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "5A50BA5BCF738905"
+				item: { count: 1, id: "minecraft:bread" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -2.0091836734693977d
+		}
+		{
+			id: "3561DFA51B4067BA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "163B58BF63D41A29"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4F10498AD16A2747"
+				item: { count: 1, id: "farmersdelight:fried_egg" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: -3.4469387755102296d
+		}
+		{
+			id: "1B9FD5230406C21B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E47F10579C56CC5"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "1B2306F942C49077"
+				item: { count: 1, id: "farmersdelight:hamburger" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.4469387755102296d
+		}
+		{
+			id: "33E6E04ECCBF3229"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6C3714CD7409841A"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "489BBE1CA0098C9A"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(farmersdelight:pies)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.306462585034055d
+			y: -5.0d
+		}
+		{
+			id: "772085BF0C0AB941"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C1BDC78F72C1FD0"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7B4352EA3DC9C92E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:cake)item(farmersdelight:sweet_berry_cheesecake))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0091836734693977d
+		}
+		{
+			dependencies: [
+				"225F0683D8E5D1A9"
+				"6A16623B2C353D98"
+				"23F44925EA61DCC0"
+				"470FFEFB9416CB52"
+				"08BE3270DEC0E47C"
+				"615173BB2FB6D67F"
+				"64B149F9CABC932D"
+				"7A53A58A9CC24F77"
+				"1740670D77AAFBEA"
+			]
+			id: "24AD13A21D85ACF5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4527756FBC193288"
+				type: "checkmark"
+			}]
+			x: -9.70952380952388d
+			y: 1.041496598639462d
+		}
+		{
+			id: "470FFEFB9416CB52"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "742815027AC90744"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "5F0D03C783A758FA"
+				item: { count: 1, id: "moredelight:bread_slice" }
+				type: "item"
+			}]
+			x: -11.247619047619082d
+			y: 1.4952380952381006d
+		}
+		{
+			id: "08BE3270DEC0E47C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0CAC9E56014668C3"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "28410A32C56D6109"
+				item: { count: 1, id: "moredelight:toast" }
+				type: "item"
+			}]
+			x: -10.247619047619082d
+			y: 2.4952380952381006d
+		}
+		{
+			id: "64B149F9CABC932D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "29F433E1AED3010A"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(farmersdelight:bacon_sandwich) ftbfiltersystem:item(farmersdelight:chicken_sandwich) ftbfiltersystem:item(farmersdelight:egg_sandwich) ftbfiltersystem:item(moredelight:chicken_sandwich_with_egg_and_tomato) ftbfiltersystem:item(moredelight:egg_with_bacon_sandwich) ftbfiltersystem:item(moredelight:porkchop_sandwich) ftbfiltersystem:item(moredelight:steak_sandwich) ftbfiltersystem:item(moredelight:tomato_sandwich))", "minecraft:custom_name": "{\"translate\":\"ftbfiltersystem.message.or_filter\",\"with\":[8]}" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -9.247619047619082d
+			y: 2.4952380952381006d
+		}
+		{
+			id: "7A53A58A9CC24F77"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1D1C5FB17F39A83F"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "26D53AC89C86BDB4"
+				item: { count: 1, id: "moredelight:loaded_hamburger" }
+				type: "item"
+			}]
+			x: -8.247619047619082d
+			y: 1.4952380952381006d
+		}
+		{
+			id: "1740670D77AAFBEA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "31D9E38DEE825529"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "50332D139AB726A5"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(moredelight:diced_potatoes_with_beef) ftbfiltersystem:item(moredelight:diced_potatoes_with_chicken_cuts) ftbfiltersystem:item(moredelight:diced_potatoes_with_egg_and_tomato) ftbfiltersystem:item(moredelight:diced_potatoes_with_porkchop))", "minecraft:custom_name": "{\"translate\":\"ftbfiltersystem.message.or_filter\",\"with\":[4]}" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -8.247619047619082d
+			y: 0.4952380952381006d
+		}
+		{
+			id: "6A16623B2C353D98"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "14CE81ED982E7A7B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6C05DB77C73E6CF3"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(moredelight:cooked_rice_with_beef) ftbfiltersystem:item(moredelight:cooked_rice_with_chicken_cuts) ftbfiltersystem:item(moredelight:cooked_rice_with_porkchop))", "minecraft:custom_name": "{\"translate\":\"ftbfiltersystem.message.or_filter\",\"with\":[3]}" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -9.247619047619082d
+			y: -0.5047619047618994d
+		}
+		{
+			id: "615173BB2FB6D67F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "17FFA1430E3653C5"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "513A8DC7F6B3A8E9"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(moredelight:creamy_pasta_with_chicken_cuts) ftbfiltersystem:item(moredelight:creamy_pasta_with_ham))", "minecraft:custom_name": "{\"translate\":\"ftbfiltersystem.message.or_filter\",\"with\":[2]}" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -11.247619047619082d
+			y: 0.4952380952381006d
+		}
+		{
+			id: "23F44925EA61DCC0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "651A08CDDE6D1B4A"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "58453910AEB017EC"
+				item: { count: 1, id: "moredelight:mashed_potatoes" }
+				type: "item"
+			}]
+			x: -10.247619047619082d
+			y: -0.5047619047618994d
+		}
+		{
+			dependencies: [
+				"5322A84A2213A730"
+				"5A2F52FAF42C9E2B"
+				"267FBFD797BCC140"
+				"4CFCC23BC233D510"
+				"16D33CB3D16C94E9"
+				"7CE82AED6070BFAE"
+				"4B194B8AED84F68B"
+			]
+			id: "51C84A3150DDAD83"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "32B34770833923B3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			id: "5A2F52FAF42C9E2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1B01496972665D0E"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "3DB3E70AFE4D79A2"
+				item: { count: 1, id: "minecraft:tropical_fish" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			id: "16D33CB3D16C94E9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "26AD5F14A77A6292"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6A4102038358559A"
+				item: { count: 1, id: "minecraft:cod" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			id: "267FBFD797BCC140"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "09009173A6EED158"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "1C71A8D19AC23B13"
+				item: { count: 1, id: "minecraft:pufferfish" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "4CFCC23BC233D510"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63ACF736E8AF2332"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "41349811E4ED841E"
+				item: { count: 1, id: "oceansdelight:tentacles" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			id: "4B194B8AED84F68B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D1F6A1D0065C13A"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "48821DDCC636515C"
+				item: { count: 1, id: "oceansdelight:guardian" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			id: "7CE82AED6070BFAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "300D88EA815A94A4"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "77B48F28E0445D8D"
+				item: { count: 1, id: "oceansdelight:elder_guardian_slab" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"51C84A3150DDAD83"
+				"3DF446F6032A3405"
+				"17DA9A444F02F1B2"
+				"185EF8056A6CE540"
+				"39F268939744B1AD"
+				"15BF467C590E3CD0"
+			]
+			id: "55384FA26D47B67E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "39B3DC8A1B7F0CF0"
+				type: "checkmark"
+			}]
+			x: 4.1632653061224545d
+			y: -4.498299319727884d
+		}
+		{
+			id: "17DA9A444F02F1B2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6EACC2BFFEC02AE1"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0501D3597BCD21C2"
+				item: { count: 1, id: "oceansdelight:cut_tentacles" }
+				type: "item"
+			}]
+			x: 4.745918367346917d
+			y: -3.017006802721106d
+		}
+		{
+			id: "3DF446F6032A3405"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "48471E0D71AAA321"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "584DF763B7022C52"
+				item: { count: 1, id: "oceansdelight:elder_guardian_slice" }
+				type: "item"
+			}]
+			x: 3.5010204081632423d
+			y: -3.0782312925170174d
+		}
+		{
+			id: "185EF8056A6CE540"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "142C643E54E8B449"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6B8B0460DF5815EF"
+				item: { count: 1, id: "oceansdelight:fugu_slice" }
+				type: "item"
+			}]
+			x: 4.145918367346887d
+			y: -5.797959183673505d
+		}
+		{
+			id: "15BF467C590E3CD0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "61053FB1BAD09C95"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "607A04241868597D"
+				item: { count: 1, id: "oceansdelight:stuffed_squid" }
+				type: "item"
+			}]
+			x: 5.1632653061224545d
+			y: -5.498299319727884d
+		}
+		{
+			id: "39F268939744B1AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "32401F56C84FD301"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "56D67212B3F165CE"
+				item: { count: 1, id: "oceansdelight:stuffed_cod" }
+				type: "item"
+			}]
+			x: 3.156122448979545d
+			y: -5.559863945578272d
+		}
+		{
+			dependencies: [
+				"2E48FFBBFE5F775E"
+				"274B6247144FE3B6"
+				"7448ED00076FC081"
+				"623B30CBC4E34844"
+				"79632AFDEE681FCF"
+				"2E4652611CF9C9C5"
+				"55384FA26D47B67E"
+			]
+			id: "7AF2E700A6272F72"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "715324182E26D6ED"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			id: "2E4652611CF9C9C5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4EFD32D736649AD8"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6C8BB54B29F7A070"
+				item: { count: 1, id: "oceansdelight:seagrass_salad" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			id: "7448ED00076FC081"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2F4D9265A2FB7FCC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6F66B827D11F998E"
+				item: { count: 1, id: "oceansdelight:squid_rings" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			id: "2E48FFBBFE5F775E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "13CD458E261351AA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "546AEBEFEC5DD36A"
+				item: { count: 1, id: "oceansdelight:baked_tentacle_on_a_stick" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -5.5d
+		}
+		{
+			id: "274B6247144FE3B6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "425EA54012CAED8D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0DF79E1E844283DB"
+				item: { count: 1, id: "oceansdelight:fugu_roll" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.5d
+		}
+		{
+			id: "79632AFDEE681FCF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "61058778524BA12D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2C7C680E93417C09"
+				item: { count: 1, id: "oceansdelight:bowl_of_guardian_soup" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			id: "623B30CBC4E34844"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7A0375CD429C28FF"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0D5B934BAC71F5DA"
+				item: { count: 1, id: "oceansdelight:cabbage_wrapped_elder_guardian" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"5322A84A2213A730"
+				"63D2F4ABD4E15150"
+				"5502FD43D0B4426E"
+				"4373D054BAEB9687"
+				"2200CCA68297964E"
+				"6F68490E4EE4CB47"
+				"7465969AABEA03E8"
+			]
+			id: "74FFE873A3CAB46B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "5AFFEE57871D38B9"
+				type: "checkmark"
+			}]
+			x: -5.012925170068051d
+			y: 4.00340136054421d
+		}
+		{
+			id: "5502FD43D0B4426E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "17BD75138C6152A9"
+					item: {
+						count: 1
+						id: "avaritia_delight:blaze_tomato_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "47F4DCDD7F0C5386"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "21D3737B375E0C8F"
+				item: { count: 1, id: "avaritia_delight:blaze_tomato" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			id: "2200CCA68297964E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5D350A100C5AF153"
+					item: {
+						count: 1
+						id: "avaritia_delight:crystal_cabbage_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "2B7E086E38A06553"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "2191C9EC87961B9B"
+				item: { count: 1, id: "avaritia_delight:crystal_cabbage" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			id: "4373D054BAEB9687"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1F91D4A77956C250"
+					item: {
+						count: 1
+						id: "avaritia_delight:diamond_lattice_potato"
+					}
+					type: "item"
+				}
+				{
+					id: "0D694E7FD07F9646"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "5A282BE17829FA6B"
+				item: { count: 1, id: "avaritia_delight:diamond_lattice_potato" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			id: "63D2F4ABD4E15150"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4C059FAEEF9AE7D2"
+					item: {
+						count: 1
+						id: "avaritia_delight:neutronium_wheat_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "625EFD7F1E61A76A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "41C24D333EAA6060"
+				item: { count: 1, id: "avaritia_delight:neutronium_wheat" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			id: "6F68490E4EE4CB47"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29408A0D35D903D9"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "27DDB5A4A3808BC5"
+				item: { count: 1, id: "avaritia_delight:extreme_cooking_pot" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.0d
+		}
+		{
+			id: "7465969AABEA03E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0F4BC8C175289D8D"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "6E6840DD2E0F3A8F"
+				item: { count: 1, id: "avaritia_delight:neutronium_wheat_dough" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"74FFE873A3CAB46B"
+				"3D75A80E417C9587"
+				"40EF225CE159E8BA"
+				"5064817A855CF447"
+				"68858DCD0F74F90B"
+				"349B03ABAC742EBC"
+				"2FCB14DD69386A78"
+			]
+			id: "5ABF7A03085BBE73"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "1A5AF5B8443548DD"
+				type: "checkmark"
+			}]
+			x: -5.006462585034036d
+			y: 8.065646258503378d
+		}
+		{
+			id: "5064817A855CF447"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7DE279B69A78CD71"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "13C8B3D5B8D4AD0C"
+				item: { count: 1, id: "avaritia:cosmic_meatballs" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			id: "349B03ABAC742EBC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5B0B61AB3422DF12"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "2FEAA22CA17CE1FC"
+				item: { count: 1, id: "avaritia_delight:cosmic_beef_cooked" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 9.5d
+		}
+		{
+			id: "40EF225CE159E8BA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4641910056F8BB24"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "1436B60A8C3DE53F"
+				item: { count: 1, id: "avaritia_delight:diamond_lattice_fries" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.0d
+		}
+		{
+			id: "3D75A80E417C9587"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "07406CBFFF49D262"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "30D5A2C7CA0114FF"
+				item: { count: 1, id: "avaritia_delight:star_pie" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 8.0d
+		}
+		{
+			id: "68858DCD0F74F90B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3975705A260B14E6"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "351ECEDC899D225B"
+				item: { count: 1, id: "avaritia_delight:endest_pie" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 9.0d
+		}
+		{
+			id: "2FCB14DD69386A78"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "08727FA0EB4A73F4"
+				item: { count: 1, id: "avaritia:endless_cake" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"747D156FAF261CF3"
+				"23EC098037B8CFA9"
+				"0E0727CECF53C787"
+				"506A5E79CFB2D7FF"
+				"5ABF7A03085BBE73"
+			]
+			id: "6CA7A61E146C833D"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			tasks: [{
+				id: "6A51C85B55046942"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "23EC098037B8CFA9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "25ECD374F4334B33"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				id: "632F3A4BB2BB16D0"
+				item: { count: 1, id: "avaritia_delight:infinity_salad" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			id: "0E0727CECF53C787"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0B4EDE2ADF6BFA7D"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				id: "48B783482B057CB7"
+				item: { count: 1, id: "avaritia_delight:infinity_taco" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			id: "506A5E79CFB2D7FF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "77FF582F5ED9F44E"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				id: "1A619F7E12E3AE91"
+				item: { count: 1, id: "avaritia_delight:infinity_large_hamburger" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			id: "747D156FAF261CF3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "349C4DCC695D321F"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				id: "03DF205E2AEA83B0"
+				item: { count: 1, id: "avaritia:ultimate_stew" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6CA7A61E146C833D"]
+			id: "55A4AAB9F09C1A10"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "425E5E4E538C4214"
+				type: "xp"
+				xp: 10000
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "376B25EB26601F02"
+				item: { count: 1, id: "avaritia_delight:ultimate_gourmet_stew" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+	]
+}

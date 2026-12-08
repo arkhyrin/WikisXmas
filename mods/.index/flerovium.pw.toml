@@ -1,0 +1,22 @@
+filename = 'flerovium-neoforge-1.21.1-1.2.1-all.jar'
+name = 'Flerovium'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'flerovium-neoforge-1.21.1-1.2.1-all.jar'
+
+[download]
+hash = 'd2b939556fec04a6da6e517a5e857e6dabe9e364'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9810057
+project-id = 1142875
+
+[[x-prismlauncher-dependencies]]
+addonId = '394468'
+type = 'REQUIRED'

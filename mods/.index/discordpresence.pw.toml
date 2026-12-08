@@ -1,0 +1,22 @@
+filename = 'DiscordPresence-1.6.1+1.21.1-neoforge.jar'
+name = 'DiscordPresence'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Neoforge 1.21.1] DiscordPresence v1.6.1'
+
+[download]
+hash = '7d0cb23a77aca00bedbbe1795df7639df606c1a2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9459094
+project-id = 1514286
+
+[[x-prismlauncher-dependencies]]
+addonId = '1655727'
+type = 'REQUIRED'

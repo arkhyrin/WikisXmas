@@ -1,0 +1,22 @@
+filename = 'sophisticated_tags-1.21.1-1.0.0.jar'
+name = 'Sophisticated Tags'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'sophisticated_tags-1.21.1-1.0.0.jar'
+
+[download]
+hash = 'edb5e51bb3a001cdf828ad91016124a395edbdbe'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6940342
+project-id = 1337047
+
+[[x-prismlauncher-dependencies]]
+addonId = '619320'
+type = 'REQUIRED'

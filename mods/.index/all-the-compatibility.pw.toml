@@ -1,0 +1,98 @@
+filename = 'AlltheCompatibility-1.21.1-(v.3.9.1).jar'
+name = 'All The Compatibility'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'ATC v.3.9.1'
+
+[download]
+hash = 'b2b3f9f0a8fafd9591f0741b2d68469d34deefc0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6562819
+project-id = 560350
+
+[[x-prismlauncher-dependencies]]
+addonId = '539097'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '452000'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '64578'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1030830'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '388282'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '228404'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '405593'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '358877'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '782147'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '364466'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '638351'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '225643'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '231951'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '635042'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '405388'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '416704'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238899'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '239286'
+type = 'OPTIONAL'

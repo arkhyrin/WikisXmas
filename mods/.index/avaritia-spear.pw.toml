@@ -1,0 +1,26 @@
+filename = 'AvaritiaSpear-1.21.1-neo-1.5.0.jar'
+name = 'Avaritia Spear'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'AvaritiaSpear-1.21.1-neo-1.5.0.jar'
+
+[download]
+hash = '018705c60411832edd1a4a39a5145c43d7f469bf'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9369287
+project-id = 1560735
+
+[[x-prismlauncher-dependencies]]
+addonId = '1560727'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '623969'
+type = 'REQUIRED'

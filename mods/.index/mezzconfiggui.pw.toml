@@ -1,0 +1,22 @@
+filename = 'mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar'
+name = 'MezzConfigGUI'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'MezzConfig GUI mc1.21.1-0.7.1 for NeoForge'
+
+[download]
+hash = '4e830d13e6d605629e63a01f8ae1d8880796cba1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9701162
+project-id = 1700987
+
+[[x-prismlauncher-dependencies]]
+addonId = '1689768'
+type = 'REQUIRED'

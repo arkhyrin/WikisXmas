@@ -1,0 +1,25 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"ball": {
+			"loop": true,
+			"bones": {
+				"floating": {
+					"rotation": {
+						"vector": [0, "-query.anim_time * 180", 0]
+					}
+				},
+				"floating2": {
+					"rotation": {
+						"vector": ["-query.anim_time * 180", 0, 0]
+					}
+				},
+				"floating3": {
+					"rotation": {
+						"vector": [0, 0, "query.anim_time * 180"]
+					}
+				}
+			}
+		}
+	}
+}

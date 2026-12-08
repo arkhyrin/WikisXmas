@@ -1,0 +1,19 @@
+filename = 'just_sink-neoforge-1.2.0-1.21.1.jar'
+name = 'JustSink'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'just_sink-neoforge-1.2.0-1.21.1'
+
+[download]
+hash = '25c4e055a5c4deeac595d4309730b2d9c51a78ce'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8596223
+project-id = 1585025

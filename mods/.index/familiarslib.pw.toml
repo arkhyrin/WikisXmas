@@ -1,0 +1,22 @@
+filename = 'familiarslib-1.21.1-2.0.jar'
+name = 'FamiliarsLib'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'familiarslib-1.21.1-2.0.jar'
+
+[download]
+hash = '088769a8e05160a2bc0546267fc2e1c22542feb3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9276592
+project-id = 1316458
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'

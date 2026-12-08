@@ -1,0 +1,22 @@
+filename = 'dysoncubeproject-1.0.5.jar'
+name = 'Dyson Cube Project'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'dysoncubeproject-1.0.5.jar'
+
+[download]
+hash = 'd44cd95808bfb583990829da776b69da95b97e6a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8082907
+project-id = 1345066
+
+[[x-prismlauncher-dependencies]]
+addonId = '287342'
+type = 'REQUIRED'

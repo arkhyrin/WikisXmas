@@ -1,0 +1,19 @@
+filename = 'amber-neoforge-11.7.1+1.21.1.jar'
+name = 'Amber Lib'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'amber-neoforge-11.7.1+1.21.1'
+
+[download]
+hash = 'ea1ecf5d4396a2191eb671676397b2cfd62d6da9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9837252
+project-id = 1139910

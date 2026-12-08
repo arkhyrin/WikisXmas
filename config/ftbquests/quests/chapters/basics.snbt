@@ -97,7 +97,7 @@
 			}
 			id: "2B8F09E69BBD1368"
 			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
+			shape: "hexagon"
 			size: 3.0d
 			tasks: [{
 				id: "64DFC6EDFA5F62FF"

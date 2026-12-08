@@ -1,33 +1,33 @@
-filename = 'JustEnoughMekanismMultiblocks-1.21.1-7.23.jar'
+filename = 'JustEnoughMekanismMultiblocks-1.21.1-7.21.jar'
 name = 'Just Enough Mekanism Multiblocks'
 side = 'client'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '1.21.1-7.23'
+x-prismlauncher-version-number = '1.21.1-7.21'
 
 [download]
-hash = 'b991df7554af8532d507eeccdef3797bec78f958'
+hash = '9e10e0368b7808a82c624c3f11b23669de675d21'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9068212
+file-id = 8903943
 project-id = 898746
 
 [[x-prismlauncher-dependencies]]
-addonId = '238222'
-type = 'REQUIRED'
+addonId = '1026040'
+type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '602409'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '1026040'
-type = 'OPTIONAL'
+addonId = '238222'
+type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '268566'

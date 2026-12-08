@@ -1,0 +1,38 @@
+filename = 'constructionwand-kots-1.21.1-2.16.13.jar'
+name = 'Construction Wand - KOTS'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'constructionwand-kots-1.21.1-2.16.13.jar'
+
+[download]
+hash = '2f92561a985e1a81da2e4a7a685efb62739d0d4f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9392199
+project-id = 1382688
+
+[[x-prismlauncher-dependencies]]
+addonId = '620229'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '422301'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '225643'
+type = 'OPTIONAL'

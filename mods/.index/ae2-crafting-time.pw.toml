@@ -1,0 +1,30 @@
+filename = 'ae2-crafting-time-1.3.3-neoforge-1.21.1.jar'
+name = 'AE2 Crafting Time'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'ae2-crafting-time-1.3.3-neoforge-1.21.1'
+
+[download]
+hash = '63d8b4a176bf5aee237c99ce27322b1f6eeadcb2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9873879
+project-id = 1591476
+
+[[x-prismlauncher-dependencies]]
+addonId = '1565514'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1173950'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'REQUIRED'

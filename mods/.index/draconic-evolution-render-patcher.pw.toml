@@ -1,0 +1,42 @@
+filename = 'derenderpatcher-2.0.0.jar'
+name = 'Draconic Evolution Render Patcher'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'derenderpatcher-2.0.0.jar'
+
+[download]
+hash = '10e1d91f894f3afc8657b8080084ebd66c86daf1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8277268
+project-id = 1383702
+
+[[x-prismlauncher-dependencies]]
+addonId = '686911'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '908741'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '394468'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '223565'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '455508'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '231382'
+type = 'REQUIRED'

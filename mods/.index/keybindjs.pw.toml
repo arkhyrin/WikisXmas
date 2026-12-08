@@ -1,0 +1,22 @@
+filename = 'keybindjs-2101-1.0.jar'
+name = 'KeyBindJS'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'keybindjs-2101-1.0.jar'
+
+[download]
+hash = '7487b4930e3faeaaab7750e2fe6aad05f29a0ad2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6429306
+project-id = 1212200
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'REQUIRED'

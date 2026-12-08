@@ -1,0 +1,9 @@
+{
+  "mbtool.structure.superassamblymatrix": "Super Assembler Matrix",
+  "mbtool.structure.naquadah_reactor": "Naquadah Reactor",
+  "mbtool.structure.lypgrave": "Lyp's Grave",
+  "mbtool.structure.advanced_ae_quantum_computer_max_size": "Quantum Computer",
+  "mbtool.structure.max_controller_channel": "Max Channel Usage Controller",
+  "mbtool.structure.classic_7_7_7_controller": "Classic 7x7x7 Controller",
+  "mbtool.structure.extended_ae_assembler_matrix_max_size": "Assambly Matrix"
+}

@@ -1,0 +1,34 @@
+filename = 'alshanex_familiars-1.21.1_v5.0.jar'
+name = "Alshanex's Familiars"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'alshanex_familiars-1.21.1_v5.0.jar'
+
+[download]
+hash = '5ac62a959e6abb2a4810307ceba309d316653eb1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9276628
+project-id = 1171602
+
+[[x-prismlauncher-dependencies]]
+addonId = '1316458'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'

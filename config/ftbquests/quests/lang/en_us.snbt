@@ -1,50 +1,1156 @@
 {
+	chapter.0A093D8C4429B627.title: "Mekanism: Reactors"
+	chapter.0AB4F9AED808DE48.title: "Modular Routers"
+	chapter.0F27384C99ACC7B5.title: "Pipes and Cables"
+	chapter.1D8A67AB181FA8DB.title: "Farmer's Delight"
+	chapter.21F3BC50CC9F976A.title: "Applied Energistics 2"
+	chapter.23983F4DC524B14B.title: "Mekanism"
+	chapter.29C5AB5D4E58060D.title: "Draconic Evolution"
 	chapter.2E1AA5B18F2ADB8D.title: "Farmer`s Delight"
+	chapter.42510D445257E239.title: "Flux Networks"
 	chapter.4704185D3D3FED5C.title: "The Beginning"
 	chapter.58CA3342712479DE.title: "The Fisch Wiki"
 	chapter.59A238AC20A04C4D.title: "The End"
+	chapter.6319DE436A4F99E6.title: "Powah"
+	chapter.638D292438C9FAE8.title: "Functional Storage"
+	chapter.66D5B2041C876D16.title: "Mystical Agriculture"
+	chapter.6C52F1C32F511633.title: "A Feast for Every Season"
+	chapter.6FE1B456A0B49B4E.title: "AE2 Addons"
 	chapter.7D252FC8AFA6FC2A.title: "Avaritia"
 	chapter.7DEBEEBA45DFB2CF.title: "The Nether"
 	chapter_group.1FB94E04DCBC11A2.title: "The Jolly Journey"
+	chapter_group.35E5688715910889.title: "The Origins of the Elf Factory"
 	chapter_group.590A85D91FAFD2AD.title: "The Holly Finale"
-	chapter_group.7FB09D6E15982927.title: "Farming \\& Cooking"
+	chapter_group.70EEA486A6D687A4.title: "The Holiday Stockpile"
+	chapter_group.7FB09D6E15982927.title: "A Feast for The Holidays"
 	file.0000000000000001.title: "Wiki Xmas"
+	image.20E1A816530793ED.title: "Crafting CPU"
+	image.4FFF08A3EE42A54D.title: "Quantum Computer 9x9x9"
+	image.51BDA4C9695E207F.title: "Assembler Matrix 7x7x7"
+	image.56A56C0B43EEA316.title: "Ultimate Super Assembler Matrix"
+	image.64B5B49878C7036A.title: "questline btw"
+	image.67A11E6C68700102.title: "ME Controller 7x7x7"
+	quest.0023A485ADE54862.quest_desc: [
+		"Re-Avaritia's Endless Cake can be cut into seven slices with a knife."
+		"Each slice is a serving of cake that never runs out."
+	]
+	quest.0023A485ADE54862.title: "The Endless Cake"
+	quest.00474F403F1443C3.quest_desc: [
+		"The Extreme Skillet fries food at extreme temperatures. It is used for cosmic beef and other endgame searing."
+		"Craft it once your Avaritia materials are ready."
+	]
+	quest.00474F403F1443C3.title: "The Extreme Skillet"
+	quest.00799B256448B894.quest_desc: ["The &l&#DE02FFUltimate Super Assembler Matrix&r&r is a massive multiblock built for extreme-scale autocrafting performance. It unifies pattern storage, parallel crafting execution, and high-speed assembly into a single streamlined structure. Funnily, it can hold up to 2,147,483,647 crafting jobs at the same time, unlike the &lAssembler Matrix&r, that can hold up to only 320 crafting jobs at the same time."]
+	quest.00799B256448B894.quest_subtitle: "The Ultimate Super Assembler Matrix"
+	quest.00799B256448B894.title: "The INSTANT and almost INFINITE Auto Crafting Table"
+	quest.01484C33387CC49A.quest_desc: ["Holds up to 10 Storage Cells in a single block. Connect it to your network and access everything via a Terminal."]
+	quest.0177439A53B63DE7.quest_desc: ["A renewable power source whose output scales with elevation, rewarding high-altitude placement and open air."]
+	quest.02450C788C9A4D8C.quest_desc: [
+		"Infinity Fries are made in the Extreme Cooking Pot from thirty-two Diamond Lattice Fries and a neutron nugget, served in a Neutronium Bowl."
+		"They are absurd, expensive, and delicious."
+	]
+	quest.02450C788C9A4D8C.title: "Infinity Fries"
+	quest.0290ACB82B553819.quest_desc: ["The bridge between your autocrafting CPU and machines. Insert encoded patterns to automatically push ingredients when an item is requested."]
+	quest.0290ACB82B553819.title: "Smart Automation"
+	quest.0301D671B9ABE6BA.quest_desc: ["The convergence point of the Naquadah Reactor multiblock, fuel preparation, the Hohlraum, and the laser system required to bring high-output reactor operation online."]
+	quest.0301D671B9ABE6BA.title: "Naquadah Reactor Ignition"
+	quest.0334F8AFC8CFFA73.quest_desc: ["Early power alternatives beyond basic heat generation, combining renewable sources (solar and wind) with organic and gas fuels to support your base."]
+	quest.0334F8AFC8CFFA73.title: "Early Power Generation"
 	quest.0350FE823358CD81.title: "Conquer the Piglins"
+	quest.03F75ACB40C84F0C.quest_desc: ["Atomic Disassembler"]
+	quest.042E8EC183C11489.quest_desc: ["The advanced processing unit required for Draconic-tier technology. Forged using Awakened Draconium, this core handles the massive energy flow necessary to craft and operate high-tier armor, weapons, and complex multiblock components."]
+	quest.0489D7BB9D8A44C5.quest_desc: [
+		"The Furious Cocktail is brewed in the Extreme Cooking Pot from ingredients tied to nearly every effect in the game, plus a record fragment."
+		"It is not a drink for the faint of heart."
+	]
+	quest.0489D7BB9D8A44C5.title: "Furious Cocktail"
+	quest.054B77EE19A84331.quest_desc: [
+		"Toast a bread slice in a furnace, smoker, or campfire. Toast is the base for several breakfast dishes."
+		"Keep a stack ready; it is used in sandwiches and sweet toppings."
+	]
+	quest.054B77EE19A84331.title: "Better with Toast"
+	quest.05F77EEA5728F721.quest_desc: ["Infuses power (FE or Wooden Crank) into Certus Quartz crystals to create Charged Certus Quartz."]
+	quest.0622719E49ED458A.quest_desc: [
+		"Pie Crust is made from wheat and milk. It is the foundation of every Farmer's Delight pie."
+		"Roll one out before you start on the sweet branch."
+	]
+	quest.0622719E49ED458A.title: "A Crust for Every Pie"
+	quest.0663CAF333824AB5.quest_desc: [
+		"Avaritia's Delight takes cooking to the endgame. Its recipes are built in the Extreme Crafting Table and use materials from Re-Avaritia."
+		"Bring an Extreme Crafting Table, then prepare for ingredients that should not be edible."
+		"This branch assumes you have already reached the Avaritia tier of the pack. Everything here is optional, but the final feast is worth it."
+	]
+	quest.0663CAF333824AB5.quest_subtitle: "Cooking at the edge of infinity"
+	quest.0663CAF333824AB5.title: "Avaritia Comes to the Kitchen"
 	quest.068E521DB75C6662.title: "Good Deals"
 	quest.06AF618F2CCB1B5F.title: "Infinity!!!!"
+	quest.080DAD2791A24D67.quest_desc: ["Cook Creamy Pasta with Ham."]
+	quest.080DAD2791A24D67.title: "Pasta Night"
+	quest.084B728770BB4DDD.quest_desc: [
+		"Chicken Soup is comfort in a bowl. It uses chicken, vegetables, and a careful simmer."
+		"It is also a good way to use the chicken cuts and cooked chicken from your poultry prep."
+	]
+	quest.084B728770BB4DDD.title: "Chicken Soup for the Soul"
+	quest.090BF1302F2A5365.quest_desc: [
+		"The Celestial Manipulator lets you change time and weather of the world."
+		""
+		"You can control it using redstone !"
+	]
+	quest.090BF1302F2A5365.quest_subtitle: "The skies, at your beck and call"
+	quest.09A2F7B5F12C6BD2.quest_desc: ["A handheld battery which can discharge faster than most wireless charging methods generally allow (e.g. Flux Networks). Useful in drawn out boss fights when your armor isn't recharging quickly enough from wireless charging alone."]
+	quest.09B8FE60F69B1660.quest_desc: ["The Extended Molecular Assembler packs multiple crafting jobs and higher speed into a single compact block."]
+	quest.09E10BFEA71FBE62.quest_desc: ["Core alloy ingredient for Quantum Alloy Plates, Quantum Armor pieces, Quantum Processors, and &o&lAdvancedAE&r&r structures."]
+	quest.0AADA5E1D8984EF0.quest_desc: [
+		"More Delight adds wooden and stone knives for the first days of a new kitchen. They are cheap to make and can handle every basic cutting board recipe."
+		"Craft both; the wooden knife costs almost nothing, while the stone knife lasts longer."
+	]
+	quest.0AADA5E1D8984EF0.title: "A Rack of Knives"
+	quest.0ACD01076AB65C55.quest_desc: ["Required for MEGA Cells."]
+	quest.0B1B6A8639C7BC1F.quest_desc: ["An all-in-one mining tool and weapon. Won't do anything on its own, but once upgraded with modules, can replace an entire hotbar's worth of tools. Plus it looks neat."]
+	quest.0B1B6A8639C7BC1F.quest_subtitle: "A (very) sharp toothpick"
+	quest.0B3317D7BAF6E667.quest_desc: ["ME Interface with expanded configuration slots and larger internal storage/stack capacity."]
+	quest.0B33BC5A7B0C4B89.quest_desc: [
+		"Every good meal starts with a place to cook it. The Cooking Pot is the centerpiece of Farmer's Delight: place it over a heat source and it can simmer soups, stews, pasta, and feasts."
+		"Craft one with a wooden shovel, bricks, iron ingots, and a water bucket. Keep a heat source beneath it whenever you want to cook."
+		"This chapter follows four addons: Farmer's Delight, More Delight, Ocean's Delight, and Avaritia's Delight. The branches can be explored in any order, but the endgame kitchen waits at the far right."
+	]
+	quest.0B33BC5A7B0C4B89.quest_subtitle: "Every feast begins here"
+	quest.0B33BC5A7B0C4B89.title: "The Heart of the Kitchen"
 	quest.0B6BB03780DB045B.title: "Almost unbreakable..."
+	quest.0CD5F6EE33C34561.quest_desc: [
+		"Guardians drop a guardian ingredient when defeated. They are dangerous, so bring armor and a good weapon."
+		"An Ocean Monument is the easiest place to find them in numbers."
+	]
+	quest.0CD5F6EE33C34561.title: "Hunt a Guardian"
+	quest.0D72441428C47E7F.quest_desc: ["Avaritia's Delight takes cooking into the realm of the absurd. Its extravagant foods and drinks are built around the materials and scale of Re:Avaritia. Begin with Infinity Flowers Tea."]
+	quest.0D72441428C47E7F.title: "A Meal Beyond Infinity"
 	quest.0D786A3B511CDC4E.title: "Any Log"
+	quest.0E01E82EFC854F9B.quest_desc: [
+		"Cabbage, tomatoes, onions, and rice are the four crops that support most of this chapter."
+		"With a steady supply of each, you can cook your way through every branch without running back to the wild."
+	]
+	quest.0E01E82EFC854F9B.title: "The Kitchen Garden"
+	quest.0E42498B1A9A37AA.title: "The Soup Pot"
+	quest.0FCD179212ABFA53.quest_desc: [
+		"Draconic evolution chestplates are unique. All tiers of them can be equipped as a normal chest plate, but they can also be equipped as a curio, allowing you to fully equip any other preferred armor set without conflict."
+		""
+		"After crafting, this won't do anything at all. First, you'll need to make some modules for it. At minimum, an energy module is required, but the rest is completely up to you. Higher tiers of chestplates and tools give you larger module grids to slot upgrade modules."
+	]
+	quest.0FCD179212ABFA53.quest_subtitle: "Armor, but also a curio?"
+	quest.103AE1B5EC244608.quest_desc: [
+		"An Elder Guardian is a boss-level threat. Kill one with a knife to obtain its slab."
+		"The slab can be cut into slices and cooked."
+	]
+	quest.103AE1B5EC244608.title: "The Elder Guardian's Slab"
 	quest.104F6BBA5EFB05CA.quest_desc: ["Is this truly the end of your journey, or merely the beginning of something greater? You've conquered the Nether, uncovered its secrets, and gathered everything you need (but, are you sure?). Your next adventure awaits beyond the stars."]
 	quest.104F6BBA5EFB05CA.title: "Is this the Real End?"
+	quest.10604568D102E08B.title: "Mekanism Mechanical Pipe"
+	quest.107FE4F76881103E.quest_desc: ["The Concurrent Processor powers &o&lExtendedAE&r&r's multi-threaded machines, expanded buses, and matrix structures."]
+	quest.10C43362F2214E36.quest_desc: [
+		"Infinity Flowers Tea is brewed in the Extreme Cooking Pot from every flower in the game, a rice panicle, and a neutron nugget."
+		"It is a calming cup of tea with a very complicated recipe."
+	]
+	quest.10C43362F2214E36.title: "Infinity Flowers Tea"
+	quest.10EAEF2AE55A4C1C.quest_desc: [
+		"Star Pie Crust is crafted from Neutronium Wheat, star fuel, and milk."
+		"It is the base of both the Star Pie and the Endest Pie."
+	]
+	quest.10EAEF2AE55A4C1C.title: "A Crust of Star Fuel"
+	quest.112CF997310B90F9.quest_desc: ["Uses meteorite presses to imprint circuits and shape silicon. Automate it by feeding items through the top, bottom, and sides."]
+	quest.11CA3EA4A4D97478.quest_desc: ["The ultimate portable energy reserve. Storing an astronomical amount of power, this capacitor is virtually mandatory for sustaining the immense, continuous energy drain of end-game Chaotic-tier armor and weapons."]
+	quest.11FE5C859A049E0F.quest_desc: ["Obtain a Crystal Cabbage Leaf."]
+	quest.11FE5C859A049E0F.title: "Crystal Greens"
+	quest.12673AD748A45608.quest_desc: ["A significant step up in processing power. Infused with Nether Stars, the Wyvern Core handles the immense energy throughput required to break into mid-tier Draconic Evolution technology."]
+	quest.126EC0693823228E.title: "Any Crafting Accelerator"
+	quest.13291F76917B43AB.quest_desc: [
+		"A Stuffed Pumpkin is a harvest feast. Fill a pumpkin with rice, vegetables, and berries, then cook it in the pot."
+		"Place the finished block and serve bowls to everyone at the table."
+	]
+	quest.13291F76917B43AB.title: "Stuffed Pumpkin"
+	quest.13F7EFEA3B4F4D47.quest_desc: [
+		"Mashed Potatoes are smooth, buttery, and comforting. Simmer diced potatoes with milk."
+		"They are also a key part of shepherd's pie."
+	]
+	quest.13F7EFEA3B4F4D47.title: "Creamy Mashed Potatoes"
+	quest.144A5C65804A15BE.quest_desc: ["Directed-energy components that focus and accumulate high-energy laser beams to trigger demanding reactions."]
 	quest.14608786BFF46AE3.title: "From Farm to Table"
+	quest.147FAC9E060A407C.quest_desc: [
+		"The World Breaker is Re-Avaritia's Infinity Pickaxe. Avaritia's Delight uses it as a cutting tool for Cosmic Meatballs."
+		"Craft it before you attempt Cosmic Beef."
+	]
+	quest.147FAC9E060A407C.title: "The World Breaker"
+	quest.14BF2FAA58227D30.quest_desc: ["Get a Cutting Board for processing ingredients."]
+	quest.14BF2FAA58227D30.title: "A Place to Prepare"
+	quest.153621F4EDB2B28A.quest_desc: ["The baseline processing unit for Draconic technology. Crafted by infusing Draconium with gold and redstone, this core is required to build your first machines and basic power transfer systems."]
+	quest.15D076C6F4F8D940.quest_desc: ["Craft Diamond Lattice Fries."]
+	quest.15D076C6F4F8D940.title: "A Lattice of Diamonds"
+	quest.164C61193E91BE31.quest_desc: ["A concentrated uranium fuel fluid tied to high-output fuel preparation and advanced nuclear/reactor chains."]
+	quest.16F71A9BE23287BE.quest_desc: ["Prepare a Stuffed Potato."]
+	quest.16F71A9BE23287BE.title: "A Meal Worth Sharing"
+	quest.1740670D77AAFBEA.title: "Diced Potatoes"
+	quest.17AE38B099FD68BC.title: "Mekanism Thermodynamic Conductors"
+	quest.181A54619D119D2C.quest_desc: ["Destroys excess items to produce Matter Balls or Singularities for quantum bridges and AdvancedAE recipes."]
+	quest.1905CD05A474698A.quest_desc: ["Prepare a dish worthy of an Elder Guardian."]
+	quest.1905CD05A474698A.title: "A Royal Recipe"
+	quest.1929F6DC54204AAC.quest_desc: [
+		"A stuffed potato is a meal in itself. Bake a potato and fill it with cooked beef and milk for a creamy, hearty dish."
+		"It is a good use for leftover cooked beef and a bottle of milk."
+	]
+	quest.1929F6DC54204AAC.title: "A Stuffed Potato"
+	quest.19483CF7B0B5E02C.quest_desc: ["Drop Charged Certus Quartz, Nether Quartz, and Redstone into a puddle of water to trigger a chemical reaction and form Fluix Crystals."]
+	quest.1A1B16B7E6284909.quest_desc: [
+		"The Blaze Knife is the first Avaritia's Delight knife. It is hot enough to cut ingredients that would ruin steel."
+		"It is crafted from blaze cubes, blaze powder, bone blocks, soul sand, and diamond lattice."
+	]
+	quest.1A1B16B7E6284909.title: "Blaze Knife"
+	quest.1A253B7C2E6967F1.quest_desc: ["A concentrated uranium fuel fluid tied to high-output fuel preparation and advanced nuclear/reactor chains."]
+	quest.1A54418B01D96CC2.title: "Useful items and gadgets"
+	quest.1A98F798F2158E5F.quest_desc: ["Outputs a redstone signal immediately if it begins to rain or storm. Great for use with the celestial manipulator."]
+	quest.1B60491EDE73447B.quest_desc: [""]
+	quest.1B9FD5230406C21B.title: "A Quick Bite"
+	quest.1BF73E8D78C4395E.quest_desc: ["A biomass-driven generator that turns organic biofuel into steady power, linking agricultural production to energy generation."]
+	quest.1CAF914DB3B450BB.quest_desc: ["Pattern provider that holds significantly more encoded patterns."]
+	quest.1DF6A40D1E88C55C.title: "Infinite AE..."
+	quest.1E22CBAE8B9A42F1.quest_desc: ["Conventional crafting has reached its limits. Use this core to fuse materials together with raw energy and create things that should not be possible."]
+	quest.1E66BA7C00E0558C.quest_desc: ["The &#5E139D&lQuantum Computer&r&r is a high-performance multiblock built to replace standard Crafting CPUs with massive storage and parallel processing. Each &l256M Quantum Computer Storage&r provides &l256M bytes&r of crafting memory, while &lQuantum Multi-Threaders&r multiply the computer's co-processing threads—each block adding &l+8 threads&r, and &lData Entanglers&r multiplying total crafting storage capacity up to &l4x&r per block. Unlike standard AE2 Crafting CPUs limited to single-block co-processors, this multiblock scales up to a &l9x9x9&r maximum structure, capable of reaching millions of co-processing threads and billions of bytes in a single unified CPU."]
+	quest.1E66BA7C00E0558C.title: "Quantum Computer..."
+	quest.1EDA6F4CDEB4C173.quest_desc: ["Upgrades for your armor / weapons / tools."]
+	quest.1EDA6F4CDEB4C173.title: "Wyvern Modules"
+	quest.1F47BD7133794B47.quest_desc: ["Try one of More Delight's expanded meals. Mashed potatoes are a simple but satisfying step into the add-on's extra recipes."]
+	quest.1F47BD7133794B47.title: "A More Filling Menu"
+	quest.1F4B432C7EA765EE.quest_desc: ["The transition from basic power generation into automated industrial production, covering ore processing, chemical synthesis, alloy crafting, and Mekanism material chains."]
+	quest.1F4B432C7EA765EE.title: "Machinery and Processing"
+	quest.1F57983406D845D7.quest_desc: [
+		"Dumplings wrap dough around cabbage, onion, and meat or mushrooms. They are best made in batches."
+		"Fresh pasta dough and a hot pot are all you need."
+	]
+	quest.1F57983406D845D7.title: "Dumplings"
+	quest.20BBA4F21D2F4F59.quest_desc: [
+		"Place your Roast Chicken block and right-click it to take a plate."
+		"Each portion is a full meal; set the table and let everyone serve themselves."
+	]
+	quest.20BBA4F21D2F4F59.title: "The Roast Chicken Feast"
+	quest.21AEBD3FA68386A1.quest_desc: ["The Quantum Processor is the primary computational chip behind &o&lAdvancedAE&r&r's endgame automation and equipment."]
+	quest.22217234DEF10091.quest_desc: ["A larger, higher-output solar array designed for stronger daytime power generation without fuel consumption."]
+	quest.22542AEFE5192CCC.quest_desc: ["Place next to a Pattern Provider to automate crafting table recipes. Upgrade with Acceleration Cards for near-instant crafting."]
+	quest.22542AEFE5192CCC.title: "Automatic... CRAFTING TABLE?"
+	quest.225F0683D8E5D1A9.title: "Beyond the Cooking Pot"
+	quest.22679E97E5BADE4F.quest_desc: ["Start experimenting with ingredients beyond the ordinary."]
+	quest.22679E97E5BADE4F.title: "A Cosmic Crust"
+	quest.23F44925EA61DCC0.title: "Mash these potatoes!"
 	quest.2480AB1C17CD56A6.title: "Is this unbreakable?"
+	quest.24AD13A21D85ACF5.title: "Expanding the Menu"
+	quest.25D08BD1B9094B44.quest_desc: [
+		"A More Delight hamburger starts simply: bread and a Farmer's Delight beef patty."
+		"It is the foundation for the egg burger and the loaded hamburger."
+	]
+	quest.25D08BD1B9094B44.title: "The Simple Hamburger"
+	quest.2638F6CDA89CFF2C.quest_desc: ["The &o&lExtendedAE Plus&r&r Wireless Transceiver provides clean point-to-point wireless channel routing across your network."]
+	quest.26E206C0706BD820.quest_desc: ["Say goodbye to messy cables. These crystals allow you to beam millions of FE across your base instantly."]
+	quest.26E31BABE77DF947.quest_desc: ["Craft a Skillet and try your hand at frying."]
+	quest.26E31BABE77DF947.title: "A Handy Skillet"
+	quest.274A6FCCC78C4981.quest_desc: ["Transfers up to 32 channels from a Controller face through a single sub-network channel. Link input and outputs using a Memory Card."]
+	quest.27742192512DF2D4.quest_desc: ["Congratulation. You have beaten one of the most powerful bosses in the entire game"]
+	quest.27C7256200079EF2.quest_desc: ["Prepare a Fugu Roll."]
+	quest.27C7256200079EF2.title: "A Delicate Roll"
+	quest.27FFB519FC234E86.quest_desc: [
+		"Harvest a Blaze Tomato from your crop. It is hot, bright, and the base of Avaritia's Delight's signature sauce."
+		"Use a Crop Extractor on a tomato to recover seeds and blaze cubes."
+	]
+	quest.27FFB519FC234E86.title: "Blaze Tomato"
+	quest.283FAF38F4C27FEC.title: "Mekanism Logistical Transporters"
+	quest.2A352483608C5561.title: "Slice and Dice"
+	quest.2AC800B21217A9DA.title: "Extended Cores..."
 	quest.2B8F09E69BBD1368.title: "The Beginning"
+	quest.2BCE5497B7FF4209.quest_desc: [
+		"Fugu is dangerous raw, but Ocean's Delight turns it into a delicate roll. Cut a pufferfish into slices, then combine them with cooked rice."
+		"Handle the pufferfish with care."
+	]
+	quest.2BCE5497B7FF4209.title: "A Delicate Roll"
+	quest.2C111D02347B883D.quest_desc: ["Best upgrades for your armor / weapons / tools."]
+	quest.2C111D02347B883D.title: "Chaotic Modules"
+	quest.2C6FA84043ABDFFD.quest_subtitle: "An even more ultimate magnet"
+	quest.2E631822EE9C8E39.quest_desc: ["Obtain Entro Crystals to unlock &o&lExtendedAE&r&r crafting materials and higher-tier automation components."]
 	quest.2E9E894E50CFFDA3.title: "Crops"
+	quest.2EE2FEBB7EC53C47.quest_desc: ["Directed-energy components that focus and accumulate high-energy laser beams to trigger demanding reactions."]
+	quest.2F07C2E136EDB445.quest_desc: ["Obtain a Guardian Tail and make use of it."]
+	quest.2F07C2E136EDB445.title: "Guardian Harvest"
 	quest.2F464A6A7439A6B9.title: "Any Dust"
+	quest.2FA2CF8A62634F14.quest_desc: [
+		"Kelp Encrusted Cod wraps a cod slice in kelp and egg, then cooks it in the pot."
+		"It is a lighter ocean dish with a satisfying texture."
+	]
+	quest.2FA2CF8A62634F14.title: "Kelp Encrusted Cod"
+	quest.2FBEDEB3071342D7.quest_desc: ["[ \"You've reached the next tier of ME technology. Check the \", { \"text\": \"AE2 Addons\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2FE242A2C8FC569A\" } }, \" chapter to continue... \" ]"]
+	quest.2FBEDEB3071342D7.title: "Quantum Engineering"
+	quest.2FE242A2C8FC569A.quest_desc: ["You've reached a whole new level of ME engineering. AdvancedAE's Reaction Chamber kicks off the endgame, letting you pump in heavy power and fluids to synthesize high-tier materials and quantum alloys for top-end gear and upgrades."]
+	quest.2FE242A2C8FC569A.title: "Next-Level Engineering"
+	quest.2FEF72A221812E8D.quest_desc: ["Prepare a Chicken Salad."]
+	quest.2FEF72A221812E8D.title: "A Fresh Bowl"
+	quest.30CE80A837BA970F.quest_desc: ["Cook a Beef Stew in your kitchen."]
+	quest.30CE80A837BA970F.title: "A Proper Stew"
+	quest.30E69EF1F8FB4B62.title: "Pipez"
+	quest.31C91675AF12D9E4.title: "Any 1x1 Drawer"
+	quest.320309FAA9CB6CB1.title: "Mekanism"
+	quest.33E6E04ECCBF3229.title: "Any Pie"
+	quest.33EDCF65C5D34BC4.quest_desc: [
+		"How Did We Get Here? is the ultimate cocktail. It combines the Furious Cocktail with trophies from across the game and an endest pearl."
+		"Drink it and try to remember how you got this far."
+	]
+	quest.33EDCF65C5D34BC4.title: "How Did We Get Here?"
+	quest.33EF9B9431CDB72E.quest_desc: ["Connecting an Energy Core to the outside world requires precision. These pylons provide the bridge between your storage system and your machines."]
+	quest.3405D1CFCEE90E35.quest_desc: ["Crafting material obtained by processing Singularities; used to craft Quantum Alloy and quantum-tier components."]
+	quest.348BAB57B8F644E5.quest_desc: [
+		"Your first kitchen is complete: a pot, a board, a knife, a stove, a skillet, and storage."
+		"From here you can follow the garden, the pantry, and the dining table branches in any order you like."
+	]
+	quest.348BAB57B8F644E5.quest_subtitle: "A cook is only as good as their tools"
+	quest.348BAB57B8F644E5.title: "The Kitchen Is Open"
+	quest.3561DFA51B4067BA.title: "A better breakfast"
+	quest.36E1C495C2E64842.quest_desc: [
+		"Combine Neutronium Wheat with diamond lattice to make Neutronium Wheat Dough."
+		"The recipe yields a generous twelve dough, enough for several loaves."
+	]
+	quest.36E1C495C2E64842.title: "Neutronium Dough"
+	quest.3700934F81A34F1C.quest_desc: [
+		"Blaze Tomato Sauce is made in the Extreme Cooking Pot with four blaze tomatoes and four blaze cubes."
+		"It is used in the Infinity Taco, Infinity Hamburger, and Infinity Salad."
+	]
+	quest.3700934F81A34F1C.title: "Blaze Tomato Sauce"
+	quest.3731724352D90B4E.quest_desc: ["A massive upgrade to your personal power storage. This capacitor holds vastly more FE than the Wyvern variant, ensuring your energy-hungry Draconic-tier shields and tools do not run dry during extended combat or mining sessions."]
+	quest.375CCBEB052C7BE5.quest_desc: ["Turn your Bread Slices into Toast."]
+	quest.375CCBEB052C7BE5.title: "A Toast to You"
+	quest.375D122E14CD3F20.quest_desc: ["Enables wireless terminal access to your network. Extend its range using Wireless Boosters or Infinity Cards."]
+	quest.37680C66A62F45FD.quest_desc: [
+		"Guardian soup, fugu roll, cabbage wrapped elder guardian, and squid rings: the ocean has given up its best recipes."
+		"You have mastered Ocean's Delight."
+	]
+	quest.37680C66A62F45FD.quest_subtitle: "From the deep, with love"
+	quest.37680C66A62F45FD.title: "Lord of the Deep"
+	quest.38268ED94D7942AE.quest_desc: ["Break the Mysterious Cube hidden at the center of a meteorite to obtain all four essential Inscriber Presses."]
+	quest.38268ED94D7942AE.title: "Meteor's Core"
+	quest.3846DA0622FC1857.quest_desc: ["View all stored items in one place with instant search and an integrated crafting grid that pulls ingredients directly from the network."]
+	quest.3893C1A741BD4231.quest_desc: [
+		"The Stove is a controllable heat source for your Cooking Pot. It burns fuel and can also cook up to six food items at once on its surface."
+		"Place the Cooking Pot directly above the Stove. A campfire or a lit stove below a pot counts as heat."
+	]
+	quest.3893C1A741BD4231.title: "Steady Heat"
+	quest.39A05A72917882BF.title: "Any Storage Cell"
+	quest.3AD4F967E082C0C2.quest_desc: ["Harvest Certus Quartz crystals from budding blocks inside meteorites. Mine only fully grown clusters."]
+	quest.3AD4F967E082C0C2.title: "The Digital Age Begins"
+	quest.3AE7FE6B1A238DF8.quest_desc: ["The energy requirements are climbing rapidly. These injectors allow your Fusion Crafting setup to handle the next generation of Draconic creations."]
 	quest.3B324782F5519DB4.title: "Gold Chest"
+	quest.3B4F9641FCA144EB.quest_desc: [
+		"Kill a pig or hoglin with a knife to obtain a ham. Smoke it to create a smoked ham, the centerpiece of a glazed feast."
+		"Smoked ham can be sliced for sandwiches or glazed with honey and sweet berries."
+	]
+	quest.3B4F9641FCA144EB.title: "A Ham Worth Smoking"
 	quest.3BA8D201ADD04904.title: "Diamond Chest"
+	quest.3C727762875E4D6E.quest_desc: [
+		"Add a cooked egg to a simple hamburger for a richer, more filling meal."
+		"It is a quick lunch that travels well."
+	]
+	quest.3C727762875E4D6E.title: "Burger with Egg"
+	quest.3D81C217EF6E3C11.title: "Any 1x2 Drawer"
+	quest.3DF0FF5A2CE8945F.quest_desc: ["An even further upgraded chestplate, with an enormous module grid to work with."]
+	quest.3E185DB96729CE41.quest_desc: ["A specialized containment vessel designed to hold fuel for initiating reactions inside a Naquadah Reactor."]
+	quest.3EBB86ACD8C44C7F.quest_desc: [
+		"Vegetable Soup is a gentle introduction to the Cooking Pot. It combines vegetables and a bowl into a filling meal."
+		"Place the pot over heat, add the ingredients, and wait for the soup to finish."
+	]
+	quest.3EBB86ACD8C44C7F.title: "A Simple Vegetable Soup"
+	quest.3F01CCA64AAE55BB.quest_desc: ["The Wireless Setup Tool binds and configures wireless connectors and hubs across your base with a simple click."]
+	quest.3F543D01D661AAD4.title: "Infinite OP..."
 	quest.3FC766CA5E0FCE67.title: "Exploring the Nether"
+	quest.3FF5C10CCB5A3AB1.quest_desc: ["Cook the stuffed cod until golden."]
+	quest.3FF5C10CCB5A3AB1.title: "Heat from the Sea"
+	quest.40414525C57B45C5.quest_desc: [
+		"Cut a guardian on the cutting board with a knife to separate the tail from the rest."
+		"The tail can be cooked and served on its own."
+	]
+	quest.40414525C57B45C5.title: "Guardian Tail"
+	quest.41ECED0AE167F1A7.quest_desc: ["Distributes power and provides 32 Channels per face. You can expand it into a multiblock up to 7x7x7 (each block can touch at most 3 other controllers)."]
+	quest.431244020F680014.quest_desc: ["Make a Loaded Hamburger with all the toppings."]
+	quest.431244020F680014.title: "The Loaded Classic"
+	quest.436FA4A8A758493E.quest_desc: [
+		"Your pantry now holds prepared vegetables, dough, pasta, meat, poultry, seafood, and ham."
+		"With the larder full, the soup pot and the main courses are ready for you."
+	]
+	quest.436FA4A8A758493E.quest_subtitle: "Preparation is half the meal"
+	quest.436FA4A8A758493E.title: "A Well-Stocked Larder"
+	quest.437CFEF87B16990E.title: "Any Crafting Storage"
+	quest.43D69F6A3C975698.quest_desc: ["Turn the ocean’s bounty into something edible."]
+	quest.43D69F6A3C975698.title: "From the Deep"
+	quest.440DCCF63EFD54CD.quest_desc: ["An advanced radioactive processing line combining condensation, thermal evaporation, and neutron activation to isolate Polonium-208 from polonium-bearing solutions."]
+	quest.440DCCF63EFD54CD.title: "Polonium-208 Chain"
+	quest.440FBD07637AD6DD.quest_desc: ["Prepare a Stuffed Cod."]
+	quest.440FBD07637AD6DD.title: "A Catch Worth Keeping"
+	quest.46772E0EE13E43E8.quest_desc: [
+		"Neutronium Wheat Seeds are crafted from wheat seeds, neutron piles, neutron nuggets, and neutron ingots."
+		"Plant them and wait for a crop that weighs more than it should."
+	]
+	quest.46772E0EE13E43E8.title: "Neutronium Wheat"
+	quest.469275E0E61E4780.quest_desc: [
+		"Endest Pie swaps the egg in Star Pie for an Endest Egg. The result is darker, stranger, and even more expensive."
+		"Bake it in the Extreme Cooking Pot."
+	]
+	quest.469275E0E61E4780.title: "Endest Pie"
+	quest.4704185D3D3FED5C.title: "The Beginning"
+	quest.470FFEFB9416CB52.title: "A Slice of Bread"
+	quest.4720028D12723450.quest_desc: ["A specialized containment vessel designed to hold fuel for initiating reactions inside a Naquadah Reactor."]
+	quest.49101ECF86224911.quest_desc: [
+		"A knife is the most important tool in a Farmer's Delight kitchen. The flint knife is cheap and can handle every basic cutting board recipe."
+		"Hold the knife and right-click the cutting board, or place ingredients on the board and strike it with the knife."
+	]
+	quest.49101ECF86224911.title: "A Humble First Blade"
+	quest.49359AC1456F9444.quest_desc: ["Say goodbye to messy cables. These crystals allow you to beam millions of FE across your base instantly."]
 	quest.49AF666DDFF259BB.title: "6x Infinity Block"
+	quest.4A5D53759CB52ABE.quest_desc: ["A concentrated uranium fuel fluid tied to high-output fuel preparation and advanced nuclear/reactor chains."]
 	quest.4AE4C58519574F1F.title: "Shiny Treasure"
-	quest.4D04ACB4C7EC2E97.title: "24x Creative Essence"
+	quest.4BBDF91C07486A31.quest_desc: ["Set up a Stove for more efficient cooking."]
+	quest.4BBDF91C07486A31.title: "Cooking on the Stove"
+	quest.4BC7D64D5E73E756.quest_desc: ["Carries up to 32 channels and visually displays active channel usage."]
+	quest.4BEE558960A88FD5.title: "Inscriber Press"
+	quest.4C3114DECA75D039.quest_desc: ["Prepare a hearty Vegetable Soup."]
+	quest.4C3114DECA75D039.title: "A Bowl of Comfort"
+	quest.4C91B545B4A0780E.quest_desc: ["Pattern provider that holds significantly more encoded patterns and can be configured to send items from any face of the adjacent machine."]
+	quest.4D3937842346EC1D.quest_desc: ["Soups and stews are among the most reliable meals in your kitchen. Prepare a bowl of chicken soup and get comfortable with cooking pot recipes."]
+	quest.4D3937842346EC1D.title: "A Hearty Bowl"
+	quest.4DA32AA2FBF24B9D.quest_desc: [
+		"A Roll of Elder Guardian combines raw slices of elder guardian with cooked rice."
+		"It is a luxurious ocean roll and a good use for the slices from your slab."
+	]
+	quest.4DA32AA2FBF24B9D.title: "Roll of Elder Guardian"
+	quest.4E259D60198F453B.quest_desc: [
+		"Cook an Endest Egg. A normal furnace takes a very long time; the Extreme Skillet is faster."
+		"The fried egg is used in the Endest Egg Sandwich."
+	]
+	quest.4E259D60198F453B.title: "Endest Fried Egg"
+	quest.4EA04B67CF7776B5.quest_desc: ["Storing a few million units of energy is no longer impressive. Construct an Energy Core and begin building a power reserve worthy of Draconic technology."]
+	quest.4F3633B7DEA4AA15.quest_desc: ["The &4De&r&cvou&r&6rer&r &eof&r &aCo&r&bsmic&r &dSilence&r provides virtually unlimited storage capacity for all item types, allowing your ME Network to store massive quantities of resources without worrying about storage limits or constantly expanding your storage infrastructure. A truly limitless storage solution for your most demanding automation systems."]
+	quest.4FBA7B5090401127.quest_desc: ["The &lQuantum Armor&r is &l&oAdvancedAE&r&r's modular endgame exosuit, replacing traditional durability with a massive internal FE energy buffer that absorbs incoming damage as long as the suit stays charged. Unlike standard armor sets, each piece acts as a customizable platform for Quantum Upgrade Cards, allowing you to run creative-style flight, lava immunity, auto-feeding, inventory auto-stocking, reach extension, and combat buffs simultaneously without occupying curio or inventory slots."]
+	quest.4FBA7B5090401127.title: "Quantum Armor"
+	quest.5012E356410BDF1B.quest_desc: ["The machine progression system using Tier Installers, allowing you to scale up slots, capacity, and performance on existing machines rather than building duplicates."]
+	quest.5012E356410BDF1B.title: "Machine Tier Upgrades"
+	quest.5037F9D18E3C4E06.quest_desc: [
+		"Cabinets are decorative storage blocks that keep a kitchen organized. Any wood variant works."
+		"Craft an oak cabinet and place it near your workstations so ingredients are always within reach."
+	]
+	quest.5037F9D18E3C4E06.title: "A Place for Everything"
+	quest.5062D2BF9443CEC5.title: "Any 2x2 Drawer"
 	quest.508CCC27EB2F4B02.title: "Stone Age"
 	quest.50F9AA2FE1434FBF.title: "Netherite Chest"
+	quest.5118896E151343FD.quest_desc: [
+		"Infinity Fries, Infinity Salad, the Infinity Taco, the Infinity Large Hamburger, the Infinity Catalyst Cookie, the Infinity Apple, How Did We Get Here?, and Infinity Milk."
+		"You have cooked beyond the limits of the kitchen. There is nothing left but to eat."
+	]
+	quest.5118896E151343FD.quest_subtitle: "There is no recipe beyond this"
+	quest.5118896E151343FD.title: "The Infinite Feast"
+	quest.517638D4FB2A0657.quest_subtitle: "The ultimate magnet"
+	quest.51A1471DF4C340E6.quest_desc: [
+		"Blaze Tomato Seeds are crafted in the Extreme Crafting Table from tomato seeds, soul sand, fire charges, and blaze cubes."
+		"Plant them on farmland and keep the area safe; the crop is literally on fire."
+	]
+	quest.51A1471DF4C340E6.title: "Sowing Blaze Tomatoes"
+	quest.51E68DE575494595.quest_desc: [
+		"Crystal Cabbage Seeds combine cabbage seeds with diamond lattice and crystal matrix ingots in the Extreme Crafting Table."
+		"They grow into a cabbage that sparkles like a gem."
+	]
+	quest.51E68DE575494595.title: "Crystal Cabbage Seeds"
+	quest.521DE87EE52D4ADC.quest_desc: ["Automates crystal-based recipes efficiently with dedicated &l&oExtendedAE&r&r processing slots."]
+	quest.5280B8CD8B498BF1.title: "Infinite FE..."
+	quest.5291F3F69D71F500.quest_desc: ["Quite possibly one of the most game-warping items in the history of modded minecraft, for the simple fact that it allows you to set an unlimited number of homes or warps. Charge it with ender pearls (up to 1024 at a time), and teleport freely between any number of set coordinates, even across dimensions. "]
+	quest.5291F3F69D71F500.quest_subtitle: "Literally game changing"
+	quest.52EE266A6F008A9A.title: "24x Creative Essence"
+	quest.5322A84A2213A730.quest_desc: [""]
+	quest.5322A84A2213A730.title: "The Kitchen is Open"
+	quest.535D6309B9CB4C6C.quest_desc: [
+		"Rice grows in shallow water. Find wild rice near rivers and swamps, then plant rice panicles in a flooded field."
+		"Harvest rice for bowls, rolls, fried rice, and the rice-based meals in More Delight."
+	]
+	quest.535D6309B9CB4C6C.title: "Rice Paddies"
+	quest.5386B1D0E07339A0.title: "Any Storage Component"
+	quest.53CD5CCAA0A07A0E.quest_desc: ["Dislocators are simple. Right click to bind it to your current location, and then reactivate it to return to that location at any time. Useful to get home in a pinch."]
+	quest.53CD5CCAA0A07A0E.quest_subtitle: "Better than an ender pearl"
+	quest.542A4800E4E6A937.quest_desc: ["Fusion requires more than a core. These injectors provide the ingredients and energy needed to perform the first level of advanced crafting. "]
+	quest.54B4F70E13631EF8.quest_desc: ["You have reached the outer limits of Avaritia’s culinary experiments."]
+	quest.54B4F70E13631EF8.title: "The Ultimate Feast"
+	quest.55384FA26D47B67E.title: "Seafood Preparation"
+	quest.555C7F567DD5A595.quest_desc: ["Access your ME network from the Nether, The End, or any other dimension."]
+	quest.557ABADA3FFE13DF.quest_desc: ["The Wireless Connector links distant machines or sub-networks wirelessly, transmitting full ME channels without long cable runs."]
+	quest.55A4AAB9F09C1A10.title: "The Final Banquet"
+	quest.55F66076BD2DD956.quest_desc: ["You have reached the final tier of Fusion Crafting. At this level, the amount of energy involved is almost absurd."]
+	quest.562790AC54FCC85A.quest_desc: ["Once you have beaten the ender dragon, you can go on your journey to find the Chaos Guardian. It can be found every 10000th block."]
+	quest.562790AC54FCC85A.title: "Visit The End"
+	quest.568B44A96E6741A8.quest_desc: [
+		"Cut wheat dough on a cutting board with a knife to roll fresh pasta."
+		"Fresh pasta is used in pasta dishes, noodle soup, and several More Delight recipes."
+	]
+	quest.568B44A96E6741A8.title: "Pasta, Rolled by Hand"
+	quest.56D3434FDFF16085.quest_desc: ["The Labeled Wireless Transceiver adds custom named channels so large wireless networks stay easy to organize and debug."]
+	quest.572DC806D324FFF2.quest_subtitle: "The sharpest of toothpicks"
+	quest.57604A87F62C32DF.title: "Infinite Chemicals..."
+	quest.57865908073F4328.quest_desc: [
+		"Beef Stew is thick, warm, and filling. It is the first recipe that brings together the garden, the butcher, and the pot."
+		"Serve it in a bowl and keep the leftovers for a cold day."
+	]
+	quest.57865908073F4328.title: "A Hearty Beef Stew"
+	quest.57FD9BE1C95F050D.quest_desc: ["Prepare a Furious Cocktail."]
+	quest.57FD9BE1C95F050D.title: "A Drink Beyond Reality"
+	quest.5810649590CAA0C5.title: "Mekanism Pressurized Tubes"
+	quest.587A19FC348387C5.quest_desc: ["A multi-input reactor chamber that combines solids, liquids, and gases under pressure to synthesize specialized materials and byproducts."]
+	quest.58B74405000342A1.quest_desc: [
+		"Harvest Neutronium Wheat. The Crop Extractor can turn it back into seeds and neutron nuggets."
+		"Neutronium wheat is the base of the endgame bread and desserts."
+	]
+	quest.58B74405000342A1.title: "Harvesting Neutronium"
+	quest.59F14781B63A4441.quest_desc: [
+		"Stuffed pumpkin, honey glazed ham, shepherd's pie, and a roast chicken feast: the table is ready."
+		"Invite your friends; this is what the kitchen was built for."
+	]
+	quest.59F14781B63A4441.quest_subtitle: "Food tastes better when shared"
+	quest.59F14781B63A4441.title: "A Feast Worth Sharing"
+	quest.5ABF7A03085BBE73.title: "Cosmic Cuisine"
+	quest.5AE5CE2F2F67968E.quest_desc: [
+		"Every good meal starts with a place to cook it. The Cooking Pot is the centerpiece of Farmer's Delight: place it over a heat source and it can simmer soups, stews, pasta, and feasts."
+		"Craft one with a wooden shovel, bricks, iron ingots, and a water bucket. Keep a heat source beneath it whenever you want to cook."
+		"This chapter follows four addons: Farmer's Delight, More Delight, Ocean's Delight, and Avaritia's Delight. The branches can be explored in any order, but the endgame kitchen waits at the far right."
+	]
+	quest.5AE5CE2F2F67968E.quest_subtitle: "Every feast begins here"
+	quest.5AE5CE2F2F67968E.title: "The Heart of the Kitchen"
+	quest.5B1393A4C5B646AE.quest_desc: ["The absolute pinnacle of Draconic crafting components. Infused with the highly unstable power of Chaos Shards harvested from the Chaos Guardian, this core is strictly required to build end-game Chaotic machinery and equipment."]
+	quest.5B770951DC4FD288.quest_desc: ["The Wireless Hub acts as a multi-connection anchor, routing several wireless network links into a single central point."]
+	quest.5B7D977DCB9F4F01.quest_desc: [
+		"Cut raw chicken into pieces and cook them for sandwiches, soups, and rice dishes."
+		"Chicken cuts cook quickly on a skillet or stove and are a staple of the More Delight menu."
+	]
+	quest.5B7D977DCB9F4F01.title: "Poultry Prep"
 	quest.5BFE1E9B2145C7C5.title: "Hunting the Nether Creatures"
+	quest.5C07C662E4E44677.quest_desc: [
+		"Cabbage Wrapped Elder Guardian is the signature dish of Ocean's Delight. Wrap cooked elder guardian in cabbage with onion and tomato."
+		"It is a fitting trophy for a master of the deep."
+	]
+	quest.5C07C662E4E44677.title: "Cabbage Wrapped Elder Guardian"
+	quest.5CDD678C81E04A5C.quest_desc: [
+		"Honey Cookies are a simple treat made from honey and wheat."
+		"They are quick to make and keep well on a journey."
+	]
+	quest.5CDD678C81E04A5C.title: "Honey Cookies"
 	quest.5D526959D5413836.title: "Exploring the Nether Structures"
+	quest.5EB66057BA714ACF.quest_desc: [
+		"Cut a Crystal Cabbage with a knife to obtain Crystal Cabbage Leaves."
+		"These leaves are a key ingredient in Infinity Salad, the Infinity Taco, and the Infinity Hamburger."
+	]
+	quest.5EB66057BA714ACF.title: "Crystal Greens"
 	quest.5EBA4D2ED2D57D4D.title: "Am i stronger now?"
+	quest.5ECD77828416708E.quest_desc: ["A concentrated uranium fuel fluid tied to high-output fuel preparation and advanced nuclear/reactor chains."]
 	quest.5F158CD952C76281.title: "Fisch Wiki!"
 	quest.5F3B60BE7EEAC3E0.title: "32x NULL Singularity"
+	quest.5F5B8CE22F87E784.quest_desc: ["Finish this culinary introduction with a Roast Chicken."]
+	quest.5F5B8CE22F87E784.title: "The Sunday Roast"
+	quest.609D080C33BE0F54.quest_desc: ["Support systems and equipment focused on logistics, automated mining, wireless transfer, charging, and mobility across locations and dimensions."]
+	quest.609D080C33BE0F54.title: "Tools and Utilities"
+	quest.60B789BBEE2BFA4F.title: "most useless shit existent"
+	quest.6108516C1DCC0791.quest_desc: ["The foundation of your journey to godhood. Smelted from Draconium Dust, this metal is highly conductive and capable of holding massive amounts of energy. You will need thousands of these, so start mining."]
+	quest.610AB98A13854E7D.quest_desc: [
+		"Ratatouille is a vegetable dish built on tomatoes, onions, and beetroot."
+		"It is proof that a good kitchen does not always need meat."
+	]
+	quest.610AB98A13854E7D.title: "Ratatouille"
+	quest.6122482F67B6FD72.quest_desc: ["A tall multiblock structure that uses heat to evaporate liquids and concentrate valuable solutions like brine and lithium."]
+	quest.6122482F67B6FD72.title: "Thermal Evaporation Plant"
+	quest.615173BB2FB6D67F.title: "Creamy Pasta"
+	quest.6239359A3F52851C.quest_desc: [
+		"Every 10.000 blocks in the same direction"
+		"X: 10.000     Z: 0"
+		"X: -10.000   Z: 0"
+		"X: 0           Z: 10.000"
+		"X: 0           Z: -10.000"
+		"X: 10.000     Z: 10.000"
+		"X: -10.000   Z: -10.000"
+		"X: 20.000     Z: 0"
+		"X: -20.000   Z: 0"
+		"X: 0           Z: 20.000"
+		"X: 0           Z: -20.000"
+		"X: 20.000     Z: 20.000"
+		"X: -20.000   Z: -20.000"
+		"..."
+	]
+	quest.6341563E5B8BD853.quest_desc: ["Grants infinite wireless terminal range within the same dimension."]
+	quest.63518173A1E04980.quest_desc: [
+		"The Infinity Knife is the ultimate kitchen tool. It is made from infinity ingots, infinity catalysts, neutron ingots, and crystal matrix."
+		"With it, even the Endless Cake can be sliced."
+	]
+	quest.63518173A1E04980.title: "Infinity Knife"
+	quest.63610BE6DDE69302.quest_desc: [
+		"The ultimate end-game equipment."
+		"Forged with Chaos Shards, this gear makes you effectively immortal and deals catastrophic damage."
+		"Managing its monstrous energy consumption is your only real challenge."
+	]
+	quest.64B149F9CABC932D.title: "Stacking Flavors"
+	quest.6535B870E9488FBB.quest_desc: [""]
+	quest.658973056B7F47AD.quest_desc: [
+		"Pasta with Meatballs combines fresh pasta, minced beef, and tomato sauce into a classic dinner."
+		"Make the sauce first; the rest comes together quickly."
+	]
+	quest.658973056B7F47AD.title: "Pasta with Meatballs"
+	quest.662DAD89A3BB442F.quest_desc: [
+		"Sear Cosmic Beef in the Extreme Skillet until it is cooked through."
+		"The result is used in the Infinity Taco and the Infinity Large Hamburger."
+	]
+	quest.662DAD89A3BB442F.title: "Cosmic Beef, Cooked"
 	quest.665C2AC32F774CE5.title: "The Kitchen"
+	quest.66D40619BDB8DC60.quest_desc: ["A straightforward thermal energy source that converts heat from surrounding blocks or combustible fuels into power, making it a reliable early-game foundation."]
+	quest.66D40619BDB8DC60.title: "Heat Generator"
 	quest.67C79A645B225AE7.title: "6x Neutronium Block"
+	quest.684555CD5B904583.quest_desc: [
+		"Cut a Star Pie with a knife to obtain four slices."
+		"Each slice is a portable piece of the cosmos."
+	]
+	quest.684555CD5B904583.title: "A Slice of the Stars"
 	quest.689E5F7B4DDE420B.title: "Anti-Fire"
+	quest.68FD5657D1229283.quest_desc: ["Complete your Ocean’s Delight menu with Guardian Soup."]
+	quest.68FD5657D1229283.title: "Soup of the Depths"
+	quest.697038202F27607A.quest_desc: ["Ocean's Delight brings the sea into your kitchen. Gather ocean ingredients and learn to prepare food from creatures found beneath the waves."]
+	quest.697038202F27607A.title: "A Journey Beneath the Waves"
+	quest.69713C7A70C064D5.quest_desc: ["A high-potential generator that burns processed gases rather than solids or liquids, scaling well with chemical and industrial gas chains."]
+	quest.6980276EE4CABF4A.quest_desc: ["A massive multiblock reactor from Mekanism Extras built around a controller, casings, ports, logic adapters, and a lead-coated laser focus matrix for high-scale power generation."]
+	quest.6980276EE4CABF4A.title: "Naquadah Reactor"
+	quest.6A16623B2C353D98.title: "Cooked Rice"
+	quest.6A5A891B28B2CAD7.quest_desc: ["An upgraded version of the Wyvern chestplate with a much larger module grid to work with, allowing you to slot many more upgrades. "]
+	quest.6A7C081ACD964464.quest_desc: [
+		"A Tentacle on a Stick is campfire food at its finest. Skewer a tentacle and cook it."
+		"Bake it in a furnace, smoker, or campfire."
+	]
+	quest.6A7C081ACD964464.title: "Tentacle on a Stick"
+	quest.6B4499AC19CE4E2A.quest_desc: ["Some of the ocean's most unusual ingredients come from its guardians. Prepare a bowl of guardian soup and turn a dangerous encounter into a memorable meal."]
+	quest.6B4499AC19CE4E2A.title: "A Guardian's Supper"
+	quest.6B720A6129B75128.title: "come on you dont have infinite items to pipe.."
+	quest.6B9C190A49005A90.title: "Real Infinite OP"
+	quest.6C0148E6B1154D1A.quest_desc: [
+		"You have mastered the Cooking Pot: vegetable soup, beef stew, chicken soup, baked cod stew, and noodle soup."
+		"Keep the pot hot. The main courses are waiting."
+	]
+	quest.6C0148E6B1154D1A.quest_subtitle: "Something warm for every season"
+	quest.6C0148E6B1154D1A.title: "The Soup Pot"
+	quest.6C8B5A69A0694B63.quest_desc: [
+		"A Chocolate Popsicle is a cold dessert made from cocoa, ice, and a stick."
+		"It is a fun break from the hot kitchen."
+	]
+	quest.6C8B5A69A0694B63.title: "A Cold Treat"
+	quest.6CF69F8B3E5BDCB5.quest_desc: ["Finish the menu with a Chocolate Popsicle."]
+	quest.6CF69F8B3E5BDCB5.title: "A Frozen Treat"
+	quest.6D999C14419CC11F.quest_desc: ["Follow the spinning needle to locate the nearest fallen meteorite and excavate its Sky Stone shell."]
+	quest.6D999C14419CC11F.title: "Meteor Hunter"
 	quest.6DCCE7DF3D0C623F.title: "Yummies!"
+	quest.6E03B0C1A5FC4478.quest_desc: [
+		"Cooked Rice with Beef is a simple, satisfying bowl from More Delight."
+		"Milk, rice, and beef are all it takes."
+	]
+	quest.6E03B0C1A5FC4478.title: "Rice with Beef"
+	quest.6E9B60CCAE55E387.quest_desc: [""]
+	quest.6EB0B4666703605B.quest_desc: ["A multi-block structure capable of storing unimaginable amounts of power. You will need to construct the core and surround it with stabilizers. Upgrade its tier to increase its capacity into the trillions."]
+	quest.6EBE1AFDA6C94A6C.quest_desc: [
+		"Chicken Salad mixes cooked chicken, cabbage, tomato, and onion in a bowl."
+		"It is fresh, filling, and a good use for leftover chicken."
+	]
+	quest.6EBE1AFDA6C94A6C.title: "Chicken Salad"
+	quest.6ED823C91821436F.quest_desc: [
+		"Sweet Berry Cheesecake is rich, creamy, and covered in berries."
+		"It is one of the most impressive desserts in the base mod."
+	]
+	quest.6ED823C91821436F.title: "Sweet Berry Cheesecake"
+	quest.6F3A495685E2A643.quest_desc: ["The convergence point of the Naquadah Reactor multiblock, fuel preparation, the Hohlraum, and the laser system required to bring high-output reactor operation online."]
+	quest.6F3A495685E2A643.title: "Naquadah Reactor Ignition"
+	quest.6F92549ABB414AF1.quest_desc: [
+		"The Cutting Board turns raw ingredients into usable pieces. Place it down and use a knife on it to cut, slice, and shred."
+		"Many recipes in this chapter expect prepared ingredients such as cabbage leaves, tomato sauce, dough, or cuts of meat."
+	]
+	quest.6F92549ABB414AF1.title: "A Place to Prepare"
+	quest.6F92DE116607D4A6.title: "Pipes"
+	quest.6F9F04C5294E93B8.title: "Draconic Modules"
 	quest.6FC82DAF038CC833.title: "Am i a witch?"
+	quest.6FFBBA2641C39547.quest_desc: ["A pattern provider that can be configured to send items from any face of the adjacent machine."]
+	quest.702EDDBC522A4C0A.quest_desc: [
+		"The Neutronium Knife is impossibly dense and sharp. It is built from neutron ingots, neutron, star fuel, and an endest pearl."
+		"It can handle anything the kitchen throws at it."
+	]
+	quest.702EDDBC522A4C0A.title: "Neutronium Knife"
+	quest.7052A39F7BAC4907.quest_desc: [
+		"Pumpkin Soup is a seasonal favorite. Roast a pumpkin slice and simmer it with milk and vegetables."
+		"It also supplies the pumpkin needed for pumpkin pie later."
+	]
+	quest.7052A39F7BAC4907.title: "Pumpkin Soup"
+	quest.7109D3E5095AC5C7.quest_desc: ["A clean, passive energy generator that harvests sunlight during the day with zero fuel upkeep."]
 	quest.710C58FA7BD1923C.title: "Cook 5 meals"
+	quest.717D0A5E58BA03BA.quest_desc: ["You have explored the basics of Farmer’s Delight."]
+	quest.717D0A5E58BA03BA.title: "The Full Menu"
+	quest.723603ED646C74DF.quest_desc: ["ME Interface with expanded configuration slots and larger internal storage/stack capacity."]
+	quest.72927B42E4669981.quest_desc: [
+		"The dislocator can do some funny stuff when slotted into a receptacle. Create a portal of virtually any size and shape with draconium infused obsidian, and place a portal receptacle in the shape, and suddenly, you have a portal that links directly to the bound coordinates of your dislocator."
+		""
+		"This can be used in a variety of ways, but one of the most common is for mob farms. Teleporting mobs to a specific location away from the spawner allows the spawner to continue to produce mobs without hitting its entity limit."
+	]
+	quest.72927B42E4669981.quest_subtitle: "Now we're portin' with thinkles"
+	quest.72927B42E4669981.title: "Dislocator Portals"
+	quest.737BA927DF13C1A6.quest_desc: [""]
+	quest.739593C975C2A6C9.quest_desc: [
+		"The armor of gods."
+		"Draconic gear provides an energy-based shield that grants near-invulnerability, provided your power reserves hold out."
+		"The tools offer immense area-of-effect mining capabilities."
+	]
+	quest.73B919F03CC9199A.title: "Mekanism Cables"
+	quest.747EE5EA1D59D62C.quest_desc: ["The &lAssembler Matrix&r is a multi-block structure designed to centralize automated crafting. Instead of relying on scattered molecular assemblers and pattern providers, it combines pattern storage, parallel crafting, and speed upgrades into one cohesive unit—handling up to 320 crafting jobs simultaneously before you ever need to step up to the &l&#DE02FFUltimate Super Assembler Matrix&r&r."]
+	quest.747EE5EA1D59D62C.quest_subtitle: "The Assembler Matrix"
+	quest.747EE5EA1D59D62C.title: "The INSTANT (almost) Auto Crafting Table"
+	quest.7482B7A814EB406C.quest_desc: [
+		"Toast takes well to sweet toppings. Try honey and sweet berries, or experiment with glow berries and chocolate."
+		"Two different sweet toasts are required here."
+	]
+	quest.7482B7A814EB406C.title: "Sweet Toasts"
+	quest.74FFE873A3CAB46B.title: "The Impossible Ingredients"
+	quest.750A2EDB3A654F98.quest_desc: [
+		"Farmer's Delight crops grow in the wild. Look for wild cabbages in forests and plains, or trade with wandering traders for seeds."
+		"Harvest a cabbage to begin. Cabbage leaves are used in sandwiches, rolls, and several ocean dishes."
+	]
+	quest.750A2EDB3A654F98.title: "Cabbages in the Wild"
 	quest.758334C25C980F18.title: "Culinary Basics"
+	quest.768434C94B7BFABE.quest_desc: ["Cut Bread into slices using a Cutting Board."]
+	quest.768434C94B7BFABE.title: "Slice It Up"
+	quest.76C953C8971544FE.quest_desc: [
+		"Shepherd's Pie layers mashed potato over seasoned mutton and vegetables."
+		"It is a full meal in one dish and a fitting addition to a feast."
+	]
+	quest.76C953C8971544FE.title: "Shepherd's Pie"
+	quest.76F33C7F092EB1EA.quest_desc: ["Infinite storage space for the partitioned item type."]
+	quest.772085BF0C0AB941.title: "A Sweet Treat"
+	quest.77699B0EF45FDABA.quest_desc: ["Start gathering the crops that make Farmer's Delight special. Cabbage, tomatoes, onions, and rice open the door to a much wider menu."]
+	quest.77699B0EF45FDABA.title: "A Taste of the Countryside"
+	quest.77CDCC4872475ACF.quest_desc: [
+		"Wyvern gear is a massive leap over standard Diamond or Netherite."
+		"It is powered by Forge Energy (FE) and boasts modular upgradeability."
+		"As long as it has power, it will vastly outperform vanilla equipment."
+	]
+	quest.77F124816CF6A06C.quest_desc: ["This is no ordinary meal. Craft the Infinity Taco, a signature example of Avaritia's Delight's over-the-top approach to food. Its recipe brings together ingredients from across the culinary journey."]
+	quest.77F124816CF6A06C.title: "The Infinity Taco"
+	quest.7980F1699C36C6AF.quest_desc: [
+		"With the Chaos Shards, you can make end game items from this mod, and later on, it will be required for the ME Creative Cell as well."
+		"Break the crystal in the middle with a VANILLA pickaxe. Dont use paxels. Dont use any modded tools. "
+	]
+	quest.79E77DF5995A6A7E.title: "Infinite Fluids..."
 	quest.7A2BF8387908BEB9.quest_desc: ["Welcome to the Nether, a hostile dimension filled with dangerous creatures, ancient structures, and valuable resources. Beneath its burning skies lie treasures waiting to be discovered, from precious ores to the remnants of an ancient civilization. Prepare your equipment, watch your step, and venture into the depths of this unforgiving world. Your journey through the Nether begins here."]
 	quest.7A2BF8387908BEB9.title: "The Nether"
+	quest.7A6D36AE3F2A41B2.quest_desc: [
+		"The Skillet is a portable cooking surface. Place it down, right-click it with an ingredient, and wait for it to fry."
+		"It works over a heat source and is perfect for eggs, bacon, and quick searing."
+	]
+	quest.7A6D36AE3F2A41B2.title: "The Skillet"
+	quest.7A822E0A7F810F44.quest_desc: ["A massive multiblock reactor from Mekanism Extras built around a controller, casings, ports, logic adapters, and a lead-coated laser focus matrix for high-scale power generation."]
+	quest.7A822E0A7F810F44.title: "Naquadah Reactor"
+	quest.7AB6AE70017AAE07.quest_desc: ["Dense matter item created in a Matter Condenser; serves as a crafting ingredient for Quantum Entangled Singularities, Shattered Singularities, and high-tier recipes."]
+	quest.7AB6AE70017AAE07.title: "Matter Collapse"
+	quest.7AE56F7D13ABB645.quest_desc: ["Prepare Neutronium Wheat Dough."]
+	quest.7AE56F7D13ABB645.title: "Neutronium Preparation"
+	quest.7AEAC28F28D193B4.quest_desc: [
+		"The Potentiometer is similar to a redstone torch, although it doesn't output a signal by default."
+		""
+		"If you right click it, it will emit a signal strength of 1. Continue to increase the signal strength, all the way up to 15. Sneak while right clicking to reduce the signal strength. "
+	]
+	quest.7AEAF2E101B5D652.quest_desc: [""]
+	quest.7AF2E700A6272F72.title: "Ocean Cuisine"
 	quest.7BA5E3652A586E96.title: "Defeat the Nether Beast"
-	reward.3E15D151988E5B37.title: "4x Creative Essence"
+	quest.7BCC894DA5269252.quest_desc: ["The basic injectors can no longer supply enough power for what you are attempting. Upgrade your setup and unlock more demanding fusion recipes."]
+	quest.7BDB252CBED26CD5.quest_desc: ["An advanced radioactive processing line combining condensation, thermal evaporation, and neutron activation to isolate Polonium-208 from polonium-bearing solutions."]
+	quest.7BDB252CBED26CD5.title: "Polonium-208 Chain"
+	quest.7C1B6902049C789F.quest_desc: ["A sturdy &o&lExtendedAE&r&r machine frame that serves as the structural base for specialized crystal and circuit processing machines."]
+	quest.7D0C3EB9E3BC9839.quest_desc: ["Cuts and shapes printed circuits and processor prints with high efficiency for &o&lExtendedAE&r&r, &o&lAdvancedAE&r&r, and &o&lMEGA Cells&r&r."]
+	quest.7E6D910DE0279ECB.title: "The Garden's Beauty"
+	quest.7E72020C6AB847E5.quest_desc: [
+		"An omelet is a step up from a fried egg. Cook a cooked egg once more in a skillet or furnace to turn it golden and fluffy."
+		"Serve it on its own or inside a sandwich."
+	]
+	quest.7E72020C6AB847E5.title: "A Golden Omelet"
+	quest.7E8F1C2415A6CD0F.quest_desc: ["Cook Cosmic Beef."]
+	quest.7E8F1C2415A6CD0F.title: "Cosmic Cuisine"
+	quest.7F3076C976871F2F.quest_desc: ["Bake Neutronium Bread."]
+	quest.7F3076C976871F2F.title: "The Neutronium Loaf"
+	quest.7F611D65B59C35B4.quest_desc: ["Craft a Cooking Pot to begin preparing proper meals."]
+	quest.7F611D65B59C35B4.title: "A Proper Kitchen"
+	quest.8043F5026A5445EA.quest_desc: [
+		"Professional kitchens prepare ingredients before the heat goes on. Cut a cabbage into leaves and simmer tomatoes into sauce."
+		"Both are used constantly in later recipes. Keep a stack of each on hand."
+	]
+	quest.8043F5026A5445EA.title: "Mise en Place"
+	quest.81A5B3C5273AA208.quest_desc: ["Take on a larger recipe. Feasts are substantial dishes meant to be placed and shared, making them a fitting reward for a capable cook."]
+	quest.81A5B3C5273AA208.title: "A Feast Worth Sharing"
+	quest.848C1BFF77EA4599.quest_desc: [
+		"Pumpkin Pie is a holiday classic. Bake the pie, then cut it into slices with a knife."
+		"Farmer's Delight adds a placeable pumpkin pie; a slice is the easiest way to enjoy it."
+	]
+	quest.848C1BFF77EA4599.title: "Pumpkin Pie"
+	quest.85A4A88F7EFE44C8.quest_desc: [
+		"The Loaded Hamburger stacks a beef patty, leafy greens, tomato, crisp bacon, egg, and onion between bread."
+		"It is the biggest burger in More Delight and a proper meal for a long day."
+	]
+	quest.85A4A88F7EFE44C8.title: "The Loaded Hamburger"
+	quest.85C1D12BB3C339ED.quest_desc: ["Finish your oceanic cooking journey with a dish worthy of the deep. The elder guardian's ingredients make for one of the add-on's more elaborate meals."]
+	quest.85C1D12BB3C339ED.title: "The Ocean's Finest Feast"
+	quest.85CD042B31F742A9.quest_desc: [
+		"A Steak Sandwich piles cooked beef and leafy greens onto bread."
+		"It is a hearty lunch for a day of exploration."
+	]
+	quest.85CD042B31F742A9.title: "Steak Sandwich"
+	quest.85F5E5734C114D6E.quest_desc: [
+		"A good kitchen needs meat. Grind beef into patties and cure pork into bacon with the cutting board."
+		"Beef patties become burgers and meatballs; bacon appears in breakfasts, sandwiches, and stuffings."
+	]
+	quest.85F5E5734C114D6E.title: "The Butcher's Block"
+	quest.877158F2AC594D86.quest_desc: [
+		"More Delight adds diced potatoes and a whole family of potato dishes. Cut a potato on the cutting board to begin."
+		"Diced potatoes are the base for mashed potatoes, potato salad, and several hearty bowls."
+	]
+	quest.877158F2AC594D86.title: "Master of Potatoes"
+	quest.87FF3E29F2494123.quest_desc: [
+		"Cut the elder guardian slab on a cutting board with a knife. One slab yields nine slices."
+		"Raw slices are used in the Elder Guardian Roll; cooked slices go into Cabbage Wrapped Elder Guardian."
+	]
+	quest.87FF3E29F2494123.title: "Slicing the Elder"
+	quest.88F0536A5120424E.quest_desc: [
+		"Tentacles are tough and need preparation. Cut them on a cutting board with a knife to obtain cut tentacles."
+		"Cut tentacles are used in squid rings."
+	]
+	quest.88F0536A5120424E.title: "Cutting Tentacles"
+	quest.893CC1E73C8C4186.quest_desc: [
+		"Infinity Milk is made in the Extreme Cooking Pot from honey, a milk bucket, an enhancement core, and a neutron pile."
+		"It is a bucket of milk in a bottle, and it clears effects like one."
+	]
+	quest.893CC1E73C8C4186.title: "Infinity Milk"
+	quest.898DE974E4B9435E.quest_desc: [
+		"Harvest a Crystal Cabbage. Its leaves are used in the most extravagant salads and sandwiches."
+		"A Crop Extractor can recover seeds and crystal matrix ingots from a cabbage."
+	]
+	quest.898DE974E4B9435E.title: "Crystal Cabbage"
+	quest.8D42A4EBCC014926.quest_desc: [
+		"Baskets hold crops and other loose ingredients. The wooden basket is a simple early storage option."
+		"Use it to keep your harvest tidy before it becomes dinner."
+	]
+	quest.8D42A4EBCC014926.title: "Harvest Basket"
+	quest.8D6DDE55AC184254.quest_desc: [
+		"A proper hamburger stacks a beef patty, leafy greens, tomato, and onion between bread."
+		"Once you can make this, the More Delight burgers are within reach."
+	]
+	quest.8D6DDE55AC184254.title: "The All-American Burger"
+	quest.90965FE0993F4C08.quest_desc: [
+		"Wild onions grow in plains and savannas. Onions are a base flavor in soups, stews, and stuffings."
+		"Plant an onion on farmland to grow more. Almost every hearty recipe calls for at least one."
+	]
+	quest.90965FE0993F4C08.title: "Layers of Flavor"
+	quest.90ED4EFADFF24325.quest_desc: [
+		"Place Cosmic Meatballs on a cutting board and strike them with the World Breaker to produce Cosmic Beef."
+		"It is not a normal cut of meat, but it cooks like one."
+	]
+	quest.90ED4EFADFF24325.title: "Cosmic Beef"
+	quest.92E931D1D8C8C499.quest_desc: ["A complete kitchen needs desserts too. Bake an apple pie and explore the sweeter side of Farmer's Delight."]
+	quest.92E931D1D8C8C499.title: "Something Sweet"
+	quest.9322CC08B6DFD2A2.quest_desc: ["You have explored the base kitchen, expanded the menu with More Delight, harvested the ocean's bounty, and reached the impossible recipes of Avaritia's Delight. Keep your favorite dishes close and enjoy the feast."]
+	quest.9322CC08B6DFD2A2.title: "The Grand Culinary Collection"
+	quest.939094B2631040C2.quest_desc: [
+		"Star Pie is baked in the Extreme Cooking Pot from star pie crust, honey, egg, milk, sugar, and star fuel."
+		"It is a dessert made of actual stellar material."
+	]
+	quest.939094B2631040C2.title: "Star Pie"
+	quest.9A4229B042C043E7.quest_desc: [
+		"Creamy Pasta with Ham combines pasta, milk, ham, and onion into a rich dinner."
+		"It is one of More Delight's most filling recipes."
+	]
+	quest.9A4229B042C043E7.title: "Pasta Night"
+	quest.9B265BF2224F4257.quest_desc: [
+		"Honey Fried Kelp candies dried kelp in honey for a sweet, salty snack."
+		"It is a surprisingly good travel food."
+	]
+	quest.9B265BF2224F4257.title: "Honey Fried Kelp"
+	quest.9C225AABA32A407B.quest_desc: [
+		"Wild tomato vines grow in warm biomes. Break ripe tomatoes from the vine and plant the seeds on farmland."
+		"Tomatoes become sauce, salads, sandwiches, and some of the most colorful dishes in the chapter."
+	]
+	quest.9C225AABA32A407B.title: "Red as a Winter Berry"
+	quest.9C9611B1B83247D4.quest_desc: [
+		"Cut a Diamond Lattice Potato with a knife to make Diamond Lattice Fries."
+		"One potato yields two fries, but the final recipes demand a mountain of them."
+	]
+	quest.9C9611B1B83247D4.title: "A Lattice of Diamonds"
+	quest.9D406FEE6B0A736C.quest_desc: ["A good cook needs more than ingredients. Craft a knife and use it alongside your cutting board to prepare ingredients for more involved dishes."]
+	quest.9D406FEE6B0A736C.title: "A Sharp Set of Tools"
+	quest.9F2649293DAE491D.quest_desc: [
+		"Fish Stew turns fresh catch into a warm, filling bowl. Use cod and vegetables from your pantry."
+		"It leads naturally into baked cod stew and the ocean-inspired dishes later in the chapter."
+	]
+	quest.9F2649293DAE491D.title: "Fish Stew"
+	quest.A0B1084621FD4954.quest_desc: [
+		"Stuffed Squid wraps rice and kelp inside a tentacle. It is a filling ocean meal."
+		"Cook the stuffed squid before eating."
+	]
+	quest.A0B1084621FD4954.title: "Stuffed Squid"
+	quest.A25C8F1C7D384B54.quest_desc: [
+		"Bake Neutronium Bread from neutronium dough and ordinary bread."
+		"It is the endgame bread for sandwiches, cookies, and the Infinity Taco."
+	]
+	quest.A25C8F1C7D384B54.title: "Neutronium Bread"
+	quest.A2DACD7C4C8A4F9A.quest_desc: [
+		"Ocean's Delight brings the sea into the kitchen. Kill a squid with a knife to obtain tentacles."
+		"The addon also uses guardians, elder guardians, pufferfish, kelp, and sea pickles. Bring a boat and a good supply of bowls."
+	]
+	quest.A2DACD7C4C8A4F9A.title: "A Journey Beneath the Waves"
+	quest.A35256F5DE7647E5.quest_desc: [
+		"The Chicken Sandwich with Egg and Tomato stacks chicken, egg, and fresh tomato between bread."
+		"It is one of the most complete sandwiches in More Delight."
+	]
+	quest.A35256F5DE7647E5.title: "The Ultimate Bite"
+	quest.A4FE53DFE2B2438B.quest_desc: [
+		"Cook a slice of elder guardian to make it safe and delicious."
+		"Cooked slices are required for Cabbage Wrapped Elder Guardian."
+	]
+	quest.A4FE53DFE2B2438B.title: "Cooked Elder Guardian"
+	quest.A75640F9FC4F443A.quest_desc: [
+		"A roast chicken is a proper centerpiece. The placeable Roast Chicken block is assembled from cooked chicken, baked potatoes, carrots, onion, bread, and eggs."
+		"Place it on the table when friends arrive; right-clicking the block serves a plate of roast chicken."
+	]
+	quest.A75640F9FC4F443A.title: "A Roast to Remember"
+	quest.A79A9AA9F3BB4FA9.quest_desc: [
+		"A fried egg on toast is a quick, filling breakfast. Cook an egg and place it on a slice of toast."
+		"It also opens the way to omelets and breakfast sandwiches."
+	]
+	quest.A79A9AA9F3BB4FA9.title: "Toast with Egg"
+	quest.A7C2154B89B54D45.quest_desc: [
+		"Iron knives cut faster and last much longer than flint. Upgrade as soon as your iron supply allows."
+		"Later knives made from gold, diamond, and netherite are also available, but any knife can use the cutting board."
+	]
+	quest.A7C2154B89B54D45.title: "A Proper Chef's Knife"
+	quest.A82DB9C8ACB34C91.quest_desc: [
+		"Squid Rings are made by cooking cut tentacles with dough in the pot."
+		"They are a crispy, savory snack from the deep."
+	]
+	quest.A82DB9C8ACB34C91.title: "Squid Rings"
+	quest.A965DE0071284744.quest_desc: [
+		"An Egg with Bacon Sandwich combines toast, a fried egg, and crisp bacon."
+		"It is the best way to start a day of adventuring."
+	]
+	quest.A965DE0071284744.title: "Breakfast of Champions"
+	quest.A9EA783475114177.quest_desc: [
+		"The Extreme Cooking Pot is an upgraded Cooking Pot made with extreme smithing. It can handle extreme recipes that would melt a normal pot."
+		"It uses a Cooking Pot as its base, plus an upgrade smithing template, an enhancement core, a star fuel block, and an Extreme Crafting Table."
+	]
+	quest.A9EA783475114177.title: "The Extreme Cooking Pot"
+	quest.AA9C533CF76DE862.quest_desc: ["Explore the more specialized dishes of Ocean's Delight. Prepare a fugu roll and experiment with the seafood recipes this add-on introduces."]
+	quest.AA9C533CF76DE862.title: "A Taste of the Deep"
+	quest.AE8C6A3DCED7421D.quest_desc: [
+		"A barbecue stick is portable food for the road. Skewer meat and vegetables and cook it over a fire."
+		"It is simple, filling, and perfect for exploration."
+	]
+	quest.AE8C6A3DCED7421D.title: "Barbecue on a Stick"
+	quest.B1112435E73443C1.quest_desc: [
+		"More Delight expands the Farmer's Delight kitchen with bread slices, sandwiches, burgers, potato dishes, rice bowls, pasta, and quick breakfasts."
+		"Most of its recipes build on ingredients you already know. Start by cutting a loaf of bread into slices."
+	]
+	quest.B1112435E73443C1.title: "More Delight"
+	quest.B1CB7F790C901084.quest_desc: ["Set up your kitchen before attempting more ambitious recipes. The cooking pot is the heart of many hearty meals, soups, and stews."]
+	quest.B1CB7F790C901084.title: "A Proper Kitchen"
+	quest.B22D2D86DF2545C9.quest_desc: [
+		"The Crystal Matrix Knife cuts with perfect precision. It is made from crystal matrix and neutron ingots."
+		"Use it for crystal cabbage and other delicate endgame ingredients."
+	]
+	quest.B22D2D86DF2545C9.title: "Crystal Matrix Knife"
+	quest.B2373EE9AEDA4CD4.quest_desc: [
+		"The Endest Egg Sandwich stacks an Endest Fried Egg between Neutronium Bread."
+		"It is a breakfast for beings that exist outside time."
+	]
+	quest.B2373EE9AEDA4CD4.title: "Endest Egg Sandwich"
+	quest.B2699FAD1D144FB4.quest_desc: [
+		"Bacon and Eggs is the classic breakfast plate: crisp bacon, fried eggs, and a bowl."
+		"Cook the bacon and eggs before assembling the dish."
+	]
+	quest.B2699FAD1D144FB4.title: "Bacon and Eggs"
+	quest.B771DC77C51040C0.quest_desc: [
+		"Fried Rice turns cold cooked rice into a fast, filling meal with egg, carrot, and onion."
+		"It is a good way to use up small amounts of ingredients."
+	]
+	quest.B771DC77C51040C0.title: "Fried Rice"
+	quest.BB88C0FD36044502.quest_desc: [
+		"A Diamond Lattice Potato is crafted in the Extreme Crafting Table from a potato, gold ingots, and diamond lattice."
+		"It is the beginning of the most expensive fries in the game."
+	]
+	quest.BB88C0FD36044502.title: "The Diamond Lattice Potato"
+	quest.BCF57952951F4714.quest_desc: [
+		"Experience Jelly is crafted in the Extreme Crafting Table from experience bottles and a nether star."
+		"It is a sweet, wobbly way to store experience."
+	]
+	quest.BCF57952951F4714.title: "Experience Jelly"
+	quest.BF2D3A6256434806.quest_desc: [
+		"A slice of cake is a small reward after a long cook. Bake a cake and cut it on the cutting board."
+		"Cake slices are also used in a few recipes that need a little sweetness."
+	]
+	quest.BF2D3A6256434806.title: "A Slice of Cake"
+	quest.C057FBD5175D4FB3.quest_desc: [
+		"Bone Broth is a savory stock made by simmering bones. It is a warm, nourishing bowl on its own."
+		"Save bones from your butchering instead of discarding them."
+	]
+	quest.C057FBD5175D4FB3.title: "Bone Broth"
+	quest.C1946F6266604D84.quest_desc: [
+		"Mobs Stew is a bizarre feast made from drops and trophies of nearly every mob in the game."
+		"It is cooked in the Extreme Cooking Pot and served from a placeable block."
+	]
+	quest.C1946F6266604D84.title: "Mobs Stew"
+	quest.C840CEFC2F3B4A98.quest_desc: [
+		"Noodle Soup combines fresh pasta, egg, dried kelp, and pork in a savory bowl."
+		"It is one of the most satisfying bowls in the chapter, and a good use for leftover pork."
+	]
+	quest.C840CEFC2F3B4A98.title: "Noodle Soup"
+	quest.C932BA3CF53C491D.quest_desc: [
+		"Chocolate Pie is a dense, sweet dessert for serious chocolate lovers."
+		"Cocoa beans and a pie crust are the essentials."
+	]
+	quest.C932BA3CF53C491D.title: "Chocolate Pie"
+	quest.CB5BBAAE36AF48EC.quest_desc: [
+		"The Endest Egg is crafted in the Extreme Crafting Table from eggs, end stone, ender pearls, an endest pearl, and neutron ingots."
+		"It is the most expensive egg you will ever cook."
+	]
+	quest.CB5BBAAE36AF48EC.title: "The Endest Egg"
+	quest.CDBA6C0BF0F04B59.quest_desc: [
+		"Ultimate Gourmet Stew is a feast block cooked in the Extreme Cooking Pot with singularities, cosmic meatballs, ultimate stew, and neutron nuggets."
+		"Place it and serve portions to the whole table."
+	]
+	quest.CDBA6C0BF0F04B59.title: "Ultimate Gourmet Stew"
+	quest.D36BCBD627DE44A6.quest_desc: [
+		"Knives, breakfast sandwiches, chicken sandwiches, mashed potatoes, diced potatoes with beef, creamy pasta, a loaded hamburger, and a chocolate popsicle."
+		"You have cooked your way through the More Delight menu."
+	]
+	quest.D36BCBD627DE44A6.quest_subtitle: "More than just another meal"
+	quest.D36BCBD627DE44A6.title: "The More Delight Menu"
+	quest.D77CB6B78BFA4830.quest_desc: [
+		"A Tomato Sandwich is proof that good bread and ripe tomatoes are enough."
+		"Use bread slices and a fresh tomato."
+	]
+	quest.D77CB6B78BFA4830.title: "A Simple Tomato Sandwich"
+	quest.DC7D477B70A84E1C.quest_desc: [
+		"Guardian Soup is a strange but delicious pot made from a whole guardian, onion, egg, and tomato."
+		"Cook it, place the finished pot, and serve a bowl. It turns a dangerous encounter into a memorable meal."
+	]
+	quest.DC7D477B70A84E1C.title: "A Guardian's Supper"
+	quest.DE0D6A71C2C0BD61.quest_desc: ["More Delight expands the kitchen with extra ingredients, meals, and tools. Start with bread slices, then turn them into toast and other quick dishes."]
+	quest.DE0D6A71C2C0BD61.title: "Slice, Toast, Repeat"
+	quest.DEAC82AA012849FF.quest_desc: [
+		"The Extreme Stove is a heat source for extreme cooking. It is built from late-game Avaritia materials."
+		"Place an Extreme Cooking Pot above it when a recipe demands serious heat."
+	]
+	quest.DEAC82AA012849FF.title: "The Extreme Stove"
+	quest.DFB2EE0259D94F96.quest_desc: [
+		"Wheat Dough is the base for bread, pasta, dumplings, and pies. Combine wheat with water to make it."
+		"Keep a stack of dough in your pantry; many recipes can be made from it at a moment's notice."
+	]
+	quest.DFB2EE0259D94F96.title: "From Wheat to Dough"
+	quest.E0A84FEC92164571.quest_desc: [
+		"Braised Sea Pickle is a warm, briny bowl made from sea pickles and brown mushrooms."
+		"It is simple, strange, and very ocean."
+	]
+	quest.E0A84FEC92164571.title: "Braised Sea Pickle"
+	quest.E0B81A168F7B415E.quest_desc: [
+		"The Infinity Catalyst Cookie is crafted from Neutronium Wheat, an eternal singularity, and an infinity catalyst."
+		"Eating it upgrades all active potion effects by one level."
+	]
+	quest.E0B81A168F7B415E.title: "Infinity Catalyst Cookie"
+	quest.E1AD35674C17413A.quest_desc: [
+		"Honey Glazed Ham is the centerpiece of a celebration. Glaze a smoked ham with honey and sweet berries, then surround it with cooked rice."
+		"Place the finished block and serve slices to everyone at the table."
+	]
+	quest.E1AD35674C17413A.title: "Honey Glazed Ham"
+	quest.E3E1F8272A1D4658.quest_desc: [
+		"Slice cod and salmon on the cutting board to prepare them for rolls, stews, and salads."
+		"Keep the slices raw until a recipe calls for cooking; many ocean dishes use them directly."
+	]
+	quest.E3E1F8272A1D4658.title: "Catch of the Day"
+	quest.E464D335F85E4680.quest_desc: [
+		"Baked Cod Stew layers fish, potatoes, and vegetables into a substantial one-pot meal."
+		"It is a good bridge between the soup branch and the ocean branch."
+	]
+	quest.E464D335F85E4680.title: "Baked Cod Stew"
+	quest.E59B128075BB4FB7.quest_desc: [
+		"The Infinity Apple is a nine-by-nine Extreme Crafting Table recipe. It combines neutron and crystal matrix ingots, a gold singularity, matter clusters, an eternal singularity, an infinity catalyst, and every kind of golden apple."
+		"It is the ultimate snack."
+	]
+	quest.E59B128075BB4FB7.title: "The Infinity Apple"
+	quest.E904E9BC8E464A2C.quest_desc: [
+		"Grilled Salmon pairs rich fish with sweet berries and fresh vegetables."
+		"Use cooked salmon and a bowl to plate it."
+	]
+	quest.E904E9BC8E464A2C.title: "Grilled Salmon"
+	quest.EDAB9B31145B4130.quest_desc: [
+		"Roast chicken, steak and potatoes, pasta with meatballs, and hamburgers: the dinner table is full."
+		"You have moved beyond simple survival food. The feast branch is next."
+	]
+	quest.EDAB9B31145B4130.quest_subtitle: "The table is set"
+	quest.EDAB9B31145B4130.title: "The Main Course"
+	quest.EF4F7E3B039C48B3.quest_desc: [
+		"Infinity Salad combines blaze tomato, crystal cabbage and its leaves, diamond lattice fries and potato, neutronium wheat, blaze tomato sauce, and a neutron nugget in a Neutronium Bowl."
+		"It is the most extravagant salad in the game."
+	]
+	quest.EF4F7E3B039C48B3.title: "Infinity Salad"
+	quest.F061FD944CA74B82.quest_desc: [
+		"Stuffed Cod fills a whole cod with kelp, mushrooms, onion, tomato, and rope."
+		"Cook it before serving; the result is a proper seafood centerpiece."
+	]
+	quest.F061FD944CA74B82.title: "Stuffed Cod"
+	quest.F19DF75C848345ED.quest_desc: [
+		"The Infinity Taco is a tier-four Avaritia recipe. It stacks neutronium bread, diamond lattice potato, crystal cabbage leaves, cooked cosmic beef, cosmic meatballs, blaze tomato sauce, and neutron piles."
+		"It is one of the signature dishes of Avaritia's Delight."
+	]
+	quest.F19DF75C848345ED.title: "The Infinity Taco"
+	quest.F3ACF5DBFF894B1F.quest_desc: [
+		"Fruit Salad combines apples, melon, berries, and pumpkin in a bright bowl."
+		"It is a light counterpoint to the heavier feasts."
+	]
+	quest.F3ACF5DBFF894B1F.title: "Fruit Salad"
+	quest.F49253CF3C73E183.quest_desc: ["Move beyond simple meals. Prepare a plated dish that combines several ingredients into something worthy of the dinner table."]
+	quest.F49253CF3C73E183.title: "The Main Course"
+	quest.F50A4BF7019945F4.quest_desc: [
+		"Diced Potatoes with Beef turns potatoes and beef into a rich, savory bowl."
+		"Use any cut of beef you have on hand."
+	]
+	quest.F50A4BF7019945F4.title: "Diced Potatoes with Beef"
+	quest.F516CC18E0E148D1.quest_desc: [
+		"A Record Fragment Cookie combines Neutronium Wheat with a record fragment in the Extreme Crafting Table."
+		"It is a cookie with a very unusual filling."
+	]
+	quest.F516CC18E0E148D1.title: "Record Fragment Cookie"
+	quest.F723B05AE9AB4B29.quest_desc: [
+		"The Infinity Large Hamburger is a massive burger built from neutronium bread, cooked cosmic beef, cosmic meatballs, crystal cabbage leaves, diamond lattice potato, blaze tomato sauce, star fuel, and blaze cubes."
+		"It makes the ordinary hamburger look like a snack."
+	]
+	quest.F723B05AE9AB4B29.title: "The Infinity Large Hamburger"
+	quest.F77633F9B3691DDB.quest_desc: ["Turn raw ingredients into useful preparations. Tomato sauce is a simple example of how a few basic crops can become the foundation of a proper meal."]
+	quest.F77633F9B3691DDB.title: "Freshly Prepared"
+	quest.F912C9A66766467A.quest_desc: [
+		"Potato Salad combines diced potatoes, egg, and onion into a cool, filling side."
+		"It is a good dish to bring to a shared table."
+	]
+	quest.F912C9A66766467A.title: "Potato Salad"
+	quest.FAEE2B28F9F84509.quest_desc: ["A proper burger is more than bread and a patty. Prepare a loaded hamburger and make use of the wider selection of toppings and ingredients."]
+	quest.FAEE2B28F9F84509.title: "Build a Better Burger"
+	quest.FB58A73406ED4E56.quest_desc: [
+		"Seagrass Salad is a fresh bowl of seagrass and nothing else. Sometimes simple is best."
+		"Collect seagrass from the sea floor."
+	]
+	quest.FB58A73406ED4E56.title: "Seagrass Salad"
+	quest.FEAB1C830D0C42B5.quest_desc: [
+		"Steak and Potatoes is a hearty plate that combines grilled beef, baked potato, rice, and onion."
+		"It is a dependable meal for a long day of building or exploring."
+	]
+	quest.FEAB1C830D0C42B5.title: "Steak and Potatoes"
+	quest.FF974362FE0E4B38.quest_desc: [
+		"Apple Pie is a classic dessert with a golden crust and a sweet apple filling."
+		"Place it in the world to share slices, or keep it whole for a feast."
+	]
+	quest.FF974362FE0E4B38.title: "Apple Pie"
+	reward.5F3A58D237558B8E.title: "4x Creative Essence"
 	reward.661BF2E1261E0DCD.title: "6x NULL Singularity"
 	reward_table.366D7C7FC6E5D538.title: "Better Storage!"
 	reward_table.5E2DD81E81033BD6.title: "Farmers"
@@ -52,40 +1158,86 @@
 	task.01FD56FA47285E72.title: "Cook 5 meals"
 	task.02A15449AC41936F.title: "Kill a Ghast"
 	task.0351636A05C1B08E.title: "Kill a Blaze"
+	task.035251BC108ED347.title: "Any Crafting Accelerator"
+	task.039CA046496CFB31.title: "Useful items"
 	task.06F51C16EBCDFB65.title: "Defeat the Warden"
 	task.0C662349D009D76A.title: "Defeat the Wither Boss"
 	task.0E1603961F685A43.title: "Obtain any Netherite Tool"
+	task.1194B44B1D62F8D6.title: "Any 2x2 Drawer"
 	task.11B0A5D978220C06.title: "Gold Chest"
 	task.12DCAAEF898829F7.title: "Interact with a Piglin"
 	task.12E87D05362DB40E.title: "Find a Ruined Portal"
 	task.1758FCF4A26CC3BA.title: "Kill a Wither Skeleton"
 	task.18911C78D647D98C.title: "Visit the Soul Sand Valley"
 	task.199B6BDC56BDCE57.title: "Kill a Magma Cube"
+	task.1A36D964DB67AE72.title: "Naquadah Reactor Ignition"
+	task.1A5AF5B8443548DD.title: "Cosmic Cuisine"
 	task.1CD4BDF191DDEE77.title: "Diamond Chest"
 	task.1D859C04648196FE.title: "Brew any Potion of Fire Resistance"
+	task.1DF51230D312A95E.title: "Any Farmer's Delight Knife"
+	task.21271A87D4AE46A6.title: "150x Assembler Matrix Wall/Glass"
 	task.22B83347C422FCF0.title: "Visit the End"
 	task.236EDFFA860A93A1.title: "Netherite Chest"
+	task.28DD7320C8F79113.title: "Any Chaotic Module"
+	task.29F433E1AED3010A.title: "Any Sandwich"
 	task.2BA60A540894EEFB.title: "Visit the Nether"
+	task.2F006B93DC1CC7D6.title: "Beyond the cooking Pot"
 	task.2F6108AC1F345053.title: "Find a Nether Fortress"
+	task.31009B6F208F05A1.title: "Machinery and Processing"
+	task.32B34770833923B3.title: "Ocean Exploration"
 	task.338FD00E5D63E777.title: "Find a Bastion Remnant"
 	task.33A0D39D7924618D.title: "Brew any Regeneration Potion"
 	task.33C116DCDAE14EA3.title: "Visit the Crimson Forest"
+	task.38E44D8B815CE312.title: "Machine Tier Upgrades"
+	task.39B3DC8A1B7F0CF0.title: "Seafood Preparation"
 	task.3B712D8DF73D5F67.title: "Visit the Warped Forest"
+	task.3B891456F317F6FE.title: "Early Power Generation"
+	task.3D5647AC40B97CCA.title: "Any Pipe"
+	task.3EE49B8CF9EEFF5A.title: "Mekanism"
 	task.3FD07F82F6321467.title: "Any Log"
 	task.409DDA64DA01132A.title: "Obtain a Golden Food"
+	task.4318E5C48F63CD76.title: "Any Wyvern Module"
+	task.4527756FBC193288.title: "Expanding the Menu"
 	task.46BC45454C86DA94.title: "Visit the Basalt Deltas"
+	task.4800A7B65F628B7A.title: "The Soup Pot"
+	task.4811B056B41DFB53.title: "Any 1x1 Drawer"
+	task.489BBE1CA0098C9A.title: "Any Pie"
 	task.4A8062F123FF66F2.title: "Any Dust"
+	task.4EDB4B90D1E6AAA0.title: "Mekanism Thermodynamic Conductors"
+	task.50332D139AB726A5.title: "Diced Potatoes"
 	task.50B28329C283621D.title: "Get a Golden Armor"
+	task.513A8DC7F6B3A8E9.title: "Creamy Pasta"
+	task.52D05400DABFD8D2.title: "Mekanism Cables"
+	task.56A8CE93242DCC7F.title: "Mekanism Pressurized Tubes"
 	task.57E3C52E556B4BC5.title: "Craft the Creative ME Storage Cell"
 	task.5AF92253A1CBA468.title: "Brew any Strength Potion"
+	task.5AFFEE57871D38B9.title: "The Impossible Ingredients"
 	task.5B1143FE3CB17BD8.title: "Obtain a Netherite Armor Piece"
 	task.5C7492217274D28D.title: "Visit the Nether Wastes"
 	task.60A9B8B44181EBC6.title: "Craft the Fisch Wiki"
 	task.61DD1BEA5A6C8532.title: "Any Backpack Upgrade"
+	task.6234D712972E35A3.title: "Tools and Utilities"
 	task.62FB7219AD0FA399.title: "Find the Stronghold"
+	task.64D658549A002AFA.title: "Any 1x2 Drawer"
+	task.64DFC6EDFA5F62FF.title: "The Beginning"
+	task.6A51C85B55046942.title: "The Infinity Menu"
+	task.6B771B5C2675900A.title: "The Garden's Beauty"
 	task.6BC3FBAB3B05299A.title: "Kill an Enderman"
+	task.6C05DB77C73E6CF3.title: "Cooked Rice"
 	task.6CF1539805F328D2.title: "Any #c:crops"
 	task.6D563DA860151564.title: "Obtain a Nether Star"
+	task.715324182E26D6ED.title: "Ocean Cuisine"
 	task.71D02A8EE26D2461.title: "Visit the Nether"
+	task.736C625FF37930E7.title: "Find The Chaos Guardian"
+	task.7442CBE43D59D6DA.title: "Any Storage Component"
+	task.74B01D17E0F26FD3.title: "The Kitchen is open"
+	task.75A6EF2BAC3DDDE2.title: "Any Crafting Storage"
 	task.7793ABE7E66F2480.title: "Iron Chest"
+	task.7A73B3218B6094FC.title: "Any Draconic Module"
+	task.7B4352EA3DC9C92E.title: "Cake!"
+	task.7C89BBE46082E31E.title: "Mekanism Mechanical Pipe"
+	task.7E3CFB8A0A9E4B70.title: "Mekanism"
+	task.7E75ADF6857A6960.title: "Mekanism Logistical Transporters"
+	task.7F259278A6669C65.title: "Naquadah Reactor Ignition"
+	task.7F34309C853F8728.title: "Any Storage Cell"
 }

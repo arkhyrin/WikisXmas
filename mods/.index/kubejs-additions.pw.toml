@@ -1,0 +1,26 @@
+filename = 'kubejsadditions-neoforge-1.21.1-6.0.0.jar'
+name = 'KubeJS Additions'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'KubeJS Additions NeoForge 1.21.1-6.0.0'
+
+[download]
+hash = 'a7b90a34b8a56d187fbd957d4353fa80f93a3553'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8290338
+project-id = 594387
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
