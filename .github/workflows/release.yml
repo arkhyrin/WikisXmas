@@ -24,9 +24,47 @@ jobs:
         with:
           go-version: "1.24"
           cache: false
-          
+
       - name: Install Packwiz
         run: go install github.com/packwiz/packwiz@latest
+
+      - name: Download Manual CurseForge Mods
+        env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+        run: |
+          set -euo pipefail
+
+          CACHE_IMPORT="$HOME/.cache/packwiz/cache/import"
+          mkdir -p "$CACHE_IMPORT"
+
+          download_mod() {
+            filename="$1"
+            file_id="$2"
+            project_id="$3"
+
+            file_path="${file_id:0:4}/${file_id:4}"
+
+            echo "Downloading $filename..."
+
+            curl --fail --location --retry 3 \
+              --header "x-api-key: $CURSEFORGE_API_KEY" \
+              --output "$CACHE_IMPORT/$filename" \
+              "https://edge.forgecdn.net/files/$file_path/$filename"
+
+            test -s "$CACHE_IMPORT/$filename"
+          }
+
+          if [ -z "$CURSEFORGE_API_KEY" ]; then
+            echo "CURSEFORGE_API_KEY secret is missing."
+            exit 1
+          fi
+
+          download_mod "entityculling-neoforge-1.12.2-mc1.21.1.jar" "9752280" "entity-culling"
+          download_mod "sophisticated_tags-1.21.1-1.0.0.jar" "6940342" "sophisticated-tags"
+          download_mod "dyson_expand-1.21.1-2.0.0.jar" "9289168" "dyson-expand"
+          download_mod "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar" "7252696" "presence-footsteps"
+          download_mod "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar" "9243656" "skin-layers-3d"
+          download_mod "cataclysm_spellbooks-1.1.11-1.21.jar" "7703231" "cataclysm-spellbooks"
 
       - name: Export Modpack
         run: |
